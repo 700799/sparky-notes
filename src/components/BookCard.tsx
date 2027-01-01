@@ -31,13 +31,13 @@ export default function BookCard({ book }: { book: Book }) {
       </div>
 
       <div className="flex flex-1 flex-col p-4">
-        <h3 className="font-serif text-lg font-bold leading-tight text-ink group-hover:text-spark-deep">
+        <h3 className="font-serif text-xl font-bold leading-tight text-ink group-hover:text-spark-deep">
           {book.title}
         </h3>
-        <p className="mt-0.5 text-sm text-ink/60">
+        <p className="mt-0.5 text-base text-ink/60">
           {book.author} · {book.year < 0 ? `${Math.abs(book.year)} BCE` : book.year}
         </p>
-        <p className="mt-2 flex-1 text-sm leading-snug text-ink/75">{book.hook}</p>
+        <p className="mt-2 flex-1 text-base leading-snug text-ink/75">{book.hook}</p>
 
         <div className="mt-3 flex flex-wrap gap-1.5">
           {book.awards && book.awards.length > 0 && (

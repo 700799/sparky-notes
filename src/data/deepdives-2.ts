@@ -51,7 +51,7 @@ export const deepDives2: Record<string, BookDeepDive> = {
         name: 'Mercutio',
         role: 'Romeo’s witty and hot-blooded friend',
         motivation:
-          'Mercutio is driven by loyalty to Romeo and by an evident contempt for the empty posturing of the feud.',
+          'Loyalty to Romeo moves Mercutio, along with an open contempt for the feud and all its empty posturing.',
         arc:
           'His death, accompanied by the curse "a plague o’ both your houses," is the event that turns the play decisively toward tragedy.',
       },
@@ -121,7 +121,7 @@ export const deepDives2: Record<string, BookDeepDive> = {
 
   'macbeth': {
     whatMakesItFamous:
-      '*Macbeth* is Shakespeare’s tightest and darkest tragedy, and it stands as the definitive study of ambition and of the way that power corrupts. Its imagery and many of its lines, including "Out, damned spot!", "Is this a dagger which I see before me?", and "Double, double toil and trouble," are woven deeply into the culture, and the play is so strongly associated with bad luck that actors superstitiously refuse to say its name, referring to it instead as "the Scottish Play."\n\nWritten around 1606, very likely in order to flatter the new Scottish king James the First, who believed in witchcraft and traced his lineage back to the character of Banquo, it remains one of the most taught and most frequently performed of the tragedies, prized for its psychological intensity and for its compact, relentless movement from heroism into tyranny.',
+      '*Macbeth* is Shakespeare’s tightest and darkest tragedy, the definitive study of ambition and of what power does to the person who seizes it. Its imagery and many of its lines, including "Out, damned spot!", "Is this a dagger which I see before me?", and "Double, double toil and trouble," are woven deeply into the culture, and the play is so strongly associated with bad luck that actors superstitiously refuse to say its name, referring to it instead as "the Scottish Play."\n\nWritten around 1606, very likely in order to flatter the new Scottish king James the First, who believed in witchcraft and traced his lineage back to the character of Banquo, it remains one of the most taught and most frequently performed of the tragedies, prized for its psychological intensity and for its compact, relentless movement from heroism into tyranny.',
     plotSummary: [
       {
         heading: 'Act One — The prophecy and the temptation',
@@ -152,7 +152,7 @@ export const deepDives2: Record<string, BookDeepDive> = {
         name: 'Lady Macbeth',
         role: 'Macbeth’s wife and the goad to his ambition',
         motivation:
-          'She is driven by ambition for her husband, and she begs to be "unsexed" of all pity so that she can do what is necessary to seize power.',
+          'Ambition for her husband consumes her, and she begs to be "unsexed" of all pity so that she can do what the crown requires.',
         arc:
           'She begins as the colder and stronger of the two partners but ultimately collapses into guilt-driven madness and suicide, in an exact inversion of her husband’s gradual hardening.',
       },
@@ -160,9 +160,9 @@ export const deepDives2: Record<string, BookDeepDive> = {
         name: 'Banquo',
         role: 'Macbeth’s fellow general',
         motivation:
-          'Banquo is motivated by honor and by caution, and although he hears the same prophecy that Macbeth does, he refuses to act upon it.',
+          'Honor and caution govern Banquo: he hears the same prophecy Macbeth does and refuses to lift a finger to hurry it along.',
         arc:
-          'He serves as a moral foil to Macbeth, and after he is murdered he returns as a haunting ghost that torments the new king’s conscience.',
+          'He is the road Macbeth chose not to take, and after his murder he returns as the ghost at the banquet, tormenting the new king’s conscience in front of the assembled court.',
       },
       {
         name: 'Macduff',
@@ -238,7 +238,7 @@ export const deepDives2: Record<string, BookDeepDive> = {
 
   'hamlet': {
     whatMakesItFamous:
-      '*Hamlet* is the most analyzed work in all of Western literature, as well as Shakespeare’s longest and most frequently quoted play. The line "To be, or not to be" is the most famous in English, while phrases such as "the lady doth protest too much," "to thine own self be true," and "though this be madness, yet there is method in’t" have all become part of everyday speech, and the image of the melancholy prince contemplating Yorick’s skull is one of the most recognizable in the entire culture.\n\nWritten around 1600, the play has fascinated audiences and critics alike for centuries, from Sigmund Freud to the existentialists, because of its psychological depth, its sustained ambiguity, and its hero who thinks rather than acts. It stands as the ultimate study of grief, of doubt, of revenge, and of the sheer difficulty of taking decisive moral action.',
+      '*Hamlet* is the most analyzed work in all of Western literature, as well as Shakespeare’s longest and most frequently quoted play. The line "To be, or not to be" is the most famous in English, while phrases such as "the lady doth protest too much," "to thine own self be true," and "though this be madness, yet there is method in’t" have all become part of everyday speech, and the image of the melancholy prince contemplating Yorick’s skull is one of the most recognizable in the entire culture.\n\nWritten around 1600, the play has fascinated audiences and critics alike for centuries, from Sigmund Freud to the existentialists, because of its psychological depth, its sustained ambiguity, and its hero who thinks rather than acts. No other work has looked so long or so honestly at grief, doubt, revenge, and the sheer difficulty of acting morally at all.',
     plotSummary: [
       {
         heading: 'Act One — The ghost’s command',
@@ -277,7 +277,7 @@ export const deepDives2: Record<string, BookDeepDive> = {
         name: 'Gertrude',
         role: 'Hamlet’s mother and the queen of Denmark',
         motivation:
-          'Gertrude is motivated by a desire for comfort, security, and love, and she is caught throughout the play between her new husband and her grieving son.',
+          'Comfort, security, and love are what Gertrude wants, and the play holds her between the two men who make those things incompatible: her new husband and her grieving son.',
         arc:
           'Her degree of complicity in the murder remains ambiguous, and she dies after drinking the poisoned wine that Claudius had intended for Hamlet.',
       },
@@ -311,7 +311,7 @@ export const deepDives2: Record<string, BookDeepDive> = {
       {
         name: 'Yorick’s skull',
         meaning:
-          'The skull that Hamlet contemplates in the graveyard serves as a memento mori, a reminder that all human greatness ultimately returns to dust.',
+          'The skull Hamlet turns over in the graveyard — once the court jester who carried him on his back — is the play’s memento mori, proof in his own hands that all human greatness returns to dust.',
       },
       {
         name: 'Disease and rot',
@@ -326,7 +326,7 @@ export const deepDives2: Record<string, BookDeepDive> = {
       {
         name: 'Poison',
         meaning:
-          'From the murder committed through the ear to the poisoned blade and cup of the final duel, poison functions as the secret, corrupting agent that spreads steadily through the court.',
+          'From the murder poured into a sleeping ear to the envenomed blade and cup of the final duel, poison is the court’s weapon of choice, secret and intimate, and it spreads from the first crime to the last.',
       },
     ],
     style: [
@@ -365,7 +365,7 @@ export const deepDives2: Record<string, BookDeepDive> = {
       {
         heading: 'The dream within reach',
         body:
-          'On the ranch the two men meet the aging swamper Candy, the isolated stable hand Crooks, the volatile and aggressive boss’s son Curley, and Curley’s lonely, flirtatious wife. When Candy offers to contribute his life savings toward the farm, the dream suddenly seems genuinely achievable for the first time.\n\nLennie’s uncontrollable physical strength, however, functions as a kind of ticking clock throughout these chapters, and the warning signs accumulate when he accidentally kills a puppy by handling it too roughly.',
+          'On the ranch the two men meet the aging swamper Candy, the isolated stable hand Crooks, the volatile and aggressive boss’s son Curley, and Curley’s lonely, flirtatious wife. When Candy offers to contribute his life savings toward the farm, the dream suddenly seems genuinely achievable for the first time.\n\nUnderneath the hope, Lennie’s uncontrollable strength ticks away like a clock, and the warning grows louder when he kills a puppy simply by petting it too hard.',
       },
       {
         heading: 'The tragedy',
@@ -378,7 +378,7 @@ export const deepDives2: Record<string, BookDeepDive> = {
         name: 'George Milton',
         role: 'A small, quick-witted migrant worker',
         motivation:
-          'George is motivated by his determination to protect Lennie and by their shared dream of one day achieving independence and dignity on a farm of their own.',
+          'Protecting Lennie, and keeping their shared dream of a little farm alive, is what George has organized his whole hard life around.',
         arc:
           'He carries the heavy burden of caretaking throughout the novella, and his final act of mercy destroys the very dream and friendship that he has lived for.',
       },
@@ -495,7 +495,7 @@ export const deepDives2: Record<string, BookDeepDive> = {
         name: 'Ralph',
         role: 'The elected leader of the boys',
         motivation:
-          'Ralph is motivated by a desire to maintain order, to keep the signal fire burning, and to ensure that the entire group is eventually rescued.',
+          'Ralph wants order kept, the signal fire burning, and every boy taken off the island alive.',
         arc:
           'He represents civilization throughout the novel, and he is gradually isolated and finally hunted as savagery wins out, losing his innocence in the process.',
       },
@@ -519,7 +519,7 @@ export const deepDives2: Record<string, BookDeepDive> = {
         name: 'Simon',
         role: 'The quiet, intuitive boy',
         motivation:
-          'Simon is motivated by kindness and by a deeper, almost spiritual understanding of the world around him.',
+          'Kindness moves Simon, together with a deeper, almost spiritual understanding of the island and of the boys on it.',
         arc:
           'He alone grasps that the beast is in fact human evil, and he is murdered by the others before he can ever share this truth.',
       },
@@ -528,7 +528,7 @@ export const deepDives2: Record<string, BookDeepDive> = {
       {
         heading: 'Civilization versus savagery',
         body:
-          'The novel functions as a sustained allegory in which, as the rules and rituals of society fall away, the boys steadily regress toward violence and tribalism.\n\nGolding argues through this descent that civilization itself is only a thin and fragile veneer laid over a much darker human nature.',
+          'Golding built the book as a sustained allegory: strip away the rules and rituals of society, and the boys slide step by step toward violence and tribalism.\n\nThe descent itself carries the argument. Civilization, in this telling, is only a thin and fragile veneer laid over a much darker human nature.',
       },
       {
         heading: 'The innate evil within humanity',
@@ -572,7 +572,7 @@ export const deepDives2: Record<string, BookDeepDive> = {
       {
         heading: 'Third-person narration and irony',
         body:
-          'A detached third-person narrator observes the boys’ decline with a grim irony that becomes most powerful in the closing scene, where a naval officer from a war-torn adult world arrives to "rescue" children from a war of their own.\n\nThis final irony underscores Golding’s argument that the savagery of the island is not a childish aberration but a reflection of the adult world beyond it.',
+          'A detached third-person narrator observes the boys’ decline with a grim irony that becomes most powerful in the closing scene, where an officer whose own world is at war steps ashore to "rescue" children from a war of their own.\n\nThat closing irony completes the argument: the savagery of the island is no childish aberration but a small, faithful copy of the adult war offshore.',
       },
     ],
     studyQuestions: [

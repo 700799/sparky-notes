@@ -29,7 +29,7 @@ export const classics1: Book[] = [
       {
         heading: 'Surveillance and the Death of the Private Self',
         body:
-          'The telescreen, which both transmits and receives, makes privacy impossible; even a facial twitch ("facecrime") can betray you. Orwell understood that constant observation is not just a tool of catching dissidents but a way of shaping behavior in advance — people police themselves when they assume they are always seen.\n\nThe few private spaces Winston finds — his diary, the glass paperweight, the room above the shop — are fragile islands of selfhood, and their destruction marks the erasure of Winston as an individual.',
+          'The telescreen, which both transmits and receives, makes privacy impossible; even a facial twitch ("facecrime") can betray you. Orwell understood that constant observation does more than catch dissidents: it shapes behavior in advance, because people police themselves when they assume they are always seen.\n\nThe few private spaces Winston finds — his diary, the glass paperweight, the room above the shop — are fragile islands of selfhood, and their destruction marks the erasure of Winston as an individual.',
       },
       {
         heading: 'O’Brien and Power for Its Own Sake',
@@ -120,7 +120,7 @@ export const classics1: Book[] = [
       {
         heading: 'Sonya and Redemptive Suffering',
         body:
-          'Sonya embodies Dostoevsky’s Christian conviction that suffering accepted in love can redeem. Degraded by circumstance yet spiritually radiant, she reads Raskolnikov the story of Lazarus’s resurrection — a clear signal of the rebirth available to him.\n\nHer insistence that he confess and "accept suffering" reframes punishment not as destruction but as the path back to humanity. She represents faith and compassion against Raskolnikov’s cold rationalism.',
+          'Sonya carries Dostoevsky’s Christian conviction that suffering accepted in love can redeem. Degraded by circumstance yet spiritually radiant, she reads Raskolnikov the story of Lazarus’s resurrection — a clear signal of the rebirth available to him.\n\nHer insistence that he confess and "accept suffering" reframes punishment not as destruction but as the path back to humanity. Against Raskolnikov’s cold arithmetic she sets faith, and wins.',
       },
       {
         heading: 'The City as a Character',
@@ -196,7 +196,7 @@ export const classics1: Book[] = [
       {
         heading: 'The Corruption of the American Dream',
         body:
-          'Gatsby embodies the dream’s promise — that anyone can reinvent themselves and rise — and its corruption, since his fortune comes from bootlegging and fraud, and its purpose is the shallow goal of winning a woman who symbolizes status. Fitzgerald suggests the dream has curdled in the 1920s into a pursuit of money and surface glamour.\n\nThe novel mourns a lost ideal: the green light Gatsby reaches toward is finally revealed as the "orgastic future that year by year recedes before us" — forever out of reach.',
+          'Gatsby carries both the dream’s promise — that anyone can reinvent themselves and rise — and its corruption: the fortune comes from bootlegging and fraud, and all of it exists to win back a woman who stands for status. In Fitzgerald’s 1920s, the old ideal has curdled into a pursuit of money and surface glamour.\n\nThe novel mourns a lost ideal: the green light Gatsby reaches toward is finally revealed as the "orgastic future that year by year recedes before us" — forever out of reach.',
       },
       {
         heading: 'Symbolism: The Green Light and the Eyes of Eckleburg',

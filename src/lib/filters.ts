@@ -1,8 +1,10 @@
 import { books, type Book } from '@/data/books';
+import { PATHWAYS } from '@/data/pathways';
 
-export type FilterGroup = 'genre' | 'theme' | 'era' | 'award';
+export type FilterGroup = 'pathway' | 'genre' | 'theme' | 'era' | 'award';
 
 export interface ActiveFilters {
+  pathway: string[];
   genre: string[];
   theme: string[];
   era: string[];
@@ -10,6 +12,7 @@ export interface ActiveFilters {
 }
 
 export const emptyFilters = (): ActiveFilters => ({
+  pathway: [],
   genre: [],
   theme: [],
   era: [],
@@ -210,6 +213,12 @@ export function allAwards(): string[] {
   return AWARD_BUCKETS.map((b) => b.label).filter((label) => present.has(label));
 }
 
+/** The six reading pathways, in display order, limited to those with books. */
+export function allPathways(): string[] {
+  const present = new Set(books.map((b) => b.pathway).filter(Boolean));
+  return PATHWAYS.map((p) => p.name).filter((name) => present.has(name));
+}
+
 /** Eras in chronological (not alphabetical) order. */
 export function allEras(): string[] {
   const order = [
@@ -239,13 +248,21 @@ const SHORT_BY_VALUE = new Map<string, string>([
 ]);
 
 function countFor(group: Exclude<FilterGroup, 'era'>, value: string): number {
+  if (group === 'pathway') return books.filter((b) => b.pathway === value).length;
   const fn =
     group === 'genre' ? canonicalGenres : group === 'theme' ? canonicalThemes : canonicalAwards;
   return books.filter((b) => fn(b).includes(value)).length;
 }
 
-/** Options (value + one-word label + count) for a facet group, present-only. */
-export function facetOptions(group: 'genre' | 'theme' | 'award'): FacetOption[] {
+/** Options (value + display label + count) for a facet group, present-only. */
+export function facetOptions(group: 'pathway' | 'genre' | 'theme' | 'award'): FacetOption[] {
+  if (group === 'pathway') {
+    return allPathways().map((value) => ({
+      value,
+      short: value,
+      count: countFor('pathway', value),
+    }));
+  }
   const values =
     group === 'genre' ? allGenres() : group === 'theme' ? allThemes() : allAwards();
   return values.map((value) => ({
@@ -264,14 +281,22 @@ export function filterBooks(active: ActiveFilters, source: Book[] = books): Book
     const genres = canonicalGenres(book);
     const themes = canonicalThemes(book);
     const awards = canonicalAwards(book);
+    const pathwayOk =
+      active.pathway.length === 0 || active.pathway.includes(book.pathway ?? '');
     const genreOk = active.genre.length === 0 || active.genre.some((g) => genres.includes(g));
     const themeOk = active.theme.length === 0 || active.theme.some((t) => themes.includes(t));
     const eraOk = active.era.length === 0 || active.era.includes(book.era);
     const awardOk = active.award.length === 0 || active.award.some((a) => awards.includes(a));
-    return genreOk && themeOk && eraOk && awardOk;
+    return pathwayOk && genreOk && themeOk && eraOk && awardOk;
   });
 }
 
 export function countActive(active: ActiveFilters): number {
-  return active.genre.length + active.theme.length + active.era.length + active.award.length;
+  return (
+    active.pathway.length +
+    active.genre.length +
+    active.theme.length +
+    active.era.length +
+    active.award.length
+  );
 }

@@ -53,7 +53,7 @@ export const deepDives3: Record<string, BookDeepDive> = {
         motivation:
           'Wickham is driven by a desire for money and for his own advancement, which he pursues through deceit and seduction.',
         arc:
-          'He functions as the charming villain whose lies fuel Elizabeth’s prejudice, and he is eventually exposed and contained through Darcy’s intervention.',
+          'He is the charming villain of the piece, and his lies feed Elizabeth’s prejudice for half the novel, until Darcy’s quiet intervention exposes and contains him.',
       },
     ],
     themeAnalysis: [
@@ -144,40 +144,40 @@ export const deepDives3: Record<string, BookDeepDive> = {
         name: 'Holden Caulfield',
         role: 'The sixteen-year-old narrator',
         motivation:
-          'Holden wants above all to protect innocence and to avoid the "phony" adult world, and beneath this lies a deeper need to cope with his grief and with his fear of growing up.',
+          'Holden wants above all to protect innocence — his sister’s, strange children’s, his own vanished childhood’s — and to keep clear of the "phony" adult world, and beneath this lies a deeper need to cope with his grief and with his fear of growing up.',
         arc:
-          'His defensive cynicism slowly cracks over the course of the novel to reveal the deep pain beneath it, and the ending offers a fragile hint of the possibility of healing.',
+          'Over three wandering days in New York his defensive cynicism cracks, encounter by failed encounter, to reveal the mourning boy beneath it; the novel leaves him in a rest home, telling the story as therapy and admitting he misses the very people he spent the whole book disdaining.',
       },
       {
         name: 'Phoebe Caulfield',
         role: 'Holden’s sharp and loving ten-year-old sister',
         motivation:
-          'Phoebe is motivated by a genuine desire to understand and to help her struggling brother.',
+          'Phoebe wants the truth from her brother — she sees through him instantly, demands to know whether he actually likes anything at all, and when he cannot answer, insists on going wherever he is running to.',
         arc:
-          'She is the one authentic connection that pulls Holden back from the edge, and she embodies the very innocence that he so desperately wants to protect.',
+          'She is the one person whose judgment Holden cannot dismiss, and her refusal to be left behind is what finally breaks his plan to disappear out west: he gives it up because he cannot let her share the cost of it. She is the one authentic connection that pulls him back from the edge, and she embodies the very innocence he wants to protect.',
       },
       {
         name: 'Allie Caulfield',
         role: 'Holden’s younger brother, who died of leukemia',
         motivation:
-          'Allie exists in the novel only in memory, so that he has no living motivation within the story itself.',
+          'Allie exists in the novel only in Holden’s memory, where he remains exactly what death made him: permanently eleven, permanently kind, the one person Holden can praise without irony.',
         arc:
-          'Though present only as a memory, his death is the unspoken wound that drives Holden’s grief and his obsession with lost innocence.',
+          'His real presence is an object — a left-handed baseball mitt covered in poems copied out in green ink so there would be something to read in the outfield — and a wound: the night Allie died, Holden broke every window in the garage with his fist. Everything Holden cannot say about grief, the novel says through that mitt and those scars.',
       },
       {
         name: 'Mr. Antolini',
         role: 'A former teacher whom Holden admires',
         motivation:
-          'Mr. Antolini wants to warn and to guide Holden away from the self-destructive path he sees the boy following.',
+          'Mr. Antolini wants to catch Holden before the fall he can see coming — he names it exactly, a fall where the falling man never feels himself hit bottom — and he offers his couch, his books, and the nearest thing to wisdom anyone hands the boy.',
         arc:
-          'He offers Holden real insight into his situation, but an ambiguous late-night gesture sends Holden fleeing in confusion, which only deepens the boy’s sense of distrust.',
+          'His advice is the best in the novel and arrives from its most compromised messenger: Holden wakes to find him stroking his head in the dark and flees in panic, then spends the next morning agonizing over whether he misread the gesture. The ambiguity is deliberate, and it costs Holden the one adult he had decided to trust.',
       },
     ],
     themeAnalysis: [
       {
         heading: 'Alienation and "phoniness"',
         body:
-          'Holden’s catch-all word "phony" names the hypocrisy and the performance that he believes he sees everywhere in the adult world, and his contempt functions as a defense mechanism, a way of rejecting the world before it can reject or hurt him.\n\nSalinger allows the reader to see, however, that Holden’s alienation is also partly self-imposed, a barrier he himself erects against his grief and against the frightening demands of growing up.',
+          'Holden’s catch-all word "phony" names the hypocrisy and the performance that he believes he sees everywhere in the adult world, and his contempt works as armor, a way of rejecting the world before it can reject or hurt him.\n\nSalinger allows the reader to see, however, that Holden’s alienation is also partly self-imposed, a barrier he himself erects against his grief and against the frightening demands of growing up.',
       },
       {
         heading: 'The preservation of innocence',
@@ -194,7 +194,7 @@ export const deepDives3: Record<string, BookDeepDive> = {
       {
         name: 'The red hunting hat',
         meaning:
-          'Holden’s distinctive red hat serves as a shield of individuality, which he tends to put on precisely when he feels most vulnerable and alone.',
+          'Holden’s distinctive red hat is his shield of individuality, and he pulls it on at precisely the moments when he feels most vulnerable and alone.',
       },
       {
         name: 'The ducks in Central Park',
@@ -277,9 +277,9 @@ export const deepDives3: Record<string, BookDeepDive> = {
         name: 'Mustapha Mond',
         role: 'The World Controller for Western Europe',
         motivation:
-          'Mond is motivated above all by a desire to preserve social stability at any cost.',
+          'Stability is Mond’s single, overriding goal, and he will pay any price in truth or beauty to keep it.',
         arc:
-          'He serves as the articulate voice of the system, a man who has knowingly chosen stability over truth and who is able to defend that choice with chilling intelligence.',
+          'He is the system given a voice: a man who has read the forbidden books, understood everything they offer, and chosen stability over truth anyway, a choice he can defend with chilling intelligence.',
       },
       {
         name: 'Lenina Crowne',
@@ -378,7 +378,7 @@ export const deepDives3: Record<string, BookDeepDive> = {
         name: 'Guy Montag',
         role: 'A fireman whose job is to burn books',
         motivation:
-          'Montag is motivated at first by simple pride in his work, and then increasingly by a growing hunger for meaning, truth, and genuine human connection.',
+          'Pride in his work carries Montag at first; what replaces it is a hunger for meaning, for truth, and for one genuine human connection.',
         arc:
           'He is transformed over the course of the novel from an unthinking enforcer of censorship into a fugitive defender of knowledge.',
       },
@@ -386,9 +386,9 @@ export const deepDives3: Record<string, BookDeepDive> = {
         name: 'Clarisse McClellan',
         role: 'A curious teenage neighbor',
         motivation:
-          'Clarisse is motivated by a simple but radical desire to notice, to wonder about, and to question the world around her.',
+          'What drives Clarisse is simple and, in this world, radical: she notices things, wonders about them, and asks why.',
         arc:
-          'She functions as the catalyst who reawakens Montag’s buried capacity for thought before she abruptly disappears from the story.',
+          'A few sidewalk conversations with her are enough to reawaken Montag’s buried capacity for thought; then she abruptly vanishes from the story, and her absence works on him as powerfully as her presence did.',
       },
       {
         name: 'Captain Beatty',
@@ -396,7 +396,7 @@ export const deepDives3: Record<string, BookDeepDive> = {
         motivation:
           'Beatty is motivated by a determination to enforce conformity, and, ironically for so well-read a man, he uses his own knowledge of books to argue against them.',
         arc:
-          'He serves as the articulate antagonist who explains the workings of the system, and, in a possible act of self-destruction, he allows Montag to kill him.',
+          'He is the antagonist who explains the system better than anyone else in it, and in his final confrontation he taunts Montag without ever reaching for a weapon, which many readers take for a deliberate choice to die.',
       },
       {
         name: 'Mildred Montag',
@@ -416,7 +416,7 @@ export const deepDives3: Record<string, BookDeepDive> = {
       {
         heading: 'Technology, distraction, and numbness',
         body:
-          'Through Mildred’s wall-sized screens and her ever-present earbuds, the novel depicts a population so anesthetized by entertainment that it can no longer bear silence or confront its own inner emptiness.\n\nClarisse, who simply notices and wonders about the world, stands as the human contrast to this pervasive numbness.',
+          'Through Mildred’s wall-sized screens and her ever-present earbuds, the novel depicts a population so anesthetized by entertainment that it can no longer bear silence or confront its own inner emptiness.\n\nClarisse, who simply notices and wonders about the world, is the human contrast to all this numbness.',
       },
       {
         heading: 'Knowledge, memory, and rebirth',
@@ -509,9 +509,9 @@ export const deepDives3: Record<string, BookDeepDive> = {
       },
       {
         name: 'Robert Walton',
-        role: 'The Arctic explorer who serves as the frame narrator',
+        role: 'The Arctic explorer whose letters frame the story',
         motivation:
-          'Walton is motivated by a hunger for glory and discovery that closely mirrors Victor’s own ambition.',
+          'The same hunger for glory and discovery that consumed Victor burns, at a lower flame, in Walton.',
         arc:
           'After he hears Victor’s cautionary tale, he chooses to turn his ship back, and so learns the very lesson that Victor never managed to learn.',
       },
@@ -519,7 +519,7 @@ export const deepDives3: Record<string, BookDeepDive> = {
         name: 'Elizabeth Lavenza',
         role: 'Victor’s adopted sister and bride',
         motivation:
-          'Elizabeth is motivated throughout by her love for and devotion to Victor.',
+          'Love for Victor, patient and unquestioning, is all that moves Elizabeth.',
         arc:
           'She remains an innocent victim of the tragedy, and her murder on her wedding night represents the creature’s ultimate act of revenge.',
       },
@@ -533,7 +533,7 @@ export const deepDives3: Record<string, BookDeepDive> = {
       {
         heading: 'Who is the real monster?',
         body:
-          'The novel’s great moral reversal lies in the fact that the creature begins as gentle and becomes violent only through abandonment and cruelty, and because he is given the most eloquent and sympathetic voice in the book, he is able to shift the blame from creation to creator.\n\nShelley makes clear that it is Victor’s failure of responsibility and compassion, rather than anything in the creature’s essential nature, that produces the tragedy.',
+          'The novel’s great moral reversal lies in the fact that the creature begins as gentle and becomes violent only through abandonment and cruelty, and because Shelley hands him the book’s most persuasive and affecting narration, he is able to shift the blame from creation to creator.\n\nShelley makes clear that it is Victor’s failure of responsibility and compassion, rather than anything in the creature’s essential nature, that produces the tragedy.',
       },
       {
         heading: 'Isolation and the need for connection',

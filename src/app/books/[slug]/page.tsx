@@ -5,6 +5,8 @@ import { books, getBook } from '@/data/books';
 import SectionBlock from '@/components/SectionBlock';
 import HighlightCard, { type HighlightPost } from '@/components/HighlightCard';
 import MarkReadButton from '@/components/MarkReadButton';
+import GetBookLinks from '@/components/GetBookLinks';
+import { em } from '@/lib/richtext';
 
 export function generateStaticParams() {
   return books.map((book) => ({ slug: book.slug }));
@@ -28,7 +30,7 @@ function Prose({ text }: { text: string }) {
   return (
     <div className="prose-guide mt-3">
       {text.split('\n\n').map((p, i) => (
-        <p key={i}>{p}</p>
+        <p key={i}>{em(p)}</p>
       ))}
     </div>
   );
@@ -65,13 +67,16 @@ export default async function BookGuidePage({
   const toc = dd
     ? [
         ['famous', 'Why it’s famous'],
+        ...(dd.centralIdea ? [['idea', 'Big idea']] : []),
         ['plot', 'Plot summary'],
+        ...(dd.timeline?.length ? [['timeline', 'Timeline']] : []),
         ['characters', 'Characters'],
         ['themes', 'Themes'],
         ['motifs', 'Symbols & motifs'],
         ['style', 'Literary analysis'],
         ['quotes', 'Quotes'],
         ['today', 'Today (2026)'],
+        ...(dd.controversial ? [['memorable', 'Memorable']] : []),
         ['study', 'Study questions'],
         ['author', 'The author'],
       ]
@@ -110,6 +115,11 @@ export default async function BookGuidePage({
             </div>
           )}
           <div className="mt-5 flex flex-wrap gap-2">
+            {book.pathway && (
+              <span className="rounded-full bg-white/95 px-3 py-1 text-sm font-bold text-ink shadow-sm">
+                🧭 {book.pathway}
+              </span>
+            )}
             {book.themes.map((tag) => (
               <span
                 key={tag}
@@ -119,8 +129,9 @@ export default async function BookGuidePage({
               </span>
             ))}
           </div>
-          <div className="mt-6">
+          <div className="mt-6 flex flex-wrap items-center gap-3">
             <MarkReadButton slug={book.slug} title={book.title} />
+            <GetBookLinks title={book.title} author={book.author} />
           </div>
         </div>
       </header>
@@ -143,11 +154,14 @@ export default async function BookGuidePage({
       )}
 
       <div className="mx-auto max-w-4xl space-y-12 px-4 py-10">
-        {/* Overview / nutshell */}
-        <section>
-          <SectionHeading id="overview">Overview</SectionHeading>
-          <Prose text={book.summary} />
-        </section>
+        {/* Overview only for books without the rich guide — "What makes it
+            famous" plus the plot summary cover it on deep-dive pages. */}
+        {!dd && (
+          <section>
+            <SectionHeading id="overview">Overview</SectionHeading>
+            <Prose text={book.summary} />
+          </section>
+        )}
 
         {dd ? (
           <>
@@ -157,18 +171,69 @@ export default async function BookGuidePage({
               <Prose text={dd.whatMakesItFamous} />
             </section>
 
+            {/* 1b. The central idea + key takeaways */}
+            {(dd.centralIdea || (dd.keyInsights && dd.keyInsights.length > 0)) && (
+              <section>
+                <SectionHeading id="idea">🎯 The central idea</SectionHeading>
+                {dd.centralIdea && <Prose text={dd.centralIdea} />}
+                {dd.keyInsights && dd.keyInsights.length > 0 && (
+                  <ul className="mt-5 space-y-3">
+                    {dd.keyInsights.map((insight, i) => (
+                      <li
+                        key={i}
+                        className="flex gap-3 rounded-2xl bg-white p-4 shadow-card ring-1 ring-ink/5"
+                      >
+                        <span aria-hidden className="mt-0.5 font-bold text-spark-deep">
+                          ✦
+                        </span>
+                        <p className="text-[17px] leading-relaxed text-ink/85">{em(insight)}</p>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </section>
+            )}
+
             {/* 2. Plot summary */}
             <section>
               <SectionHeading id="plot">📖 Plot summary</SectionHeading>
-              <p className="mt-1 text-ink/60">
-                What happens, section by section — with the major turning points.
-              </p>
               <div className="mt-4 space-y-6">
                 {dd.plotSummary.map((s) => (
                   <SectionBlock key={s.heading} section={s} />
                 ))}
               </div>
             </section>
+
+            {/* 2b. Story timeline — the arc beat by beat, dilemma + climax marked */}
+            {dd.timeline && dd.timeline.length > 0 && (
+              <section>
+                <SectionHeading id="timeline">🧭 Story timeline</SectionHeading>
+                <ol className="ml-2 mt-6 border-l-2 border-spark/30">
+                  {dd.timeline.map((t, i) => {
+                    const key = t.stage.toLowerCase();
+                    const hot = key.includes('climax') || key.includes('dilemma');
+                    return (
+                      <li key={i} className="relative pb-7 pl-7 last:pb-0">
+                        <span
+                          aria-hidden
+                          className={`absolute -left-[9px] top-1 h-4 w-4 rounded-full ring-4 ring-parchment ${
+                            hot ? 'bg-spark-deep' : 'bg-spark/70'
+                          }`}
+                        />
+                        <p
+                          className={`text-sm font-bold uppercase tracking-wide ${
+                            hot ? 'text-spark-deep' : 'text-ink/50'
+                          }`}
+                        >
+                          {t.stage}
+                        </p>
+                        <p className="mt-1 text-[17px] leading-relaxed text-ink/85">{em(t.beat)}</p>
+                      </li>
+                    );
+                  })}
+                </ol>
+              </section>
+            )}
 
             {/* 3. Character analysis */}
             <section>
@@ -180,14 +245,14 @@ export default async function BookGuidePage({
                     className="rounded-2xl bg-white p-5 shadow-card ring-1 ring-ink/5"
                   >
                     <h3 className="font-serif text-lg font-bold text-ink">{c.name}</h3>
-                    <p className="text-sm font-medium text-spark-deep">{c.role}</p>
-                    <p className="mt-2 text-sm text-ink/75">
+                    <p className="text-base font-medium text-spark-deep">{c.role}</p>
+                    <p className="mt-2 text-base text-ink/75">
                       <span className="font-semibold text-ink">Motivation: </span>
-                      {c.motivation}
+                      {em(c.motivation)}
                     </p>
-                    <p className="mt-1.5 text-sm text-ink/75">
+                    <p className="mt-1.5 text-base text-ink/75">
                       <span className="font-semibold text-ink">Arc: </span>
-                      {c.arc}
+                      {em(c.arc)}
                     </p>
                   </div>
                 ))}
@@ -197,7 +262,6 @@ export default async function BookGuidePage({
             {/* 4. Themes */}
             <section>
               <SectionHeading id="themes">💡 Themes</SectionHeading>
-              <p className="mt-1 text-ink/60">The big ideas the author explores.</p>
               <div className="mt-4 space-y-6">
                 {dd.themeAnalysis.map((s) => (
                   <SectionBlock key={s.heading} section={s} />
@@ -214,8 +278,8 @@ export default async function BookGuidePage({
                     key={m.name}
                     className="rounded-2xl border border-ink/10 bg-white/70 p-4"
                   >
-                    <h3 className="font-serif text-base font-bold text-ink">{m.name}</h3>
-                    <p className="mt-1 text-sm text-ink/75">{m.meaning}</p>
+                    <h3 className="font-serif text-lg font-bold text-ink">{m.name}</h3>
+                    <p className="mt-1 text-base text-ink/75">{em(m.meaning)}</p>
                   </div>
                 ))}
               </div>
@@ -224,7 +288,6 @@ export default async function BookGuidePage({
             {/* 6. Literary analysis (style) */}
             <section>
               <SectionHeading id="style">✍️ Literary analysis</SectionHeading>
-              <p className="mt-1 text-ink/60">Writing style, tone, setting, and devices.</p>
               <div className="mt-4 space-y-6">
                 {dd.style.map((s) => (
                   <SectionBlock key={s.heading} section={s} />
@@ -250,12 +313,12 @@ export default async function BookGuidePage({
           <div className="mt-4 space-y-4">
             {book.quotes.map((q, i) => (
               <figure key={i} className="rounded-2xl bg-white p-5 shadow-card ring-1 ring-ink/5">
-                <blockquote className="border-l-4 border-spark pl-4 font-serif text-lg italic text-ink">
+                <blockquote className="border-l-4 border-spark pl-4 font-serif text-xl italic leading-relaxed text-ink">
                   &ldquo;{q.quote}&rdquo;
                 </blockquote>
-                <figcaption className="mt-3 pl-4 text-sm text-ink/70">
+                <figcaption className="mt-3 pl-4 text-base text-ink/70">
                   {q.speaker && <span className="font-semibold text-ink">— {q.speaker}. </span>}
-                  {q.significance}
+                  {em(q.significance)}
                 </figcaption>
               </figure>
             ))}
@@ -274,9 +337,16 @@ export default async function BookGuidePage({
           </div>
         </section>
 
-        {/* 8. Study questions + author (deep-dive only) */}
+        {/* 8. Memorable & controversial + study questions + author (deep-dive only) */}
         {dd && (
           <>
+            {dd.controversial && (
+              <section>
+                <SectionHeading id="memorable">🔥 Memorable &amp; controversial</SectionHeading>
+                <Prose text={dd.controversial} />
+              </section>
+            )}
+
             <section>
               <SectionHeading id="study">✏️ Study questions</SectionHeading>
               <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2">
@@ -290,7 +360,7 @@ export default async function BookGuidePage({
                       .map((q, i) => (
                         <li
                           key={i}
-                          className="rounded-xl bg-white/70 p-3 text-sm text-ink/80 ring-1 ring-ink/5"
+                          className="rounded-xl bg-white/70 p-3 text-base text-ink/80 ring-1 ring-ink/5"
                         >
                           {q.prompt}
                         </li>
@@ -307,7 +377,7 @@ export default async function BookGuidePage({
                       .map((q, i) => (
                         <li
                           key={i}
-                          className="rounded-xl bg-white/70 p-3 text-sm text-ink/80 ring-1 ring-ink/5"
+                          className="rounded-xl bg-white/70 p-3 text-base text-ink/80 ring-1 ring-ink/5"
                         >
                           {q.prompt}
                         </li>

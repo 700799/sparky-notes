@@ -27,7 +27,7 @@ export const deepDives5: Record<string, BookDeepDive> = {
         name: 'Odysseus',
         role: 'The epic’s hero, king of Ithaca',
         motivation:
-          'Odysseus is driven above all by his longing to return home to his wife, his son, and his kingdom, and he survives by means of his famous cunning and adaptability rather than through sheer strength.',
+          'Above everything, Odysseus longs to return home to his wife, his son, and his kingdom, and he survives by his famous cunning and adaptability rather than by sheer strength.',
         arc:
           'He endures a decade of trials, loses all of his companions, and learns hard lessons in patience and self-control before he can reclaim his home and his identity.',
       },
@@ -51,7 +51,7 @@ export const deepDives5: Record<string, BookDeepDive> = {
         name: 'Athena',
         role: 'The goddess of wisdom who protects Odysseus',
         motivation:
-          'Athena is motivated by her admiration for Odysseus’s cleverness and by her desire to see him restored to his rightful home.',
+          'Admiration for Odysseus’s cleverness moves Athena, along with her wish to see him restored to his rightful home.',
         arc:
           'She intervenes repeatedly throughout the epic, guiding both Telemachus and Odysseus and embodying the divine favor that rewards intelligence and proper conduct.',
       },
@@ -82,7 +82,7 @@ export const deepDives5: Record<string, BookDeepDive> = {
       {
         name: 'The bow of Odysseus',
         meaning:
-          'The great bow that only the true Odysseus is able to string serves as the decisive sign of his identity and the instrument of his revenge against the suitors.',
+          'Only the true Odysseus can string the great bow, which makes it the decisive proof of his identity and then the instrument of his revenge against the suitors.',
       },
       {
         name: 'The sea',
@@ -121,7 +121,7 @@ export const deepDives5: Record<string, BookDeepDive> = {
 
   'things-fall-apart': {
     whatMakesItFamous:
-      '*Things Fall Apart* is the most widely read work of African literature and a landmark of postcolonial fiction, the book that, more than any other, allowed African storytelling to answer back to the European literature that had so long misrepresented the continent. It has sold many millions of copies, been translated into dozens of languages, and become a standard text in classrooms around the world.\n\nIts fame rests on the way Chinua Achebe renders a complex, fully realized Igbo society in all its richness before colonialism arrives to dismantle it, refuting the colonial myth of a "dark continent" without culture, and on the tragic power of its central figure, Okonkwo, whose personal downfall mirrors the larger collapse of his world.',
+      '*Things Fall Apart* is the most widely read work of African literature and a landmark of postcolonial fiction, the book that, more than any other, allowed African storytelling to answer back to the European literature that had so long misrepresented the continent. It has sold many millions of copies, been translated into dozens of languages, and become a standard text in classrooms around the world.\n\nAchebe’s achievement is a complex, fully realized Igbo society rendered in all its richness before colonialism arrives to dismantle it — a standing refutation of the colonial myth of a "dark continent" without culture — and, in Okonkwo, a tragic central figure whose personal downfall mirrors the larger collapse of his world.',
     plotSummary: [
       {
         heading: 'The world of Umuofia',
@@ -144,7 +144,7 @@ export const deepDives5: Record<string, BookDeepDive> = {
         name: 'Okonkwo',
         role: 'A respected leader and warrior of Umuofia',
         motivation:
-          'Okonkwo is driven above all by his terror of weakness and failure, a terror rooted in his determination never to resemble his gentle, improvident father.',
+          'Terror of weakness and failure rules Okonkwo, a terror rooted in his determination never to resemble his gentle, improvident father.',
         arc:
           'His rigid, fear-driven nature, which brings him status in the old world, leaves him unable to adapt to the arrival of the colonizers, and this inflexibility ultimately destroys him.',
       },
@@ -160,9 +160,9 @@ export const deepDives5: Record<string, BookDeepDive> = {
         name: 'Obierika',
         role: 'Okonkwo’s thoughtful friend',
         motivation:
-          'Obierika is motivated by loyalty to his friend and by a reflective concern for the fate of his people.',
+          'Loyalty to his friend guides Obierika, together with a reflective concern for the fate of his people.',
         arc:
-          'He serves as the novel’s voice of reason and reflection, questioning some of the clan’s customs and articulating the tragedy of how the colonizers have divided the people.',
+          'He is the novel’s voice of reason and reflection, willing to question some of the clan’s customs, and it falls to him to give words to the tragedy of a people divided by the colonizers.',
       },
       {
         name: 'Mr. Brown and Reverend Smith',
@@ -182,12 +182,12 @@ export const deepDives5: Record<string, BookDeepDive> = {
       {
         heading: 'Masculinity and the fear of weakness',
         body:
-          'Okonkwo’s tragic flaw is his rigid, fear-driven conception of masculinity, since he is determined never to resemble his "feminine," gentle father, and so he equates emotion with weakness and rules his family through fear.\n\nAchebe ties Okonkwo’s personal downfall directly to this inflexibility, since the same rigidity that brings him status in the old world leaves him unable to bend with a changing one.',
+          'Okonkwo’s tragic flaw is his rigid, fear-driven conception of masculinity, since he is determined never to resemble his "feminine," gentle father, and so he equates emotion with weakness and rules his family through fear.\n\nAchebe ties Okonkwo’s personal downfall directly to this inflexibility, since the same rigidity that won him rank in the old world leaves him unable to bend with a changing one.',
       },
       {
         heading: 'Tradition, change, and tragic inevitability',
         body:
-          'The novel dramatizes a genuine clash of cultures in which the Igbo world is neither idealized nor demonized, since its own internal tensions, including its treatment of outcasts, of twins, and of the powerless, help to explain why some of its members welcome the new faith.\n\nAchebe presents the collision of the two worlds as a true tragedy, in which a complex society is undone partly by colonial force and partly by its own fault lines.',
+          'The novel dramatizes a genuine clash of cultures in which the Igbo world is neither idealized nor demonized: its own internal tensions, including its treatment of outcasts, of twins, and of the powerless, help to explain why some of its members welcome the new faith.\n\nAchebe presents the collision of the two worlds as a true tragedy, in which a complex society is undone partly by colonial force and partly by its own fault lines.',
       },
     ],
     motifs: [
@@ -238,7 +238,7 @@ export const deepDives5: Record<string, BookDeepDive> = {
 
   'the-crucible': {
     whatMakesItFamous:
-      '*The Crucible* is one of the most frequently staged and most widely taught American plays, famous both as a gripping dramatization of the 1692 Salem witch trials and as a thinly veiled allegory of the anti-Communist "witch hunts" of the McCarthy era during which Arthur Miller wrote it. The very phrase "witch hunt" owes much of its modern political currency to the play’s enduring power.\n\nIts fame rests on its searching portrait of how fear and hysteria can overwhelm reason and due process in a community, and on the moral heroism of John Proctor, whose final refusal to sign a false confession has become one of the great statements of personal integrity in the American theater.',
+      '*The Crucible* is one of the most frequently staged and most widely taught American plays, famous both as a gripping dramatization of the 1692 Salem witch trials and as a thinly veiled allegory of the anti-Communist "witch hunts" of the McCarthy era during which Arthur Miller wrote it. The very phrase "witch hunt" owes much of its modern political currency to the play’s enduring power.\n\nWhat keeps the play alive is its searching portrait of how fear and hysteria can overwhelm reason and due process in a community, together with the moral heroism of John Proctor, whose final refusal to sign a false confession has become one of the great statements of personal integrity in the American theater.',
     plotSummary: [
       {
         heading: 'Accusation in Salem',
@@ -269,7 +269,7 @@ export const deepDives5: Record<string, BookDeepDive> = {
         name: 'Abigail Williams',
         role: 'The young woman who leads the accusations',
         motivation:
-          'Abigail is driven by her desire for John Proctor and by her determination to escape punishment and to seize power through the accusations she makes.',
+          'Desire for John Proctor drives Abigail, along with her determination to escape punishment and to seize power through the accusations she makes.',
         arc:
           'She manipulates the hysteria with increasing boldness, and when her schemes finally collapse she flees Salem, having helped to send innocent people to their deaths.',
       },
@@ -277,7 +277,7 @@ export const deepDives5: Record<string, BookDeepDive> = {
         name: 'Elizabeth Proctor',
         role: 'John Proctor’s honest wife',
         motivation:
-          'Elizabeth is motivated by her integrity and by her loyalty to her husband, even after the betrayal of his affair.',
+          'Integrity and loyalty to her husband govern Elizabeth, even after the betrayal of his affair.',
         arc:
           'She moves from cold resentment of John toward a hard-won forgiveness, and her single uncharacteristic lie, told to protect him, tragically backfires.',
       },
@@ -294,7 +294,7 @@ export const deepDives5: Record<string, BookDeepDive> = {
       {
         heading: 'Mass hysteria and moral panic',
         body:
-          'The play anatomizes the way fear, once it has been ignited, becomes self-sustaining and devours an entire community, since accusation comes to equal guilt, any denial is taken as further proof of guilt, and even to question the panic is to fall under suspicion.\n\nMiller shows how social hysteria can collapse reason and due process, turning ordinary neighbors into accusers and victims with terrifying speed.',
+          'The play anatomizes fear as a thing with momentum: once the first accusations succeed, the hysteria sustains itself, and even to question the proceedings is to fall under suspicion. The fate of Mary Warren is Miller’s cruelest demonstration — she comes to court to tell the truth, and when the other girls turn their screaming performance against her, she saves herself by rejoining them and denouncing Proctor, the man who brought her.\n\nMiller shows how social hysteria collapses reason and due process, turning ordinary neighbors into accusers and victims with terrifying speed — and he is careful to show that many participants are not cynics but believers, which is what makes the machine so hard to stop.',
       },
       {
         heading: 'Integrity and the value of a name',
@@ -311,7 +311,7 @@ export const deepDives5: Record<string, BookDeepDive> = {
       {
         name: 'The witch hunt',
         meaning:
-          'The hunt for witches functions as the play’s governing image of a moral panic in which accusation outruns evidence, and it has given modern politics its enduring metaphor.',
+          'The hunt for witches gives the play its governing image: a moral panic in which accusation outruns evidence. It is from this play, as much as from history, that modern politics takes the metaphor.',
       },
       {
         name: 'Spectral evidence',
@@ -394,7 +394,7 @@ export const deepDives5: Record<string, BookDeepDive> = {
         name: 'Edgar Linton',
         role: 'The gentle master of Thrushcross Grange',
         motivation:
-          'Edgar is motivated by his genuine, civilized love for Catherine and by his wish to protect his family and his estate.',
+          'What moves Edgar is a genuine, civilized love for Catherine, and the wish to protect his family and his estate.',
         arc:
           'He represents the refined, conventional world set against Heathcliff’s wildness, and he is ultimately powerless to protect those he loves from Heathcliff’s revenge.',
       },
@@ -402,7 +402,7 @@ export const deepDives5: Record<string, BookDeepDive> = {
         name: 'Nelly Dean',
         role: 'The housekeeper and principal narrator',
         motivation:
-          'Nelly is motivated by her involvement in the lives of both families and by her role in recounting their history to Lockwood.',
+          'Nelly has spent her life entangled in the affairs of both households, and it is she who decides what Lockwood, and through him the reader, will hear of their history.',
         arc:
           'As an interested and not entirely reliable narrator, she shapes the reader’s understanding of events even as she participates in them.',
       },
@@ -472,7 +472,7 @@ export const deepDives5: Record<string, BookDeepDive> = {
 
   'beloved': {
     whatMakesItFamous:
-      '*Beloved* is widely regarded as Toni Morrison’s masterpiece and as one of the most important American novels of the twentieth century, a book that won the Pulitzer Prize in 1988 and contributed substantially to Morrison’s Nobel Prize in Literature in 1993. It gave searing literary form to the trauma of American slavery, and it is dedicated to the "Sixty Million and more" who died because of it.\n\nThe novel’s fame rests on the way Morrison fuses brutal historical reality with the techniques of ghost story and magical realism, on the unflinching moral complexity of its central act, and on the sheer power of its prose, which together make it a cornerstone of American literature and a frequent presence in both classrooms and the debates over what books should be taught.',
+      '*Beloved* is widely regarded as Toni Morrison’s masterpiece and as one of the most important American novels of the twentieth century, a book that won the Pulitzer Prize in 1988 and contributed substantially to Morrison’s Nobel Prize in Literature in 1993. It gave searing literary form to the trauma of American slavery, and it opens with a stark dedication: "Sixty Million and more."\n\nWhat earned the novel its stature is Morrison’s fusion of brutal historical reality with the techniques of ghost story and magical realism, the unflinching moral complexity of its central act, and the sheer power of its prose — together they make it a cornerstone of American literature and a frequent presence in both classrooms and the debates over what books should be taught.',
     plotSummary: [
       {
         heading: 'A haunted house in Ohio',
@@ -495,7 +495,7 @@ export const deepDives5: Record<string, BookDeepDive> = {
         name: 'Sethe',
         role: 'A formerly enslaved woman, the novel’s protagonist',
         motivation:
-          'Sethe is driven by a fierce, absolute maternal love and by her determination that her children will never be subjected to the horrors of slavery that she herself endured.',
+          'A fierce, absolute maternal love drives Sethe, and with it the determination that her children will never be subjected to the horrors of slavery she herself endured.',
         arc:
           'She is nearly destroyed by guilt over the killing of her daughter and by her obsession with Beloved, before the community’s intervention offers her the possibility of release and self-reclamation.',
       },
@@ -505,7 +505,7 @@ export const deepDives5: Record<string, BookDeepDive> = {
         motivation:
           'Beloved hungers for Sethe’s love and attention, demanding recompense for the life that was taken from her.',
         arc:
-          'She functions as both the murdered child returned and an embodiment of the collective trauma of slavery, growing ever more demanding until the community drives her away.',
+          'She is at once the murdered child returned and the collective trauma of slavery given a body, and she grows ever more demanding until the community drives her away.',
       },
       {
         name: 'Denver',
@@ -584,12 +584,12 @@ export const deepDives5: Record<string, BookDeepDive> = {
       { prompt: 'Examine the role of the community of women in the novel’s climax and its vision of healing.', type: 'essay' },
     ],
     aboutAuthor:
-      'Toni Morrison (1931–2019) was an American novelist, editor, and professor who became, in 1993, the first Black woman to win the Nobel Prize in Literature. She drew the central event of *Beloved*, published in 1987, from the true historical case of Margaret Garner, an enslaved woman who killed her own child rather than see her returned to slavery, and she dedicated the novel to the "Sixty Million and more" who died because of the slave trade.\n\nAs an editor at a major publishing house earlier in her career, Morrison had worked to bring Black voices into print, and as a novelist she set out to write the interior lives and histories that American literature had long ignored. *Beloved* is generally considered her masterpiece, and it remains both a touchstone of American literature and, because of its unflinching portrayal of slavery, a frequent subject of the debates over which books should be taught in schools.',
+      'Toni Morrison (1931–2019) was an American novelist, editor, and professor who became, in 1993, the first Black woman to win the Nobel Prize in Literature. She drew the central event of *Beloved*, published in 1987, from the true historical case of Margaret Garner, an enslaved woman who killed her own daughter rather than let the slave catchers carry her back, and she dedicated the novel to the "Sixty Million and more" who died because of the slave trade.\n\nAs an editor at a major publishing house earlier in her career, Morrison had worked to bring Black voices into print, and as a novelist she set out to write the interior lives and histories that American literature had long ignored. *Beloved* is generally considered her masterpiece, and it remains both a touchstone of American literature and, because of its unflinching portrayal of slavery, a frequent subject of the debates over which books should be taught in schools.',
   },
 
   'their-eyes-were-watching-god': {
     whatMakesItFamous:
-      '*Their Eyes Were Watching God* is a landmark of African American literature and a foundational text of Black feminist writing, celebrated for its luminous portrait of a Black woman’s search for love, voice, and selfhood in the early-twentieth-century South. Though it was largely neglected and even dismissed when it first appeared in 1937, it was rediscovered decades later, in large part through the advocacy of the writer Alice Walker, and has since become a classic taught around the world.\n\nIts fame rests on the beauty of Zora Neale Hurston’s prose, which blends a lyrical narrative voice with the authentic dialect and folklore of the rural Black South, and on its heroine, Janie Crawford, whose journey toward self-definition made the novel a touchstone for later generations of writers and readers.',
+      '*Their Eyes Were Watching God* is a landmark of African American literature and a foundational text of Black feminist writing, celebrated for its luminous portrait of a Black woman’s search for love, voice, and selfhood in the early-twentieth-century South. Though it was largely neglected and even dismissed when it first appeared in 1937, it was rediscovered decades later, in large part through the advocacy of the writer Alice Walker, and has since become a classic taught around the world.\n\nMuch of its fame comes from the beauty of Zora Neale Hurston’s prose, which blends a lyrical narrative voice with the authentic dialect and folklore of the rural Black South, and much from its heroine, Janie Crawford, whose journey toward self-definition made the novel a touchstone for later generations of writers and readers.',
     plotSummary: [
       {
         heading: 'A story told on the porch',
@@ -628,7 +628,7 @@ export const deepDives5: Record<string, BookDeepDive> = {
         name: 'Joe Starks',
         role: 'Janie’s ambitious second husband',
         motivation:
-          'Joe is driven by ambition and by a hunger for status and control, both over the town he comes to govern and over his wife.',
+          'Ambition and a hunger for status and control drive Joe, over the town he comes to govern and over his wife alike.',
         arc:
           'He rises to become mayor but reduces Janie to a silent possession, and his need for dominance hollows out their marriage long before his death frees her.',
       },
@@ -636,7 +636,7 @@ export const deepDives5: Record<string, BookDeepDive> = {
         name: "Janie's grandmother (Nanny)",
         role: 'The grandmother who raises Janie',
         motivation:
-          'Nanny is motivated by a desire to secure Janie’s safety and material security in a dangerous world, having herself suffered under slavery.',
+          'Having herself suffered under slavery, Nanny wants above all to see Janie safe and materially secure in a dangerous world.',
         arc:
           'She sets Janie’s life on its initial course by marrying her off young for security, embodying an older generation’s hard-won but constraining vision of survival.',
       },
@@ -677,7 +677,7 @@ export const deepDives5: Record<string, BookDeepDive> = {
       {
         name: 'The porch',
         meaning:
-          'The store porch, where the townspeople gather to talk and tell stories, represents the communal life and the power of speech from which Joe excludes Janie and which she eventually rejoins.',
+          'The store porch, where the townspeople gather to talk and tell stories, is the seat of communal life and of the power of speech, the very things Joe shuts Janie out of and that she eventually rejoins.',
       },
     ],
     style: [

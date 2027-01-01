@@ -42,12 +42,12 @@ export const awardWinners: Book[] = [
       {
         heading: 'Propaganda and Disinformation',
         body:
-          'The novel’s depiction of how the Nazi regime used controlled language and book burning to manipulate a population resonates with 2026 concerns about disinformation, propaganda, and the deliberate distortion of truth on a mass scale. Liesel’s rescue of books from the bonfire reads as a defense of free thought against organized censorship.',
+          'The regime in the novel conquers with language before it conquers with tanks — controlled words, burned books, a population talked into hatred. Readers in 2026, living amid industrial-scale disinformation, do not need the parallel explained. Liesel pulling a smoldering book from the bonfire remains one of fiction’s cleanest images of free thought refusing to die quietly.',
       },
       {
         heading: 'Refugees and Sheltering the Persecuted',
         body:
-          'The Hubermanns’ decision to hide Max at the risk of their own lives speaks directly to ongoing debates about offering sanctuary to refugees and the persecuted, and about the moral courage required of ordinary people who choose to protect the vulnerable when doing so is dangerous.',
+          'The Hubermanns hide Max knowing the price of discovery, and their choice still frames the hardest question in every refugee debate: what do ordinary people owe the persecuted stranger when protecting them carries real risk? The novel’s answer is not a lecture but a basement, a hidden man, and a family that decided he was worth it.',
       },
     ],
     quotes: [
@@ -55,13 +55,13 @@ export const awardWinners: Book[] = [
         quote: 'I have hated the words and I have loved them, and I hope I have made them right.',
         speaker: 'Liesel',
         significance:
-          'Captures the novel’s central theme that words carry the power both to harm and to heal.',
+          'Liesel writes this at the end of her own book, having watched words burn cities and save a man in a basement; it is the novel’s verdict on language in a single sentence.',
       },
       {
         quote: 'I am haunted by humans.',
         speaker: 'Death',
         significance:
-          'The narrator’s closing line, expressing his bafflement at humanity’s capacity for both cruelty and grace.',
+          'Death closes the novel with this confession — after centuries of collecting souls, it is the living who remain beyond his understanding.',
       },
     ],
     highlights: [
@@ -118,12 +118,12 @@ export const awardWinners: Book[] = [
       {
         heading: 'Police Violence and Black Lives Matter',
         body:
-          'The novel is inseparable from the Black Lives Matter movement and the ongoing national reckoning over police killings of unarmed Black Americans, and it gives an intimate, human dimension to the headlines, protests, and debates that have continued through 2026.',
+          'The novel arrived in the middle of the Black Lives Matter era and cannot be read apart from it. What it adds to the headlines is interiority: the reader is in the passenger seat at the traffic stop, at the kitchen table afterward, inside the fear of the one witness — the human scale the cable-news version of these stories never has time for.',
       },
       {
         heading: 'Activism and Youth Voice',
         body:
-          'Starr’s transformation into an activist reflects the prominent role young people have taken in 2026 social movements, from protest organizing to using social media to demand accountability, and it models how an individual voice can become part of a larger fight for justice.',
+          'Young people have led most of the decade’s protest movements, organizing marches and forcing accountability one viral video at a time, and Starr is their fictional forerunner. Her arc — from terrified silence to a bullhorn on a car roof — is a working diagram of how one voice joins a movement without being swallowed by it.',
       },
     ],
     quotes: [
@@ -131,12 +131,12 @@ export const awardWinners: Book[] = [
         quote: 'What’s the point of having a voice if you’re gonna be silent in those moments you shouldn’t be?',
         speaker: 'Starr',
         significance:
-          'Encapsulates the novel’s central lesson about the responsibility to speak out against injustice.',
+          'Starr asks herself this question at the novel’s hinge, and her answer — testifying, then speaking at the protest — is the whole book in action.',
       },
       {
         quote: 'Brave doesn’t mean you’re not scared. It means you go on even though you’re scared.',
         significance:
-          'Reframes courage as action taken in spite of fear, which defines Starr’s journey.',
+          'The line redefines bravery for Starr at the moment she needs it most: not the absence of fear, but motion through it.',
       },
     ],
     highlights: [
@@ -176,12 +176,12 @@ export const awardWinners: Book[] = [
       {
         heading: 'Nature as Refuge and Teacher',
         body:
-          'The marsh is almost a character in its own right, serving as Kya’s refuge, her teacher, and her family when human beings fail her. Owens, herself a wildlife scientist, uses the natural world both as a richly detailed setting and as a lens through which Kya understands human behavior, including survival, mating, and isolation.',
+          'The marsh is almost a character in its own right — Kya’s refuge, her teacher, and finally her family when the human one fails her. Owens, herself a wildlife scientist, uses the natural world both as a richly detailed setting and as a lens through which Kya understands human behavior, including survival, mating, and isolation.',
       },
       {
         heading: 'Isolation and Prejudice',
         body:
-          'The novel examines how a community’s prejudice against an outsider, the so-called "Marsh Girl," shapes both Kya’s life and the murder investigation. Her profound isolation produces both her remarkable self-reliance and her deep loneliness, and the town’s readiness to assume her guilt exposes the cruelty of social judgment.',
+          'A whole town’s prejudice against the so-called "Marsh Girl" shapes both Kya’s life and, when Chase Andrews turns up dead, the rush to accuse her. Her profound isolation produces both her remarkable self-reliance and her deep loneliness, and the town’s readiness to assume her guilt exposes the cruelty of social judgment.',
       },
       {
         heading: 'Dual Timelines and the Mystery Structure',
@@ -193,25 +193,42 @@ export const awardWinners: Book[] = [
       {
         heading: 'Connection to the Natural World',
         body:
-          'The novel’s deep reverence for the marsh ecosystem resonates with 2026 concerns about environmental conservation, the loss of wild places, and the human need for connection to nature in an increasingly digital age.',
+          'Owens writes the marsh the way a scientist in love writes: every heron and tide documented, nothing wasted. That reverence landed with millions of readers precisely when wild places were vanishing and screens were claiming the rest of life — part of the book’s astonishing sales is simple homesickness for the natural world.',
       },
       {
         heading: 'Judging the Outsider',
         body:
-          'The town’s rush to condemn Kya because she is poor, isolated, and different speaks to enduring questions about how communities treat outsiders and the marginalized, and about the way prejudice can shape who is believed and who is blamed.',
+          'Barkley Cove condemns Kya long before the trial does — she is poor, strange, and alone, which in any small town amounts to an indictment. The novel keeps asking who gets believed and who gets blamed, and the answer it dramatizes, that suspicion pools around whoever is most different, has not dated at all.',
       },
     ],
     quotes: [
       {
         quote: 'Sometimes she heard night-sounds she didn’t know or jumped from lightning too close, but whenever she stumbled, it was the land who caught her.',
         significance:
-          'Expresses the novel’s central idea that nature becomes Kya’s true family and protector.',
+          'Here the novel states its quiet thesis: when every person leaves, the land itself steps in as Kya’s family and protector.',
       },
       {
         quote: 'I never hated people. They hated me.',
         speaker: 'Kya',
         significance:
-          'Captures the prejudice and isolation that define Kya’s life among the townspeople.',
+          'Kya says this at her trial, and the simple reversal — she never hated first — indicts the town more effectively than any speech could.',
+      },
+      {
+        quote:
+          'Marsh is not swamp. Marsh is a space of light, where grass grows in water, and water flows into the sky.',
+        significance:
+          'The novel’s opening distinction is a defense of its heroine disguised as geography: the place the town despises as swamp is, seen properly, luminous — and so, the book will argue, is the girl who lives in it.',
+      },
+      {
+        quote: 'I wasn’t aware that words could hold so much. I didn’t know a sentence could be so full.',
+        speaker: 'Kya',
+        significance:
+          'Kya’s astonishment at her first read sentence measures everything she was denied — school, family, company — and everything she will build for herself, including the books she eventually publishes.',
+      },
+      {
+        quote: 'Autumn leaves don’t fall, they fly. They take their time and wander on this their only chance to soar.',
+        significance:
+          'The line shows the habit of mind the marsh taught Kya — finding agency and grace in what everyone else reads as decline — and it is the register in which the novel asks to be read.',
       },
     ],
     highlights: [
@@ -251,7 +268,7 @@ export const awardWinners: Book[] = [
       {
         heading: 'The Immigrant and the Permanent Outsider',
         body:
-          'The novel explores the particular plight of ethnic Koreans in Japan, the "Zainichi," who remained stateless outsiders across generations despite being born and raised in Japan. Lee uses the family’s experience to examine identity, belonging, and the painful reality of discrimination that does not fade with assimilation.',
+          'Ethnic Koreans in Japan — the Zainichi — remained stateless outsiders for generations, no matter how many of them were born, raised, and buried on Japanese soil. Lee builds the whole saga on that injustice: a family that does everything assimilation asks and discovers the door stays shut anyway, because the discrimination was never about anything they could change.',
       },
       {
         heading: 'History and the Individual',
@@ -268,24 +285,24 @@ export const awardWinners: Book[] = [
       {
         heading: 'Immigration and Generational Belonging',
         body:
-          'The Zainichi family’s struggle to belong despite generations in Japan speaks to 2026 debates about immigration, citizenship, and the experience of communities who are treated as perpetual foreigners even in the only country they have ever known.',
+          'Every country arguing about immigration in 2026 has its own Zainichi — a community told to assimilate, that assimilates, and is treated as foreign anyway. Sunja’s grandchildren, born in Japan and citizens of nowhere, put a face on the question of what a person must do to finally belong, and how long a country can keep refusing the answer.',
       },
       {
         heading: 'Asian Diaspora and Identity',
         body:
-          'The novel’s rich portrayal of the Korean diaspora contributes to ongoing conversations about Asian identity, representation, and the complex inheritance of history carried by immigrant families around the world.',
+          'Pachinko became a touchstone of the Asian diaspora’s literary moment, and its Apple TV adaptation carried the Zainichi story to audiences who had never heard the word. For immigrant families far beyond Korea and Japan, the novel names a familiar inheritance: history that the parents survived and the children must still carry.',
       },
     ],
     quotes: [
       {
         quote: 'History has failed us, but no matter.',
         significance:
-          'The novel’s opening line, which sets up its tension between historical injustice and human endurance.',
+          'Lee opens the novel with this shrug of defiance, and the next five hundred pages live inside it: history fails the family on every page, and no matter — they endure.',
       },
       {
         quote: 'Living everyday in the presence of those who refuse to acknowledge your humanity takes great courage.',
         significance:
-          'Names the quiet, sustained courage required of the family living under constant discrimination.',
+          'The line honors the book’s least dramatic and most constant heroism — getting up every day in a country that will not admit you exist.',
       },
     ],
     highlights: [
@@ -302,7 +319,7 @@ export const awardWinners: Book[] = [
       {
         title: 'The pachinko game',
         detail:
-          'The gambling parlors become a metaphor for lives lived at the mercy of a rigged game.',
+          'The gambling parlors stand in for lives staked on a game the players know is fixed.',
       },
     ],
   },
@@ -342,24 +359,24 @@ export const awardWinners: Book[] = [
       {
         heading: 'Reckoning with the Legacy of Slavery',
         body:
-          'The novel’s panoramic view of slavery’s consequences across centuries speaks directly to 2026 conversations about historical reckoning, reparations, and the ongoing effects of slavery and colonialism on present-day inequality.',
+          'Arguments about reparations and historical reckoning usually stall on a question of distance: how can wrongs that old still matter? Homegoing answers with three hundred years of receipts, generation by generation, showing slavery’s consequences compounding like interest down both family lines until they arrive, undiminished, in the present day.',
       },
       {
         heading: 'Roots, Heritage, and Identity',
         body:
-          'The reconvergence of the African and American lines resonates with contemporary interest in ancestry, DNA testing, and the search for roots, as well as with broader questions about how heritage shapes identity across the diaspora.',
+          'Millions of people now mail their saliva to a laboratory hoping for exactly what Gyasi’s final chapter stages: the lost thread found, the descendants returned to the water and the castle where it all began. The novel gave the ancestry boom its epic, and it gave the diaspora’s search for roots a shape worthy of the longing.',
       },
     ],
     quotes: [
       {
         quote: 'We believe the one who has the power. He is the one who gets to write the story.',
         significance:
-          'Articulates the novel’s concern with who controls historical narrative and memory.',
+          'A teacher in the Ghanaian line says this to his students, and it doubles as the novel’s reason for existing: to write the story the powerful left out.',
       },
       {
         quote: 'You cannot stick a knife in a goat and then say, now I will remove my knife slowly, so let things be easy and clean; there will be blood.',
         significance:
-          'A vivid image for the lasting, unavoidable damage wrought by slavery and colonial violence.',
+          'The proverb refuses every polite fantasy of a clean ending: violence on slavery’s scale cannot be withdrawn gently, and the blood is part of the account.',
       },
     ],
     highlights: [
@@ -416,12 +433,12 @@ export const awardWinners: Book[] = [
       {
         heading: 'Inequality and Opportunity',
         body:
-          'The novel’s portrait of a community split between the haves and the have-nots remains relevant to 2026 conversations about economic inequality, opportunity, and the way class shapes the prospects and the treatment of young people.',
+          'Sixty years on, the town’s geography still maps onto almost any American city: one side with lawyers when trouble comes, the other with juvenile court. Ponyboy’s discovery that a Soc’s sunset looks the same as a greaser’s is the novel’s answer to inequality — not that class doesn’t matter, but that it lies about who people are.',
       },
       {
         heading: 'Youth Violence and Belonging',
         body:
-          'The greasers’ reliance on their group for identity and protection speaks to enduring concerns about gangs, youth violence, and the need of adolescents for belonging, mentorship, and a sense of being seen.',
+          'The greasers are a gang because nobody else was offering: no money, thin families, a town that had already decided what they were. Every later conversation about youth violence rediscovers what Hinton put plainly in 1967 — adolescents will find belonging somewhere, and the only question is whether anything better than a gang ever asks for them.',
       },
     ],
     quotes: [
@@ -429,12 +446,12 @@ export const awardWinners: Book[] = [
         quote: 'Stay gold, Ponyboy. Stay gold.',
         speaker: 'Johnny',
         significance:
-          'Johnny’s dying words, urging Ponyboy to preserve his innocence and goodness.',
+          'Johnny spends his last breath on these words, asking Ponyboy to keep the goodness the world had already taken from Johnny himself.',
       },
       {
         quote: 'Things are rough all over.',
         significance:
-          'A recurring line that captures Ponyboy’s growing understanding that suffering crosses class lines.',
+          'Cherry says it first and the book keeps proving it: suffering does not check which side of town you come from.',
       },
     ],
     highlights: [
@@ -474,7 +491,7 @@ export const awardWinners: Book[] = [
       {
         heading: 'The Cost of Utopia',
         body:
-          'The novel examines the trade-off at the heart of its community, which has purchased safety, order, and the absence of pain by surrendering freedom, choice, deep emotion, and even the experience of color and love. Lowry argues that a life without suffering is also a life without genuine joy, meaning, or humanity.',
+          'Jonas’s community has made a purchase: safety, order, and the end of pain, paid for with freedom, choice, deep feeling, and even color. Lowry lets the bargain look reasonable for half the book — everyone is content, no one is hungry — before revealing the fine print. A life spared all suffering, she argues, has also been spared joy, meaning, and most of what makes it human.',
       },
       {
         heading: 'Memory and Humanity',
@@ -491,12 +508,12 @@ export const awardWinners: Book[] = [
       {
         heading: 'Safety Versus Freedom',
         body:
-          'The community’s bargain, trading liberty and individuality for security and comfort, speaks directly to 2026 debates about surveillance, conformity, and how much freedom a society should surrender in the name of safety and order.',
+          'Every society keeps renegotiating the community’s bargain in smaller denominations — a little liberty for a little security, a little individuality for a little order. The 2026 versions involve surveillance systems and recommendation feeds rather than Sameness injections, but the question Jonas forces is unchanged: at what point has safety quietly bought out everything worth keeping safe?',
       },
       {
         heading: 'Engineering Human Experience',
         body:
-          'The novel’s vision of a society that chemically and socially engineers away pain and difference resonates with contemporary questions about medication, genetic engineering, and the pursuit of a frictionless life, and about what might be lost in the process.',
+          'A society that engineers away pain and difference no longer reads as pure fantasy in an age of mood medication, embryo screening, and apps that sand the friction off every inconvenience. Lowry is not against comfort; the novel simply keeps asking its stubborn question — what, exactly, is being engineered away along with the pain?',
       },
     ],
     quotes: [
@@ -504,13 +521,29 @@ export const awardWinners: Book[] = [
         quote: 'The worst part of holding the memories is not the pain. It’s the loneliness of it. Memories need to be shared.',
         speaker: 'The Giver',
         significance:
-          'Expresses the novel’s belief that memory and experience are meant to be shared, not hidden away.',
+          'The Giver names the cruelty hidden in his honored position: memory hoarded by one person is a burden, where memory shared is a civilization.',
       },
       {
         quote: 'If everything’s the same, then there aren’t any choices! I want to wake up in the morning and decide things!',
         speaker: 'Jonas',
         significance:
-          'Jonas’s realization that the community’s Sameness has cost it the fundamental human right to choose.',
+          'Jonas erupts with this after receiving the memory of color, grasping in one stroke what Sameness really confiscated: not red or blue, but the choosing.',
+      },
+      {
+        quote: 'It was almost December, and Jonas was beginning to be frightened.',
+        significance:
+          'The novel’s first sentence plants fear in a world that has supposedly abolished it — and Jonas immediately corrects himself to the approved word, “apprehensive,” showing the reader in one line how this community manages feeling by managing language.',
+      },
+      {
+        quote: 'The life where nothing was ever unexpected. Or inconvenient. Or unusual. The life without color, pain, or past.',
+        significance:
+          'Jonas’s summary of what his neighbors call contentment reads as an indictment precisely because every word of it is accurate; the community would accept this description and hear a compliment.',
+      },
+      {
+        quote: 'Of course they needed to care. It was the meaning of everything.',
+        speaker: 'Jonas',
+        significance:
+          'Fleeing with Gabriel, Jonas answers the question the whole novel has been asking — whether safety without feeling is a life — and stakes both their futures on the answer being no.',
       },
     ],
     highlights: [
@@ -567,25 +600,25 @@ export const awardWinners: Book[] = [
       {
         heading: 'Adolescent Mental Health',
         body:
-          'The novel’s frank treatment of depression, anxiety, trauma, and suicide is strikingly aligned with 2026’s heightened attention to the youth mental-health crisis and the importance of seeking help and talking openly about emotional struggle.',
+          'Chbosky wrote frankly about depression, trauma, and suicide in 1999, when young-adult fiction mostly looked away, and the book has spent two decades being pressed into the hands of teenagers who needed it. Amid the youth mental-health crisis of the 2020s, its real lesson has only grown clearer: Charlie survives because he finally tells someone, and healing in this novel is never a solo act.',
       },
       {
         heading: 'Belonging and Acceptance',
         body:
-          'Charlie’s journey toward finding a community that accepts him, including friends across lines of sexuality and difference, speaks to ongoing conversations about inclusion, LGBTQ acceptance, and the search for belonging that defines so much of adolescence.',
+          'The misfit table Charlie finds — Patrick navigating a closeted relationship, Sam outrunning her reputation, everyone carrying something — made the book an early landmark of LGBTQ acceptance in teen fiction. Its picture of belonging still holds: the friends who save you are rarely the ones the cafeteria would have predicted.',
       },
     ],
     quotes: [
       {
         quote: 'We accept the love we think we deserve.',
         significance:
-          'The novel’s most quoted line, capturing how self-worth shapes the relationships people allow themselves.',
+          'Mr. Anderson offers Charlie this answer to why good people stay with people who hurt them, and it became the novel’s most quoted line because it keeps being true.',
       },
       {
         quote: 'And in this moment, I swear, we were infinite.',
         speaker: 'Charlie',
         significance:
-          'Expresses the fleeting, transcendent joy of connection and belonging that Charlie discovers with his friends.',
+          'Charlie says this standing in the truck bed in the tunnel, music up, friends beside him — the moment the wallflower finally feels what participating is for.',
       },
     ],
     highlights: [

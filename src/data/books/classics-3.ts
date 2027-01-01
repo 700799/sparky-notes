@@ -29,7 +29,7 @@ export const classics3: Book[] = [
       {
         heading: 'Ralph, Jack, Piggy, and Simon as Forces',
         body:
-          'Golding builds his allegory through character: Ralph embodies civilization and order; Jack embodies the desire for power and the lure of savagery; Piggy represents reason, science, and intellect; Simon represents intuitive, spiritual goodness. Their conflicts dramatize the competing impulses within any society — and the vulnerability of reason and goodness when fear and force take over.',
+          'Golding builds his allegory through character: Ralph stands for civilization and order; Jack, for the appetite for power and the pull of savagery; Piggy carries reason, science, and intellect; Simon, an intuitive spiritual goodness. Their conflicts dramatize the competing impulses within any society — and how little protection reason and goodness have once fear and force take over.',
       },
     ],
     currentEvents: [
@@ -124,7 +124,7 @@ export const classics3: Book[] = [
       {
         heading: 'Precarious Work and the Vanishing Dream of Stability',
         body:
-          'George and Lennie are gig workers before the term existed — moving job to job with no security, savings, or safety net. Their elusive dream of owning a little land speaks directly to 2026 conversations about economic precarity, the rising distance of home ownership, and the question of whether hard work still translates into stability and a place of one’s own.',
+          'George and Lennie are gig workers before the term existed — moving job to job with no security, savings, or safety net. Their elusive dream of owning a little land could be lifted straight from 2026 arguments about economic precarity, home ownership drifting out of reach, and whether hard work still buys stability and a place of one’s own.',
       },
     ],
     quotes: [
@@ -206,7 +206,7 @@ export const classics3: Book[] = [
       {
         heading: 'Labor, Wages, and Worker Power',
         body:
-          'The novel’s depiction of desperate workers played against each other to drive wages down, and the violent suppression of organizing, resonates with 2026 conversations about gig labor, union resurgence, and the fight for living wages. Casy and Tom’s turn toward collective action reads as a timeless argument that workers gain dignity only when they stand together.',
+          'The novel’s depiction of desperate workers played against each other to drive wages down, and the violent suppression of organizing, belongs in 2026 arguments about gig labor, union resurgence, and the fight for living wages. Casy and Tom’s turn toward collective action reads as a timeless argument that workers gain dignity only when they stand together.',
       },
     ],
     quotes: [
@@ -364,12 +364,12 @@ export const classics3: Book[] = [
       {
         heading: 'Book Bans and the Battle Over Reading',
         body:
-          'Fahrenheit 451 has become a rallying reference in 2026’s intensifying fights over book banning in schools and libraries. Bradbury’s vision — books removed because someone, somewhere, finds them offensive — speaks directly to contemporary challenges over which titles students may access, making the novel a living text in current free-expression debates.',
+          'Fahrenheit 451 has become a rallying reference in 2026’s intensifying fights over book banning in schools and libraries. Bradbury’s vision — books removed because someone, somewhere, finds them offensive — lands squarely on today’s battles over which titles students may access, making the novel a living text in current free-expression debates.',
       },
       {
         heading: 'Doomscrolling and the Death of Attention',
         body:
-          'Mildred’s immersive screens and constant earbud audio look uncannily like 2026 life: short-form video, second-screen habits, and the difficulty of sitting with a single long, demanding text. Bradbury’s warning about a population too distracted and numb to think deeply resonates powerfully in an age of fractured attention and algorithmic feeds engineered to never let us be bored.',
+          'Mildred’s immersive screens and constant earbud audio look uncannily like 2026 life: short-form video, second-screen habits, and the difficulty of sitting with a single long, demanding text. Bradbury’s warning about a population too distracted and numb to think deeply hits hard in an age of fractured attention and algorithmic feeds engineered to never let us be bored.',
       },
     ],
     quotes: [
@@ -526,12 +526,12 @@ export const classics3: Book[] = [
       {
         heading: 'A Lightning Rod in the Book-Ban Debate',
         body:
-          'Few books are more central to 2026’s controversies over what belongs in classrooms. Challenged for its racial slurs and its depiction of race, *Huck Finn* sits at the crossroads of debates about historical context, harm, and censorship. Whether and how to teach it has become a real-world test case for how schools handle difficult, painful texts.',
+          'No book sits closer to the center of 2026’s controversies over what belongs in classrooms. Challenged for its racial slurs and its depiction of race, *Huck Finn* sits at the crossroads of debates about historical context, harm, and censorship. Whether and how to teach it has become a real-world test case for how schools handle difficult, painful texts.',
       },
       {
         heading: 'Conscience Against an Unjust System',
         body:
-          'Huck’s choice to defy a law and a morality he believes are righteous — to help Jim despite being told it is sinful — models the timeless tension between legal/social norms and individual moral courage. In 2026, his story speaks to anyone wrestling with when to follow the rules and when conscience demands defying an unjust system.',
+          'Huck’s choice to defy a law and a morality he believes are righteous — to help Jim despite being told it is sinful — models the timeless tension between legal and social norms and individual moral courage. His story belongs to anyone weighing when to follow the rules and when conscience demands defying an unjust system.',
       },
     ],
     quotes: [

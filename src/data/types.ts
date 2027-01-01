@@ -41,6 +41,14 @@ export interface StudyQuestion {
   type: 'discussion' | 'essay';
 }
 
+/** One beat of a book's story timeline (e.g. "The dilemma", "The climax"). */
+export interface TimelineBeat {
+  /** Stage label, e.g. "Setup", "The dilemma", "The climax", "Resolution". */
+  stage: string;
+  /** What happens at this beat, in one or two full sentences. */
+  beat: string;
+}
+
 /**
  * The expanded, in-depth guide. Optional so books can be upgraded to the rich
  * format progressively without breaking the build. When present, the guide page
@@ -63,6 +71,23 @@ export interface BookDeepDive {
   studyQuestions: StudyQuestion[];
   /** Intriguing facts about the author and why they wrote it. Multi-paragraph. */
   aboutAuthor: string;
+  /**
+   * Why the book stirs debate (bans, feuds, criticisms) and what readers never
+   * forget about it. Multi-paragraph; authored per-slug in `controversial.ts`.
+   */
+  controversial?: string;
+  /**
+   * The story's arc beat by beat — always marking "The dilemma" and
+   * "The climax". Authored per-slug in `timelines.ts`.
+   */
+  timeline?: TimelineBeat[];
+  /**
+   * The one thing the author wants the reader to understand, in plain
+   * language. Authored per-slug in `insights.ts`.
+   */
+  centralIdea?: string;
+  /** The most important insights to take away — 4–6 complete sentences. */
+  keyInsights?: string[];
 }
 
 export interface Book {
@@ -98,6 +123,8 @@ export interface Book {
   highlights: Highlight[];
   /** Notable awards / honors, e.g. "Pulitzer Prize", "Booker Prize", "#1 NYT Bestseller". */
   awards?: string[];
+  /** The reading pathway this book belongs to (one of the six in `pathways.ts`). */
+  pathway?: string;
   /** Expanded, in-depth guide (optional; rolled out progressively). */
   deepDive?: BookDeepDive;
 }

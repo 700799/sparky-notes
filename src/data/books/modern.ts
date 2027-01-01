@@ -41,26 +41,26 @@ export const modern: Book[] = [
       {
         heading: 'Theocracy, Backlash, and Fragile Rights',
         body:
-          'The novel’s premise — that hard-won rights can be rapidly revoked when fear and fundamentalism align — speaks to 2026 anxieties about democratic backsliding and the rise of religious nationalism worldwide. Offred’s memory of how Gilead seized power "gradually, then suddenly," with the population too complacent to resist, is a pointed warning about the fragility of freedoms taken for granted.',
+          'Gilead rests on a premise the novel states coldly: hard-won rights can be revoked in a season once fear and fundamentalism align. In 2026, amid worries over democratic backsliding and religious nationalism, that premise no longer reads as hypothetical. Offred remembers the takeover arriving "gradually, then suddenly," while a complacent population assumed someone else would resist — the part of the book that ages worst, because it keeps coming true in small ways.',
       },
     ],
     quotes: [
       {
         quote: 'Nolite te bastardes carborundorum. (Don’t let the bastards grind you down.)',
         significance:
-          'The mock-Latin message left by a previous Handmaid — a secret talisman of endurance and resistance.',
+          'A previous Handmaid scratched this schoolboy mock-Latin into the closet wall, and for Offred it becomes a private talisman: proof that another woman resisted in this room before her.',
       },
       {
         quote: 'A rat in a maze is free to go anywhere, as long as it stays inside the maze.',
         speaker: 'Offred',
         significance:
-          'Offred’s bleakly precise definition of the illusion of freedom within Gilead.',
+          'This is Offred’s bleakly precise account of freedom in Gilead: motion is permitted, liberty is not.',
       },
       {
         quote: 'Better never means better for everyone … It always means worse, for some.',
         speaker: 'The Commander',
         significance:
-          'The regime’s self-justification — exposing the cost behind every utopian promise.',
+          'The Commander offers this as the regime’s defense and, without noticing, confesses the cost hidden inside every utopian promise.',
       },
     ],
     highlights: [
@@ -109,7 +109,7 @@ export const modern: Book[] = [
       {
         heading: 'Fathers, Sons, and Inherited Secrets',
         body:
-          'The novel is also a study of fathers and sons: Amir’s desperate longing for his distant father Baba’s approval, and the buried secret that links the two families. The revelation that Hassan was Amir’s half-brother reframes the entire story, tying personal sin to a father’s hidden one and making Amir’s rescue of Sohrab an act of generational atonement.',
+          'Running beneath the guilt is a study of fathers and sons: Amir’s desperate longing for his distant father Baba’s approval, and the buried secret that links the two families. The revelation that Hassan was Amir’s half-brother reframes the entire story, tying personal sin to a father’s hidden one and making Amir’s rescue of Sohrab an act of generational atonement.',
       },
     ],
     currentEvents: [
@@ -121,7 +121,7 @@ export const modern: Book[] = [
       {
         heading: 'Bystanders, Courage, and Moral Responsibility',
         body:
-          'Amir’s failure to intervene — choosing safety over standing up for his friend — is a timeless study of the bystander problem that remains urgent in 2026 discussions of cyberbullying, witnessing injustice, and the courage required to act. The novel insists that doing nothing is itself a choice with lasting consequences.',
+          'Amir’s failure in the alley is the bystander problem in its purest form: he chose safety while his friend paid for it. Anyone in 2026 who has watched cruelty from the protected side of a screen knows exactly what that choice feels like, which is part of why the book keeps being assigned. Hosseini’s verdict is unsparing — doing nothing is also a decision, and the bill for it compounds.',
       },
     ],
     quotes: [
@@ -129,20 +129,20 @@ export const modern: Book[] = [
         quote: 'For you, a thousand times over.',
         speaker: 'Hassan',
         significance:
-          'Hassan’s pledge of unconditional loyalty, which Amir echoes at the end as a sign of his redemption.',
+          'Hassan makes this pledge of unconditional loyalty as a boy running Amir’s kite; when Amir says it on the final page, running a kite for Hassan’s son, the circle closes.',
       },
       {
         quote: 'There is a way to be good again.',
         speaker: 'Rahim Khan',
         significance:
-          'The phrase that draws Amir back to confront his past — the novel’s thesis on atonement.',
+          'Rahim Khan’s phone call hangs on this one sentence, which pulls Amir back to Kabul and carries the novel’s whole argument about atonement.',
       },
       {
         quote:
           'It’s wrong what they say about the past, I’ve learned, about how you can bury it. Because the past claws its way out.',
         speaker: 'Amir',
         significance:
-          'Frames the novel’s central truth: guilt cannot be escaped, only confronted.',
+          'Amir opens his story with this admission, and the novel spends thirty years proving it: the past cannot be buried, only faced.',
       },
     ],
     highlights: [
@@ -154,7 +154,7 @@ export const modern: Book[] = [
       {
         title: 'A buried secret',
         detail:
-          'The revelation that Hassan was Amir’s half-brother reframes the entire story of guilt and family.',
+          'Learning that Hassan was his brother recasts Amir’s guilt as a family inheritance.',
       },
       {
         title: 'Running the kite for Sohrab',
@@ -176,7 +176,7 @@ export const modern: Book[] = [
     emoji: '🕯️',
     hook: 'A teenager’s firsthand testimony from the Nazi death camps — and the death of his faith.',
     summary:
-      'Night is Elie Wiesel’s memoir of his experience as a teenage Jewish boy deported from his home in Sighet, Transylvania, to the Nazi concentration camps of Auschwitz and Buchenwald during the Holocaust. It begins in 1941 with the warnings of Moishe the Beadle, a camp escapee whom the community refuses to believe, and follows the gradual tightening of persecution — the yellow stars, the ghettos, and finally the cattle-car deportation in 1944.\n\nUpon arrival at Auschwitz, Eliezer is separated forever from his mother and younger sister. The memoir chronicles the unspeakable: the selections, the crematoria, the starvation, the dehumanization, and his desperate struggle to stay alive alongside his weakening father. As his father deteriorates, Eliezer is torn between devotion and the brutal instinct for self-preservation the camps cultivate. His father dies just weeks before liberation. Wiesel emerges alive but spiritually shattered — his faith in God, in humanity, and in himself profoundly damaged. The slim, devastating book stands as both personal testimony and a warning against indifference.',
+      'Night is Elie Wiesel’s memoir of his experience as a teenage Jewish boy deported from his home in Sighet, Transylvania, to the Nazi concentration camps of Auschwitz and Buchenwald during the Holocaust. It begins in 1941 with the warnings of Moishe the Beadle, a camp escapee whom the community refuses to believe, and follows the gradual tightening of persecution — the yellow stars, the ghettos, and finally the cattle-car deportation in 1944.\n\nUpon arrival at Auschwitz, Eliezer is separated forever from his mother and younger sister. The memoir chronicles the unspeakable: the selections, the crematoria, the starvation, the dehumanization, and his desperate struggle to stay alive alongside his weakening father. As his father deteriorates, Eliezer is torn between devotion and the brutal instinct for self-preservation the camps cultivate. His father dies just weeks before liberation. Wiesel emerges alive but spiritually shattered, his faith in God, in humanity, and in himself profoundly damaged. Slim and devastating, the book is personal testimony and a warning against indifference in the same breath.',
     literaryAnalysis: [
       {
         heading: 'The Crisis of Faith',
@@ -198,12 +198,12 @@ export const modern: Book[] = [
       {
         heading: 'Combating Holocaust Denial and Hate',
         body:
-          'As the last survivors pass away and antisemitism and Holocaust denial rise in 2026, Wiesel’s firsthand testimony becomes ever more vital. *Night* anchors contemporary Holocaust education and stands against the distortion or erasure of historical atrocity, a concern sharpened by the speed at which disinformation now spreads online.',
+          'The last survivors are passing away, and antisemitism and Holocaust denial have risen as their voices go quiet, which leaves Wiesel’s firsthand testimony carrying more weight in 2026 than ever. *Night* anchors Holocaust education against distortion and erasure at a moment when a lie can circle the world before a history teacher finishes the first slide.',
       },
       {
         heading: 'The Danger of Indifference',
         body:
-          'Wiesel’s warning that "the opposite of love is not hate, it’s indifference" remains a moral touchstone for 2026 responses to genocide, refugee crises, and human-rights abuses. The townspeople’s refusal to believe early warnings is a timeless caution against the comfortable denial that allows atrocities to unfold.',
+          'Wiesel’s warning that "the opposite of love is not hate, it’s indifference" has outlived him; every 2026 argument about genocide, refugees, and looking away runs into it sooner or later. And the people of Sighet, who heard Moishe the Beadle describe the killings and decided he was mad, still stand for the comfortable denial that lets atrocity gather speed.',
       },
     ],
     quotes: [
@@ -211,19 +211,19 @@ export const modern: Book[] = [
         quote:
           'Never shall I forget that night, the first night in camp, that turned my life into one long night seven times sealed.',
         significance:
-          'The incantatory passage that gives the memoir its title and conveys the permanence of the trauma.',
+          'This incantatory passage gives the memoir its title, and its repeated "never shall I forget" carries the permanence of the wound.',
       },
       {
         quote: '“Where is He? Here He is — He is hanging here on this gallows.”',
         speaker: 'Eliezer',
         significance:
-          'The pivotal moment of Eliezer’s collapsing faith as he witnesses a child’s execution.',
+          'Eliezer’s faith breaks in this moment, watching a child die on the gallows while the prisoners are forced to look on.',
       },
       {
         quote:
           'For the survivor who chooses to testify, it is clear: his duty is to bear witness for the dead and for the living.',
         significance:
-          'Wiesel’s statement of the memoir’s ultimate purpose — memory as moral obligation.',
+          'Here Wiesel states the memoir’s purpose without ornament: memory is an obligation owed to the dead and the living alike.',
       },
     ],
     highlights: [
@@ -284,7 +284,7 @@ export const modern: Book[] = [
       {
         heading: 'The American Dream and Who Gets to Achieve It',
         body:
-          'The play interrogates whether the American Dream is equally available across racial lines — a question at the center of 2026 conversations about economic mobility and systemic inequality. The Youngers’ determination to claim their place, against forces designed to keep them out, remains a powerful statement about persistence in the face of structural barriers.',
+          'Hansberry asks, without flinching, whether the American Dream is open to everyone willing to work for it. The question has not been retired: 2026 arguments over economic mobility and systemic inequality are the Youngers’ argument carried forward. The family’s insistence on moving in anyway, against machinery built to keep them out, still reads less like a moral and more like a dare.',
       },
     ],
     quotes: [
@@ -293,20 +293,20 @@ export const modern: Book[] = [
           'There is always something left to love. And if you ain’t learned that, you ain’t learned nothing.',
         speaker: 'Mama',
         significance:
-          'Mama’s lesson to Beneatha about compassion for the struggling Walter — the play’s moral center.',
+          'Mama says this to Beneatha when Walter has failed them worst, teaching her that love is owed most when it is least deserved. It is the play’s moral center.',
       },
       {
         quote:
           'We have decided to move into our house because my father — my father — he earned it for us brick by brick.',
         speaker: 'Walter Lee',
         significance:
-          'Walter’s climactic reclamation of dignity, refusing to be bought out of the family’s home.',
+          'Walter says this to Lindner with his son watching, and in saying it stops chasing money and claims his dignity instead.',
       },
       {
         quote: 'Seem like God didn’t see fit to give the black man nothing but dreams.',
         speaker: 'Walter Lee',
         significance:
-          'Captures the frustration of deferred dreams under systemic racism that drives the play.',
+          'The line distills the frustration that powers the whole play: a man given dreams, and denied every means of reaching them.',
       },
     ],
     highlights: [
@@ -362,12 +362,12 @@ export const modern: Book[] = [
       {
         heading: 'Latina Identity and the Immigrant Experience',
         body:
-          'Esperanza’s navigation of life between Mexican heritage and American surroundings speaks to 2026 conversations about Latino identity, immigration, and belonging in the United States. As one of the most widely taught works by a Latina author, the book centers a voice and experience long marginalized in the literary canon.',
+          'Esperanza grows up between her family’s Mexican heritage and the American street outside her window, an in-betweenness that second-generation readers in 2026 know from the inside. Now among the most widely taught books by a Latina author, it carried into the canon a voice the canon had done without for far too long.',
       },
       {
         heading: 'Telling Your Own Story',
         body:
-          'Esperanza’s decision to become a writer and tell the stories of her community embodies a contemporary emphasis on representation and narrative ownership — "writing yourself into existence." Her vow to return for those who cannot leave reflects 2026 ideals of giving back, mentorship, and using one’s own success to lift a community.',
+          'When Esperanza decides to become a writer, she is claiming the right to tell her neighborhood’s story before anyone else tells it for her — what a later generation would call narrative ownership. Her vow to come back "for the ones who cannot out" still speaks to every reader who means to succeed without forgetting the street that raised them.',
       },
     ],
     quotes: [
@@ -376,20 +376,20 @@ export const modern: Book[] = [
           'I am too strong for her to keep me here forever … One day I will go away. … They will not know I have gone away to come back. For the ones I left behind. For the ones who cannot out.',
         speaker: 'Esperanza',
         significance:
-          'The book’s closing vow — Esperanza will leave to find herself but return for her community.',
+          'The book closes on this vow: Esperanza will leave Mango Street to make herself, and then come back for the ones left behind.',
       },
       {
         quote:
           'You can never have too much sky … Birds have it.',
         significance:
-          'Cisneros’s lyrical image of freedom and possibility amid the cramped barrio.',
+          'Sky, in Cisneros’s telling, is what the cramped barrio rations — the birds get freely what the girls at the windows are denied.',
       },
       {
         quote:
           'I like to tell stories. I am going to tell you a story about a girl who didn’t want to belong.',
         speaker: 'Esperanza',
         significance:
-          'Frames the entire book as Esperanza claiming her identity through the act of storytelling.',
+          'These opening lines hand the book its method: Esperanza will become herself by telling stories about the girl who didn’t want to belong.',
       },
     ],
     highlights: [
@@ -428,7 +428,7 @@ export const modern: Book[] = [
       {
         heading: 'The Power of the Graphic Memoir',
         body:
-          'Satrapi’s deliberately simple, stark black-and-white art is itself an argument: it renders complex political horror and tender childhood memory with equal clarity and emotional force. The comics form lets her juxtapose innocence and atrocity in a single page, and makes a difficult history of revolution and war accessible and intimate. The medium democratizes the testimony.',
+          'Satrapi’s deliberately simple, stark black-and-white art is itself an argument: it renders complex political horror and tender childhood memory with equal clarity and emotional force. The comics form lets her set innocence and atrocity side by side on a single page, so that a difficult history of revolution and war arrives light enough for anyone to pick up and too vivid to put down.',
       },
       {
         heading: 'Identity Between Two Worlds',
@@ -450,7 +450,7 @@ export const modern: Book[] = [
       {
         heading: 'Challenged Books and the Graphic Novel in Classrooms',
         body:
-          'As one of the most frequently challenged graphic novels in 2020s American schools, Persepolis sits at the intersection of two live 2026 debates: the legitimacy of comics as serious literature and the censorship of books that depict violence, religion, and political dissent. Its place on banned-book lists makes it a real-world case study in the fight over what students may read.',
+          'Persepolis is caught in two American arguments at once: whether comics count as serious literature, and whether students may read books that show violence, religion, and dissent without softening. Its regular appearances on 2020s banned-book lists have settled the first question in its favor — nobody bothers banning a book that doesn’t matter — while keeping the second one burning into 2026.',
       },
     ],
     quotes: [
@@ -458,20 +458,20 @@ export const modern: Book[] = [
         quote:
           'You can shut the mouths of the people who have no power. But the others, you can’t intimidate.',
         significance:
-          'Marji’s family’s conviction about resistance — the spirit that animates the memoir.',
+          'Marji’s family lives by this conviction, and the whole memoir runs on its current: the educated and the stubborn cannot be silenced, only endangered.',
       },
       {
         quote:
           'The reason for my shame and for the revolution is the same: the difference between social classes.',
         speaker: 'Marji',
         significance:
-          'Connects Marji’s personal awakening to the larger political and economic forces of the revolution.',
+          'Marji ties her private shame over the maid Mehri to the class divide that fueled the revolution — a child’s awakening and a country’s, caught in one sentence.',
       },
       {
         quote: 'One can forgive but one should never forget.',
         speaker: "Marji's grandmother",
         significance:
-          'The grandmother’s wisdom about memory and integrity that guides Marji throughout.',
+          'Her grandmother hands Marji the rule she carries through exile and return: forgive if you can, but never let them make you forget.',
       },
     ],
     highlights: [
@@ -510,7 +510,7 @@ export const modern: Book[] = [
       {
         heading: 'The Mother-Daughter Bond Across Cultures',
         body:
-          'The novel’s central subject is the complex, loving, often painful relationship between immigrant mothers and their assimilated daughters. The mothers want to pass on their wisdom and protect their daughters; the daughters, raised American, often experience that as criticism and pressure. Tan dramatizes how love can be obscured by cultural and generational distance — and how it can finally be recovered.',
+          'Tan’s real subject is the complicated, loving, often painful traffic between immigrant mothers and their assimilated daughters. The mothers want to pass on their wisdom and protect their daughters; the daughters, raised American, often experience that as criticism and pressure. Tan dramatizes how love can be obscured by cultural and generational distance — and how it can finally be recovered.',
       },
       {
         heading: 'Language, Translation, and Misunderstanding',
@@ -527,12 +527,12 @@ export const modern: Book[] = [
       {
         heading: 'Immigrant Generations and "Third Culture" Identity',
         body:
-          'The daughters’ negotiation between their parents’ heritage and American culture speaks directly to 2026 conversations about second-generation and "third culture" identity, belonging, and the experience of children of immigrants worldwide. Tan’s nuanced portrait helped open mainstream literature to Asian-American voices that remain vital to contemporary discussions of representation.',
+          'Children of immigrants in 2026 still live the daughters’ negotiation between a parent’s homeland and the country outside the front door, which is why the novel keeps finding new readers among them. Tan also pried mainstream publishing open for Asian-American writers, and a generation of authors still acknowledges the debt.',
       },
       {
         heading: 'Intergenerational Expectations and Mental Health',
         body:
-          'The daughters’ struggles under their mothers’ high expectations resonate with 2026 discussions about the pressures faced by children of immigrants, the model-minority myth, and family mental health. The novel’s movement toward mutual understanding offers a hopeful model for bridging generational and cultural divides through honest storytelling.',
+          'The weight of a mother’s expectations, with the model-minority myth pressing from outside, is still a live subject at immigrant family tables — and Tan wrote about it a generation before the vocabulary existed. Her answer, mutual understanding reached through honest storytelling, has aged better than most advice on the matter.',
       },
     ],
     quotes: [
@@ -540,20 +540,20 @@ export const modern: Book[] = [
         quote:
           'She said this so she would always remember … hoped for something so good that … no one could take it away.',
         significance:
-          'Captures the mothers’ deepest wish: to pass on hope and protection to their daughters.',
+          'The line carries the mothers’ deepest wish — to hand their daughters a hope that nothing in China or America could confiscate.',
       },
       {
         quote:
           'My mother believed you could be anything you wanted to be in America.',
         speaker: 'Jing-mei',
         significance:
-          'The immigrant dream and the source of the expectations that both inspire and burden the daughters.',
+          'June’s memory of her mother’s faith holds both halves of the book at once: the immigrant dream, and the weight it lays on the children asked to live it out.',
       },
       {
         quote:
           'Now I see what we’re afraid of. We are afraid that … she will be confused … and she will lose her name.',
         significance:
-          'The mothers’ fear that their daughters will lose their Chinese identity — the novel’s central anxiety.',
+          'Here the mothers name the novel’s central fear out loud: that their daughters will grow up American and lose the thread that leads back.',
       },
     ],
     highlights: [
