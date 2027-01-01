@@ -7,6 +7,7 @@ import { modern } from './books/modern';
 import { contemporary } from './books/contemporary';
 import { awardWinners } from './books/award-winners';
 import { awardFiction } from './books/award-fiction';
+import { wisdom } from './books/wisdom';
 import type { BookDeepDive } from './types';
 import { deepDives } from './deepdives';
 import { deepDives2 } from './deepdives-2';
@@ -16,6 +17,7 @@ import { deepDives5 } from './deepdives-5';
 import { deepDives6 } from './deepdives-6';
 import { deepDives7 } from './deepdives-7';
 import { deepDives8 } from './deepdives-8';
+import { deepDives9 } from './deepdives-9';
 
 export type { Book, GuideSection, Quote, Highlight } from './types';
 
@@ -29,6 +31,7 @@ const allDeepDives: Record<string, BookDeepDive> = {
   ...deepDives6,
   ...deepDives7,
   ...deepDives8,
+  ...deepDives9,
 };
 
 // Award backfill for notable existing winners, so award pills and the
@@ -52,6 +55,7 @@ export const books: Book[] = [
   ...contemporary,
   ...awardWinners,
   ...awardFiction,
+  ...wisdom,
 ]
   .map((b) => {
     const deepDive = allDeepDives[b.slug];

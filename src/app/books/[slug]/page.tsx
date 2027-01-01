@@ -5,6 +5,7 @@ import { books, getBook } from '@/data/books';
 import SectionBlock from '@/components/SectionBlock';
 import HighlightCard, { type HighlightPost } from '@/components/HighlightCard';
 import MarkReadButton from '@/components/MarkReadButton';
+import GetBookLinks from '@/components/GetBookLinks';
 
 export function generateStaticParams() {
   return books.map((book) => ({ slug: book.slug }));
@@ -119,8 +120,9 @@ export default async function BookGuidePage({
               </span>
             ))}
           </div>
-          <div className="mt-6">
+          <div className="mt-6 flex flex-wrap items-center gap-3">
             <MarkReadButton slug={book.slug} title={book.title} />
+            <GetBookLinks title={book.title} author={book.author} />
           </div>
         </div>
       </header>

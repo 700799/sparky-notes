@@ -11,7 +11,9 @@ export default function Footer() {
           read the original work.
         </p>
         <p className="mt-3 text-xs text-ink/40">
-          Built with Next.js · Progress is saved locally in your browser.
+          Built with Next.js · Progress is saved locally in your browser. · &ldquo;Get the
+          book&rdquo; links are store links; if affiliate programs are enabled they may earn this
+          site a commission at no extra cost to you.
         </p>
       </div>
     </footer>
