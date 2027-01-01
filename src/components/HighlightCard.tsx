@@ -25,10 +25,10 @@ export default function HighlightCard({ post }: { post: HighlightPost }) {
         </span>
         <span className="font-medium text-ink/70">{post.bookTitle}</span>
       </div>
-      <h3 className="mt-3 font-serif text-lg font-bold leading-tight text-ink group-hover:text-spark-deep">
+      <h3 className="mt-3 font-serif text-xl font-bold leading-tight text-ink group-hover:text-spark-deep">
         {post.title}
       </h3>
-      <p className="mt-1.5 text-sm leading-snug text-ink/75">{post.detail}</p>
+      <p className="mt-1.5 text-base leading-snug text-ink/75">{post.detail}</p>
     </Link>
   );
 }

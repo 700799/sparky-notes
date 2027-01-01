@@ -18,9 +18,9 @@ body {
   background-attachment: fixed;
 }
 
-/* Long-form guide prose */
+/* Long-form guide prose — sized up for comfortable reading */
 .prose-guide p {
-  @apply mb-4 leading-relaxed text-ink/85;
+  @apply mb-4 text-[17px] leading-relaxed text-ink/85 sm:text-lg sm:leading-8;
 }
 .prose-guide p:last-child {
   @apply mb-0;

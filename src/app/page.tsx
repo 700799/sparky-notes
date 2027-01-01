@@ -24,10 +24,10 @@ export default function HomePage() {
           <h1 className="mt-3 font-serif text-3xl font-black leading-tight text-ink sm:text-4xl">
             Actually understand the books you have to read.
           </h1>
-          <p className="mt-2 text-base leading-relaxed text-ink/70">
+          <p className="mt-2 text-lg leading-relaxed text-ink/70">
             Thorough <strong>literary analysis</strong>, the <strong>best quotes</strong>, and how
-            each book connects to <strong>today&rsquo;s world (2026)</strong> — filter by theme and
-            start browsing.
+            each book connects to <strong>today&rsquo;s world (2026)</strong> — organized into six{' '}
+            <strong>reading pathways</strong>. Pick one and start exploring.
           </p>
           <div className="mt-4 flex flex-wrap gap-3">
             <Link

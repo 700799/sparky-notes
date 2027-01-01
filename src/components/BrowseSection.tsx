@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import type { Book } from '@/data/books';
 import {
-  allThemes,
+  allPathways,
   emptyFilters,
   filterBooks,
   type ActiveFilters,
@@ -11,7 +11,7 @@ import {
 } from '@/lib/filters';
 import FilterPills from './FilterPills';
 import BookCard from './BookCard';
-import { FILTER_THEME_EVENT } from './CategoryNav';
+import { FILTER_PATHWAY_EVENT } from './CategoryNav';
 
 /**
  * The browse-first core of the home page: the pill filter bar plus the live
@@ -20,27 +20,27 @@ import { FILTER_THEME_EVENT } from './CategoryNav';
 export default function BrowseSection({ books }: { books: Book[] }) {
   const [active, setActive] = useState<ActiveFilters>(emptyFilters);
 
-  // Honor a ?theme=<Category> query param (set when navigating home from a
-  // guide page via the header category menu) so we land on a filtered grid.
+  // Honor a ?pathway=<Name> query param (set when navigating home from a
+  // guide page via the header pathway menu) so we land on a filtered grid.
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
-    const requested = params.getAll('theme').filter((t) => allThemes().includes(t));
+    const requested = params.getAll('pathway').filter((p) => allPathways().includes(p));
     if (requested.length > 0) {
-      setActive((prev) => ({ ...prev, theme: requested }));
+      setActive((prev) => ({ ...prev, pathway: requested }));
     }
   }, []);
 
-  // When the header category row is clicked while already on the home page,
-  // it dispatches an event with the chosen theme; apply it as the sole theme.
+  // When the header pathway row is clicked while already on the home page,
+  // it dispatches an event with the chosen pathway; apply it as the sole one.
   useEffect(() => {
-    const onFilterTheme = (e: Event) => {
-      const theme = (e as CustomEvent<string>).detail;
-      if (theme && allThemes().includes(theme)) {
-        setActive((prev) => ({ ...prev, theme: [theme] }));
+    const onFilterPathway = (e: Event) => {
+      const pathway = (e as CustomEvent<string>).detail;
+      if (pathway && allPathways().includes(pathway)) {
+        setActive((prev) => ({ ...prev, pathway: [pathway] }));
       }
     };
-    window.addEventListener(FILTER_THEME_EVENT, onFilterTheme);
-    return () => window.removeEventListener(FILTER_THEME_EVENT, onFilterTheme);
+    window.addEventListener(FILTER_PATHWAY_EVENT, onFilterPathway);
+    return () => window.removeEventListener(FILTER_PATHWAY_EVENT, onFilterPathway);
   }, []);
 
   const toggle = (group: FilterGroup, value: string) => {
@@ -62,7 +62,7 @@ export default function BrowseSection({ books }: { books: Book[] }) {
         <FilterPills active={active} onToggle={toggle} onClear={clear} />
       </div>
 
-      <p className="mt-4 text-sm text-ink/50">
+      <p className="mt-4 text-base text-ink/50">
         Showing <span className="font-semibold text-ink/80">{visible.length}</span> of {books.length}{' '}
         guides
       </p>
