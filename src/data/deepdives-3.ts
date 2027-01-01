@@ -144,33 +144,33 @@ export const deepDives3: Record<string, BookDeepDive> = {
         name: 'Holden Caulfield',
         role: 'The sixteen-year-old narrator',
         motivation:
-          'Holden wants above all to protect innocence and to avoid the "phony" adult world, and beneath this lies a deeper need to cope with his grief and with his fear of growing up.',
+          'Holden wants above all to protect innocence — his sister’s, strange children’s, his own vanished childhood’s — and to keep clear of the "phony" adult world, and beneath this lies a deeper need to cope with his grief and with his fear of growing up.',
         arc:
-          'His defensive cynicism slowly cracks over the course of the novel to reveal the deep pain beneath it, and the ending offers a fragile hint of the possibility of healing.',
+          'Over three wandering days in New York his defensive cynicism cracks, encounter by failed encounter, to reveal the mourning boy beneath it; the novel leaves him in a rest home, telling the story as therapy and admitting he misses the very people he spent the whole book disdaining.',
       },
       {
         name: 'Phoebe Caulfield',
         role: 'Holden’s sharp and loving ten-year-old sister',
         motivation:
-          'Phoebe simply wants to understand her struggling brother and to help him, and she refuses to let him lie to her.',
+          'Phoebe wants the truth from her brother — she sees through him instantly, demands to know whether he actually likes anything at all, and when he cannot answer, insists on going wherever he is running to.',
         arc:
-          'She is the one authentic connection that pulls Holden back from the edge, and she embodies the very innocence that he so desperately wants to protect.',
+          'She is the one person whose judgment Holden cannot dismiss, and her refusal to be left behind is what finally breaks his plan to disappear out west: he gives it up because he cannot let her share the cost of it. She is the one authentic connection that pulls him back from the edge, and she embodies the very innocence he wants to protect.',
       },
       {
         name: 'Allie Caulfield',
         role: 'Holden’s younger brother, who died of leukemia',
         motivation:
-          'Allie exists in the novel only in memory, so that he has no living motivation within the story itself.',
+          'Allie exists in the novel only in Holden’s memory, where he remains exactly what death made him: permanently eleven, permanently kind, the one person Holden can praise without irony.',
         arc:
-          'Though present only as a memory, his death is the unspoken wound that drives Holden’s grief and his obsession with lost innocence.',
+          'His real presence is an object — a left-handed baseball mitt covered in poems copied out in green ink so there would be something to read in the outfield — and a wound: the night Allie died, Holden broke every window in the garage with his fist. Everything Holden cannot say about grief, the novel says through that mitt and those scars.',
       },
       {
         name: 'Mr. Antolini',
         role: 'A former teacher whom Holden admires',
         motivation:
-          'Mr. Antolini wants to warn and to guide Holden away from the self-destructive path he sees the boy following.',
+          'Mr. Antolini wants to catch Holden before the fall he can see coming — he names it exactly, a fall where the falling man never feels himself hit bottom — and he offers his couch, his books, and the nearest thing to wisdom anyone hands the boy.',
         arc:
-          'He offers Holden real insight into his situation, but an ambiguous late-night gesture sends Holden fleeing in confusion, which only deepens the boy’s sense of distrust.',
+          'His advice is the best in the novel and arrives from its most compromised messenger: Holden wakes to find him stroking his head in the dark and flees in panic, then spends the next morning agonizing over whether he misread the gesture. The ambiguity is deliberate, and it costs Holden the one adult he had decided to trust.',
       },
     ],
     themeAnalysis: [

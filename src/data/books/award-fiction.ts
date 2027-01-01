@@ -137,6 +137,17 @@ export const awardFiction: Book[] = [
         significance:
           'The line strips away the comfort of the escape narrative itself: a person can flee the plantation, but the scars travel with her, and with the country.',
       },
+      {
+        quote: 'And America, too, is a delusion, the grandest one of all.',
+        speaker: 'Lander',
+        significance:
+          'Spoken at the Valentine farm on the night everything burns, the sentence completes the earlier thought about delusions: if a nation founded on theft and murder can believe itself innocent, then believing in freedom anyway becomes an act of will, not evidence.',
+      },
+      {
+        quote: 'The world may be mean, but people don’t have to be, not if they refuse.',
+        significance:
+          'The novel’s quietest counterweight — after cataloguing what the world does, it locates the one exemption available to individuals, and every station agent who risks the rope is this sentence put into practice.',
+      },
     ],
     highlights: [
       {
@@ -286,6 +297,27 @@ export const awardFiction: Book[] = [
         speaker: 'Pi',
         significance:
           'Pi puts the novel’s entire argument into one question for the investigators: choosing the better story, he implies, is what believing in God has always been.',
+      },
+      {
+        quote:
+          'It is true that those we meet can change us, sometimes so profoundly that we are not the same afterwards, even unto our names.',
+        speaker: 'Pi',
+        significance:
+          'Pi says this of the swimming pool he was named for and the nickname he forged to escape mockery, but the sentence waits in ambush for the rest of the book — by the end, a tiger has changed him unto his very self.',
+      },
+      {
+        quote:
+          'To choose doubt as a philosophy of life is akin to choosing immobility as a means of transportation.',
+        speaker: 'Pi',
+        significance:
+          'Pi respects atheists, who commit to a story, far more than agnostics, who refuse to pick one; the line shows that the novel’s quarrel is never between religion and science but between choosing and standing still.',
+      },
+      {
+        quote:
+          'Then Richard Parker, companion of my torment, awful, fierce thing that kept me alive, moved forward and disappeared forever from my life.',
+        speaker: 'Pi',
+        significance:
+          'The tiger leaves without a glance back the moment they reach Mexico, and Pi weeps — not at the departure itself but at its botched shape, the goodbye that never came. It is the novel’s cruelest proof that the animal story refuses to behave like a story.',
       },
     ],
     highlights: [
@@ -511,6 +543,26 @@ export const awardFiction: Book[] = [
         significance:
           'Oscar holds onto this comic-book faith through every rejection, and the novel honors it even while counting what it costs him.',
       },
+      {
+        quote:
+          'They say it came first from Africa, carried in the screams of the enslaved.',
+        speaker: 'Yunior',
+        significance:
+          'The novel’s opening words give the curse a genealogy older than the family and older than Trujillo, rooting one household’s bad luck in the founding violence of the whole hemisphere.',
+      },
+      {
+        quote:
+          'If these years have taught me anything it is this: you can never run away. Not ever. The only way out is in.',
+        speaker: 'Lola',
+        significance:
+          'Lola has fled Paterson, her mother, and herself by the time she earns this sentence; it is the survivor’s answer to the curse, and the book’s quietest rebuttal to everyone who tries to outrun inheritance.',
+      },
+      {
+        quote: 'The beauty! The beauty!',
+        speaker: 'Oscar',
+        significance:
+          'The last words of Oscar’s final letter — and of the novel — flip Conrad’s “The horror! The horror!” on its back. After everything the curse has taken, the book hands its closing line to wonder.',
+      },
     ],
     highlights: [
       {
@@ -583,7 +635,19 @@ export const awardFiction: Book[] = [
       {
         quote: 'Hell is the absence of the people you long for.',
         significance:
-          'The line comes from the "Station Eleven" comic within the novel, and it relocates the apocalypse: the true disaster is not the ruins but the absence of the people you long for.',
+          'The line comes from the "Station Eleven" comic within the novel, where the stranded Undersea dwellers redefine damnation — and it names what every survivor in the book is actually mourning, which is never electricity.',
+      },
+      {
+        quote: 'I regret nothing.',
+        speaker: 'Miranda',
+        significance:
+          'Miranda’s private mantra, first adopted in the wreckage of her marriage, becomes the measure of her life: she made her comic for no audience and no money, and dying on a Malaysian beach she can still say the words honestly.',
+      },
+      {
+        quote: 'First we only want to be seen, but once we’re seen, that’s not enough anymore. After that, we want to be remembered.',
+        speaker: 'Kirsten',
+        significance:
+          'Kirsten says this in an interview about fame, but it doubles as the novel’s theory of everything its characters do — Arthur’s celebrity, Miranda’s comic, Clark’s museum are all stations on the same road from being seen to being kept.',
       },
     ],
     highlights: [

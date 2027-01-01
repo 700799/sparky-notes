@@ -237,7 +237,7 @@ export const deepDives12: Record<string, BookDeepDive> = {
       {
         heading: 'Truth as the engine',
         body:
-          'The novel is a fictionalization of Ron Jones’s real 1967 experiment, by way of the 1981 television film, and it leans deliberately on that provenance — the events feel reported rather than invented, and teachers present it that way. The style’s refusal of subtlety, sometimes criticized, is exactly what made it teachable worldwide: there is no ambiguity to hide in, only the question of what you would have done by Wednesday.',
+          'The novel is a fictionalization of a real classroom experiment, by way of the 1981 television film, and it leans deliberately on that provenance — the events feel reported rather than invented, and teachers present it that way. The style’s refusal of subtlety, sometimes criticized, is exactly what made it teachable worldwide: there is no ambiguity to hide in, only the question of what you would have done by Wednesday.',
       },
     ],
     studyQuestions: [
@@ -263,7 +263,7 @@ export const deepDives12: Record<string, BookDeepDive> = {
       },
       {
         prompt:
-          'Compare the novel’s events with the real 1967 Third Wave experiment and argue what the fictionalization adds, changes, or softens.',
+          'Compare the novel’s events with the real experiment behind them and argue what the fictionalization adds, changes, or softens.',
         type: 'essay',
       },
       {
@@ -273,7 +273,7 @@ export const deepDives12: Record<string, BookDeepDive> = {
       },
     ],
     aboutAuthor:
-      'Todd Strasser published The Wave in 1981 under the pen name Morton Rhue, novelizing a television drama that was itself based on a real event: the “Third Wave” experiment that teacher Ron Jones conducted with his sophomore world-history class at Cubberley High School in Palo Alto in April 1967. Jones’s experiment, which he ended after five days when it grew beyond two hundred students and beyond his control, had survived mainly as a short essay he wrote years later; Strasser’s slim novel carried the story around the world, and he has said he wrote it fast, for teenagers, wanting nothing to stand between the reader and the mechanism.\n\nThe book found its deepest home abroad: in Germany it became standard curriculum, read by generations of students as Die Welle, and a 2008 German film re-set the experiment in a modern German school to enormous success — the rare case of an American paperback becoming part of another country’s civic education. Strasser, a prolific author of dozens of young-adult novels, has continued writing about violence and conformity in schools, but The Wave remains the book classrooms reach for first, because its question has never gone out of date.',
+      'Todd Strasser published The Wave in 1981 under the pen name Morton Rhue, novelizing a television drama that was itself drawn from life. The real experiment had survived mainly as a short essay its teacher wrote years afterward; Strasser’s slim novel carried the story around the world, and he has said he wrote it fast, for teenagers, wanting nothing to stand between the reader and the mechanism.\n\nThe book found its deepest home abroad: in Germany it became standard curriculum, read by generations of students as Die Welle, and a 2008 German film re-set the experiment in a modern German school to enormous success — the rare case of an American paperback becoming part of another country’s civic education. Strasser, a prolific author of dozens of young-adult novels, has continued writing about violence and conformity in schools, but The Wave remains the book classrooms reach for first, because its question has never gone out of date.',
   },
 
   scythe: {
@@ -552,7 +552,7 @@ export const deepDives12: Record<string, BookDeepDive> = {
 
   'kikis-delivery-service': {
     whatMakesItFamous:
-      'Eiko Kadono’s 1985 novel is one of the most beloved works of modern Japanese children’s literature, the winner of its major domestic prizes and the seed of a franchise of sequels — but global fame arrived on a broomstick borrowed by Hayao Miyazaki, whose 1989 Studio Ghibli adaptation became one of the most cherished animated films ever made. The novel reached English readers fully only in 2020, in Emily Balistrieri’s translation, and found a second audience of adults who had grown up on the film and discovered the book is its own, different pleasure — warmer, funnier, and episodic where the film is wistful.\n\nIn 2018 Kadono received the Hans Christian Andersen Award, the highest international honor in children’s literature, with Kiki cited as her defining creation. The book’s fame rests on a premise of perfect simplicity — a thirteen-year-old with one small magic must make strangers into neighbors — that has made it a handbook for leaving home in any country.',
+      'Eiko Kadono’s 1985 novel is one of the most beloved works of modern Japanese children’s literature, the winner of its major domestic prizes and the seed of a franchise of sequels — but global fame arrived on a broomstick borrowed by Hayao Miyazaki, whose 1989 Studio Ghibli adaptation became one of the most cherished animated films ever made. The novel reached English readers fully only in 2020, in Emily Balistrieri’s translation, and found a second audience of adults who had grown up on the film and discovered the book is its own, different pleasure — warmer, funnier, and episodic where the film is wistful.\n\nIn 2018 Kadono received the Hans Christian Andersen Award, the highest international honor in children’s literature, with Kiki cited as her defining creation. A premise of perfect simplicity — a thirteen-year-old with one small magic must make strangers into neighbors — has made it a handbook for leaving home in any country.',
     plotSummary: [
       {
         heading: 'Leaving on the full moon',

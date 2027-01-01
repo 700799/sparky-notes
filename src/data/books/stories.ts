@@ -155,7 +155,7 @@ export const stories: Book[] = [
       {
         title: 'It really happened',
         detail:
-          'The novel is based on the 1967 “Third Wave” experiment run by teacher Ron Jones at Cubberley High School in Palo Alto, which spiraled in five days.',
+          'A real teacher ran this experiment with a real class; it lasted five days, and he spent years afterward explaining why he let it go so far.',
       },
       {
         title: 'The rally reveal',

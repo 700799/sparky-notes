@@ -2190,7 +2190,7 @@ export const timelinesBySlug: Record<string, TimelineBeat[]> = {
     },
     {
       stage: 'Resolution',
-      beat: 'A final package arrives after Oscar’s death: chapters of his space opera and a letter describing a weekend with Ybón — her eyes, the beach, "the little intimacies" — and his last written words stand as the book’s counter-spell to everything Trujillo built: "The beauty! The beauty!"',
+      beat: 'A final package arrives after Oscar’s death: chapters of his space opera and a letter describing a weekend with Ybón — her eyes, the beach, "the little intimacies" — closing on two exclamations of wonder that answer Conrad’s famous horror with its opposite, the book’s last counter-spell against everything Trujillo built.',
     },
   ],
   'station-eleven': [
@@ -2278,7 +2278,7 @@ export const timelinesBySlug: Record<string, TimelineBeat[]> = {
     },
     {
       stage: 'Resolution',
-      beat: 'Twenty-five centuries of retelling settle the verdict: attached morals may come and go, but the situations — sour grapes, wolf-criers, golden geese — remain the shared shorthand by which people catch themselves and each other being exactly the animals Aesop said we were.',
+      beat: 'Twenty-five centuries of retelling settle the verdict: attached morals may come and go, but the situations remain the shared shorthand by which people catch themselves and each other being exactly the animals Aesop said we were.',
     },
   ],
   siddhartha: [

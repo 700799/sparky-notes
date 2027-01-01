@@ -213,6 +213,23 @@ export const awardWinners: Book[] = [
         significance:
           'Kya says this at her trial, and the simple reversal — she never hated first — indicts the town more effectively than any speech could.',
       },
+      {
+        quote:
+          'Marsh is not swamp. Marsh is a space of light, where grass grows in water, and water flows into the sky.',
+        significance:
+          'The novel’s opening distinction is a defense of its heroine disguised as geography: the place the town despises as swamp is, seen properly, luminous — and so, the book will argue, is the girl who lives in it.',
+      },
+      {
+        quote: 'I wasn’t aware that words could hold so much. I didn’t know a sentence could be so full.',
+        speaker: 'Kya',
+        significance:
+          'Kya’s astonishment at her first read sentence measures everything she was denied — school, family, company — and everything she will build for herself, including the books she eventually publishes.',
+      },
+      {
+        quote: 'Autumn leaves don’t fall, they fly. They take their time and wander on this their only chance to soar.',
+        significance:
+          'The line shows the habit of mind the marsh taught Kya — finding agency and grace in what everyone else reads as decline — and it is the register in which the novel asks to be read.',
+      },
     ],
     highlights: [
       {
@@ -511,6 +528,22 @@ export const awardWinners: Book[] = [
         speaker: 'Jonas',
         significance:
           'Jonas erupts with this after receiving the memory of color, grasping in one stroke what Sameness really confiscated: not red or blue, but the choosing.',
+      },
+      {
+        quote: 'It was almost December, and Jonas was beginning to be frightened.',
+        significance:
+          'The novel’s first sentence plants fear in a world that has supposedly abolished it — and Jonas immediately corrects himself to the approved word, “apprehensive,” showing the reader in one line how this community manages feeling by managing language.',
+      },
+      {
+        quote: 'The life where nothing was ever unexpected. Or inconvenient. Or unusual. The life without color, pain, or past.',
+        significance:
+          'Jonas’s summary of what his neighbors call contentment reads as an indictment precisely because every word of it is accurate; the community would accept this description and hear a compliment.',
+      },
+      {
+        quote: 'Of course they needed to care. It was the meaning of everything.',
+        speaker: 'Jonas',
+        significance:
+          'Fleeing with Gabriel, Jonas answers the question the whole novel has been asking — whether safety without feeling is a life — and stakes both their futures on the answer being no.',
       },
     ],
     highlights: [

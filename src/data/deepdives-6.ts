@@ -713,37 +713,69 @@ export const deepDives6: Record<string, BookDeepDive> = {
           'Although she has died before the novel begins, her story and her abandoned twin daughters form the emotional center toward which the whole book moves.',
       },
       {
-        name: 'The other mothers (Lindo, Ying-ying, An-mei)',
-        role: 'The three surviving members of the Joy Luck Club',
+        name: 'Lindo Jong',
+        role: 'The club’s sharpest strategist, mother of Waverly',
         motivation:
-          'Each is motivated by the desire to pass on to her daughter the wisdom and the strength she gained through her own difficult past in China.',
+          'Promised to a stranger’s family at two and married at twelve, Lindo learned early that the powerless survive by wit, and she wants her daughter to own that same invisible strength without paying the price she paid for it.',
         arc:
-          'Through their recounted histories of hardship and survival, they reframe the struggles of their American daughters and seek to close the distance between the generations.',
+          'The girl who freed herself from the Huang household without dishonoring her parents becomes a mother whose cunning reads to Waverly as mere criticism, until late in the book the two women finally glimpse how alike they have been all along.',
       },
       {
-        name: 'The daughters (Waverly, Lena, Rose)',
-        role: 'The American-born daughters of the club members',
+        name: 'Waverly Jong',
+        role: 'Lindo’s daughter, a former chess prodigy turned tax attorney',
         motivation:
-          'Each daughter struggles to reconcile her American identity with her mother’s expectations and to find her own footing in love and work.',
+          'Waverly wants her victories — the childhood chess titles, the career, her fiancé Rich — to be hers alone, untouched by the mother whose pride she reads as appropriation.',
         arc:
-          'Their stories of misunderstanding and tension with their mothers move, over the course of the novel, toward greater understanding and a recognition of how their mothers’ pasts have shaped them.',
+          'She quits chess as a girl to spite Lindo and discovers the gift does not return on demand; as an adult she braces for her mother to destroy her engagement and finds instead an old woman waiting to be let in, and the armor she built against Lindo turns out to be Lindo’s own gift.',
+      },
+      {
+        name: 'An-mei Hsu',
+        role: 'The mother who learned the cost of swallowed sorrow',
+        motivation:
+          'Raised on her grandmother’s warning never to speak her disgraced mother’s name, An-mei watched silence consume a woman whole, and she is determined that her own daughter will not inherit the habit of swallowing tears.',
+        arc:
+          'The child who followed her outcast mother into a rich man’s house, and understood too late what her mother’s death was designed to buy her, becomes the mother who tells Rose the whole story so that Rose will learn to shout.',
+      },
+      {
+        name: 'Rose Hsu Jordan',
+        role: 'An-mei’s daughter, drifting through the end of her marriage',
+        motivation:
+          'Rose has spent her marriage to Ted letting him make every decision, believing that yielding is what love and modesty require, and she wants mostly not to be blamed when things go wrong.',
+        arc:
+          'Served with divorce papers, she discovers that her pliancy was never safety; she refuses to sign, refuses to leave the house, and speaks for herself at last — a woman her mother would say has finally grown wood.',
+      },
+      {
+        name: 'Ying-ying St. Clair',
+        role: 'The club’s quietest member, a tiger spirit gone ghostly',
+        motivation:
+          'Wounded by a cruel first marriage in China and half-erased by a second one in America that renamed and mistranslated her, Ying-ying has survived by withholding herself, and she rouses only when she sees her own ghostliness repeating in her daughter.',
+        arc:
+          'The aristocratic girl who fell from a pleasure boat during the Moon Festival and was never fully found again resolves, at the novel’s end, to cut her spirit loose and give its fierceness to Lena, even if the telling causes pain.',
+      },
+      {
+        name: 'Lena St. Clair',
+        role: 'Ying-ying’s daughter, trapped in a ledger-balanced marriage',
+        motivation:
+          'Lena wants to believe that the scrupulous fifty-fifty accounting she and her husband Harold keep — down to shared grocery lists, while he earns seven times her salary — proves their marriage is a partnership of equals.',
+        arc:
+          'Her mother’s visit, and a wobbling table Lena always knew would fall, force her to admit the arithmetic has been hiding an imbalance of power all along, and she begins, haltingly, to say what she actually wants.',
       },
     ],
     themeAnalysis: [
       {
         heading: 'The mother-daughter bond across cultures',
         body:
-          'The central subject of the novel is the complex, loving, and often painful relationship between immigrant mothers and their assimilated daughters, since the mothers wish to pass on their wisdom and to protect their daughters, while the daughters, raised American, often experience that wisdom as criticism and pressure.\n\nTan dramatizes the way love can be obscured by cultural and generational distance, and the way it can finally be recovered through understanding.',
+          'The central subject of the novel is the complex, loving, and often painful relationship between immigrant mothers and their assimilated daughters. The mothers offer wisdom earned at terrible cost; the daughters, raised American, receive it as criticism and pressure, and for most of the book neither side can hear what the other is actually saying.\n\nTan gives the theme its most delicate emblem at the piano, where June rediscovers the two pieces she once butchered at a childhood recital and realizes that “Pleading Child” and “Perfectly Contented” are two halves of the same song. The quarreling daughter and the woman at peace with her mother are not different people but the same music played through — which is why the novel can end in reconciliation without pretending the fights never happened. The jade pendant Suyuan presses on June works the same way: June wears her mother’s “life’s importance” for months before she begins to understand what the carvings mean, love handed over long before it can be read.',
       },
       {
         heading: 'Language, translation, and misunderstanding',
         body:
-          'The barrier between the mothers’ Chinese and the daughters’ English is more than merely literal, since it stands for the deeper untranslatability of experience between the generations, and much of the novel’s pathos arises from things that cannot be said or understood across that divide.\n\nStorytelling becomes the bridge that ordinary translation alone cannot provide, allowing meaning to pass where language fails.',
+          'The barrier between the mothers’ Chinese and the daughters’ English is more than merely literal. June talks to her mother in English and is answered in Chinese, and the arrangement works for groceries but fails completely for grief; each generation ends up fluent in exactly the language the other cannot feel in.\n\nLindo states the novel’s hardest lesson when she admits she wanted her daughter to have “American circumstances and Chinese character” and learned too late that the two do not mix: teach a child to thrive in American conditions and she will also learn to swallow American values, including the habit of dismissing her mother. Storytelling becomes the bridge that ordinary translation cannot provide — the mothers cannot explain themselves in conversation, but they can narrate their lives, and the stories carry meaning across the divide intact.',
       },
       {
         heading: 'Inherited memory and identity',
         body:
-          'The novel’s interwoven structure, alternating between mothers and daughters and between China and America, formally enacts its theme that identity is woven from inherited memory.\n\nThe structure reveals how the daughters’ struggles echo their mothers’ pasts, and how understanding one’s parents’ history turns out to be essential to understanding oneself.',
+          'The novel’s four-part structure, each section opened by a parable, formally enacts its theme that identity is woven from inherited memory, and the inheritances it traces are precise rather than general. Ying-ying’s ghostly self-erasure reappears, a generation later, in Lena’s marriage of meticulous ledgers and unspoken wants; An-mei’s childhood of swallowed tears resurfaces as Rose’s drifting pliancy, the condition An-mei calls growing up “without wood.”\n\nThe daughters repeat what was never told to them, which is the book’s quiet argument for telling: the mothers’ histories are not nostalgia but diagnosis, and each daughter begins to change her life only at the moment her mother’s past is finally spoken. Understanding one’s parents turns out to be a practical skill, not a sentimental one.',
       },
     ],
     motifs: [

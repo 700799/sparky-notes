@@ -6,6 +6,7 @@ import SectionBlock from '@/components/SectionBlock';
 import HighlightCard, { type HighlightPost } from '@/components/HighlightCard';
 import MarkReadButton from '@/components/MarkReadButton';
 import GetBookLinks from '@/components/GetBookLinks';
+import { em } from '@/lib/richtext';
 
 export function generateStaticParams() {
   return books.map((book) => ({ slug: book.slug }));
@@ -29,7 +30,7 @@ function Prose({ text }: { text: string }) {
   return (
     <div className="prose-guide mt-3">
       {text.split('\n\n').map((p, i) => (
-        <p key={i}>{p}</p>
+        <p key={i}>{em(p)}</p>
       ))}
     </div>
   );
@@ -185,7 +186,7 @@ export default async function BookGuidePage({
                         <span aria-hidden className="mt-0.5 font-bold text-spark-deep">
                           ✦
                         </span>
-                        <p className="text-[17px] leading-relaxed text-ink/85">{insight}</p>
+                        <p className="text-[17px] leading-relaxed text-ink/85">{em(insight)}</p>
                       </li>
                     ))}
                   </ul>
@@ -226,7 +227,7 @@ export default async function BookGuidePage({
                         >
                           {t.stage}
                         </p>
-                        <p className="mt-1 text-[17px] leading-relaxed text-ink/85">{t.beat}</p>
+                        <p className="mt-1 text-[17px] leading-relaxed text-ink/85">{em(t.beat)}</p>
                       </li>
                     );
                   })}
@@ -247,11 +248,11 @@ export default async function BookGuidePage({
                     <p className="text-base font-medium text-spark-deep">{c.role}</p>
                     <p className="mt-2 text-base text-ink/75">
                       <span className="font-semibold text-ink">Motivation: </span>
-                      {c.motivation}
+                      {em(c.motivation)}
                     </p>
                     <p className="mt-1.5 text-base text-ink/75">
                       <span className="font-semibold text-ink">Arc: </span>
-                      {c.arc}
+                      {em(c.arc)}
                     </p>
                   </div>
                 ))}
@@ -278,7 +279,7 @@ export default async function BookGuidePage({
                     className="rounded-2xl border border-ink/10 bg-white/70 p-4"
                   >
                     <h3 className="font-serif text-lg font-bold text-ink">{m.name}</h3>
-                    <p className="mt-1 text-base text-ink/75">{m.meaning}</p>
+                    <p className="mt-1 text-base text-ink/75">{em(m.meaning)}</p>
                   </div>
                 ))}
               </div>
@@ -317,7 +318,7 @@ export default async function BookGuidePage({
                 </blockquote>
                 <figcaption className="mt-3 pl-4 text-base text-ink/70">
                   {q.speaker && <span className="font-semibold text-ink">— {q.speaker}. </span>}
-                  {q.significance}
+                  {em(q.significance)}
                 </figcaption>
               </figure>
             ))}

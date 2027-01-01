@@ -139,33 +139,49 @@ export const deepDives8: Record<string, BookDeepDive> = {
         name: 'Cora',
         role: 'The protagonist, an escaped enslaved woman',
         motivation:
-          'Cora is driven by the will to survive, by a longing for freedom and a place of her own, and by the complicated legacy of the mother who abandoned her by escaping.',
+          'Cora begins by defending the only thing she owns — a three-yard garden plot inherited from her grandmother — and that fierce custodianship of a small free space is what she carries off the plantation: the will to find ground, anywhere, that is hers.',
         arc:
-          'She grows from a guarded plantation outcast into a resilient survivor and witness who endures every horror the country can devise and keeps moving toward freedom.',
+          'The plantation outcast exiled to the Hob becomes, state by state, the country’s unwilling witness — museum exhibit in South Carolina, attic fugitive in North Carolina, free farmer in Indiana — and when everything is burned away again she does the thing her mother was never able to finish: she takes the tunnel forward, driving the handcar into the dark herself.',
       },
       {
         name: 'Ridgeway',
         role: 'The relentless slave catcher',
         motivation:
-          'A self-justifying belief in the "American imperative" of slavery propels Ridgeway, together with his obsession with capturing Cora after failing to catch her mother.',
+          'A self-justifying belief in the "American imperative" of slavery propels Ridgeway, together with the one failure he cannot digest: Mabel, the runaway he never caught. Hunting her daughter is his way of closing the ledger.',
         arc:
-          'He embodies the relentless, adaptive cruelty of the system, pursuing Cora across states until their final confrontation.',
+          'He embodies the system’s adaptive cruelty — part bounty hunter, part philosopher of white destiny — and his end in the collapsed tunnel, still demanding answers about the railroad, completes the novel’s joke at his expense: the thing he spent his life denying was under his feet.',
       },
       {
         name: 'Caesar',
         role: 'The fellow slave who persuades Cora to escape',
         motivation:
-          'Caesar is motivated by his memory of a freer life and his determination to reclaim freedom.',
+          'Raised in Virginia by a mistress who taught him to read and promised him freedom, then sold south when she died, Caesar knows exactly what was taken from him, and he asks Cora to run because he believes her mother’s luck lives in her.',
         arc:
-          'He initiates the escape and represents the hope of liberation, though his own fate shows what resistance costs.',
+          'He builds a new life alongside Cora in South Carolina and pays the full price of it: recognized as a runaway, he is seized, jailed, and torn apart by a mob before the story can offer him any mercy — the fate Cora learns of secondhand and carries for the rest of the book.',
       },
       {
         name: 'Mabel',
-        role: 'Cora’s mother, who escaped the plantation',
+        role: 'Cora’s mother, the plantation’s one legendary escape',
         motivation:
-          'Mabel’s legendary escape shapes the novel even in her near-absence.',
+          'Worn down past endurance, Mabel runs for the swamp to feel, for a single night, what a life belonging to herself might taste like — a handful of freedom, not a plan.',
         arc:
-          'The truth about her fate, revealed late in the novel, reframes Cora’s sense of abandonment and the meaning of her own flight.',
+          'For most of the novel she exists as a legend: the one who got away, resented by the daughter she left and unforgiven by the catcher she eluded. The short chapter that finally follows her into the swamp undoes the legend in a few devastating pages, and the two people whose lives her escape defined never learn what the reader does.',
+      },
+      {
+        name: 'Royal',
+        role: 'The freeborn Black man who rescues Cora',
+        motivation:
+          'Born free in Connecticut and working for the railroad by choice, Royal wants to use a liberty he never had to earn on behalf of those who were denied it — and, gradually, he wants a life with Cora.',
+        arc:
+          'He brings her to the Valentine farm and offers the novel’s one glimpse of ordinary happiness, reading together on a porch among free people; the raid that kills him confirms the book’s grimmest pattern, that every sanctuary is provisional.',
+      },
+      {
+        name: 'Homer',
+        role: 'Ridgeway’s strange ten-year-old assistant',
+        motivation:
+          'Bought and freed by Ridgeway, Homer stays by choice, keeping the catcher’s accounts in a little notebook and chaining himself to the wagon at night so no one can steal him back into slavery.',
+        arc:
+          'He never explains himself, and the novel never explains him: a free Black child devoted to the machinery of capture, he is Whitehead’s most unsettling portrait of what the system can make of a person.',
       },
     ],
     themeAnalysis: [
@@ -339,7 +355,7 @@ export const deepDives8: Record<string, BookDeepDive> = {
       {
         heading: 'Two stories',
         body:
-          'When Japanese investigators interview Pi and refuse to believe his account of survival with a tiger, he offers them a second, brutally realistic version in which the animals were in fact people, including his own mother, and the violence was human.\n\nHe then asks the investigators, and the reader, which story they prefer, framing the entire novel as a meditation on faith and truth, since the choice of "the better story" is presented as analogous to the choice to believe in God.',
+          'When Japanese investigators interview Pi and refuse to believe his account of survival with a tiger, he offers them a second, brutally realistic version in which the animals were in fact people, including his own mother, and the violence was human.\n\nHe then asks the investigators, and the reader, which story they prefer. Both versions end identically — the ship sinks, the family is lost, one boy survives — and nothing in the evidence can decide between them, which is exactly the position the novel says every believer and every doubter occupies before the universe.',
       },
     ],
     characters: [
@@ -347,9 +363,9 @@ export const deepDives8: Record<string, BookDeepDive> = {
         name: 'Pi Patel',
         role: 'The protagonist and survivor',
         motivation:
-          'Pi is driven by his deep curiosity and faith, and during his ordeal by the sheer will to survive against impossible odds.',
+          'Before the wreck, Pi wants to love God in every language available to him; on the water, that devotion narrows to the ferocious daily work of staying alive without losing the self that prays.',
         arc:
-          'He grows from a thoughtful, religiously omnivorous boy into a survivor who endures unimaginable trial and emerges with a story that challenges others to believe.',
+          'He grows from a thoughtful, religiously omnivorous boy into a survivor who endures 227 days of trial, and then into a storyteller who hands his listeners the burden he carried — the choice between a true-sounding horror and a magnificent improbability.',
       },
       {
         name: 'Richard Parker',
@@ -359,22 +375,54 @@ export const deepDives8: Record<string, BookDeepDive> = {
         arc:
           'He can be read as a projection of Pi’s own will to live, so that Pi’s taming of the tiger becomes the mastering of the savage parts of himself, and his sudden, unceremonious departure on reaching land leaves Pi bereft.',
       },
+      {
+        name: 'Santosh Patel',
+        role: 'Pi’s father, the pragmatic zookeeper',
+        motivation:
+          'A rationalist running a zoo in uncertain political times, he wants above all to protect his sons from sentimentality about wild things and to secure the family’s future, even at the cost of leaving India.',
+        arc:
+          'His harshest lesson — forcing young Pi to watch a tiger take a live goat so the boy will never romanticize a predator — looks like cruelty and becomes, on the Pacific, the inheritance that keeps Pi alive.',
+      },
+      {
+        name: 'Gita Patel',
+        role: 'Pi’s mother, the gentler center of the family',
+        motivation:
+          'She defends Pi’s religious explorations against his father’s scoffing and tries to keep a book-loving household steady through emigration.',
+        arc:
+          'In the animal story her place is taken by Orange Juice, the maternal orangutan who floats in on a raft of bananas and dies defending the lifeboat; in the second story she dies defending her son. Either way, the novel makes her courage the unbearable fact the tiger tale exists to carry.',
+      },
+      {
+        name: 'The two Mr. Kumars',
+        role: 'Pi’s twin mentors in Pondicherry',
+        motivation:
+          'One is his atheist biology teacher, who survived polio and credits medicine, not God; the other is a devout Muslim baker whose plain prayer entrances Pi. Each wants to show the boy what a fully committed life looks like.',
+        arc:
+          'They never meet except in Pi’s mind, where they represent the poles of the book: both men stand at the zoo’s zebra enclosure marveling at the same animal, and Pi refuses ever after to accept that wonder belongs to only one of them.',
+      },
+      {
+        name: 'Mr. Okamoto and Mr. Chiba',
+        role: 'The Japanese maritime investigators',
+        motivation:
+          'Sent to learn why the Tsimtsum sank, they need a report containing only facts their ministry will accept — a story, as Pi teases them, of “dry, yeastless factuality.”',
+        arc:
+          'They begin as polite skeptics picking apart floating bananas and carnivorous islands, and end as the novel’s stand-ins for the reader: Okamoto’s final report concedes nothing about tigers, yet calls Pi’s survival in the company of one an astonishing feat.',
+      },
     ],
     themeAnalysis: [
       {
         heading: 'The two stories and the nature of truth',
         body:
-          'The novel’s structure builds toward its famous double ending, in which Pi offers both the fantastical animal story and a grim, plausible human one, then asks which the listener prefers.\n\nMartel uses this device to argue that storytelling and faith both involve a choice about how to interpret reality, and that "the better story" may be truer in the ways that matter most.',
+          'The novel’s structure builds toward its famous double ending, in which Pi offers both the fantastical animal story and a grim, plausible human one, then asks which the listener prefers. The trap is carefully built: the second story maps onto the first with sickening neatness — the hyena a brutal cook, the zebra a young sailor, the orangutan Pi’s mother — so the reader cannot dismiss it, and yet it explains nothing the first story did not.\n\nMartel uses this device to argue that storytelling and faith both involve a choice about how to interpret a reality that refuses to interpret itself. Since the facts come out the same either way, preferring the animal story costs nothing in accuracy and gains everything in meaning — and “the better story,” the book suggests, may be truer in the ways that matter most. Readers who find that a cheat and readers who find it a revelation are both responding exactly as the novel intends.',
       },
       {
         heading: 'Faith and religion',
         body:
-          'Pi’s simultaneous embrace of three religions frames the novel’s central concern with belief, and his survival depends as much on ritual, wonder, and faith as on practical skill.\n\nThe book treats religious belief not as a matter of doctrine but as a way of choosing meaning and hope in the face of an indifferent universe.',
+          'Pi’s simultaneous embrace of three religions frames the novel’s central concern with belief. The comic set piece in which his priest, imam, and pandit collide on the esplanade and each demands he choose ends with the boy’s unanswerable defense — he just wants to love God — and the novel takes that childish sentence perfectly seriously as theology.\n\nOn the water, his survival depends as much on ritual, wonder, and faith as on practical skill: he keeps the hours of prayer even as the prayers lose their words. The book treats religious belief not as a matter of doctrine but as a way of choosing meaning and hope in the face of an indifferent universe, and it reserves its real impatience not for atheists, who have made their choice, but for those who never commit to any story at all.',
       },
       {
         heading: 'Survival and the animal within',
         body:
-          'The relationship between Pi and Richard Parker dramatizes the tension between the civilized self and the raw animal instinct required to survive.\n\nReading the tiger as a part of Pi himself, the novel suggests that survival demanded he master, rather than be destroyed by, the savage instincts within, a reading reinforced by the alternative human story.',
+          'The relationship between Pi and Richard Parker dramatizes the tension between the civilized self and the raw animal instinct required to survive. A vegetarian boy who once wept over killing a flying fish learns to eat like an animal and to claim territory like one, marking the lifeboat’s zones with whistle blasts and turning a predator’s seasickness into the lever of his own authority.\n\nThe deeper turn is that Pi stops merely fearing the tiger and starts keeping him alive — catching fish for him, giving his days the shape of zookeeping — because tending Richard Parker gives Pi a reason not to despair. Reading the tiger as a part of Pi himself, the novel suggests that survival demanded he master, rather than be destroyed by, the savagery within, a reading the alternative human story makes almost unbearably literal.',
       },
     ],
     motifs: [
@@ -403,7 +451,7 @@ export const deepDives8: Record<string, BookDeepDive> = {
       {
         heading: 'Realistic detail within the fantastical',
         body:
-          'Martel grounds the fantastical premise in meticulous, convincing detail about zoology, seafaring, and survival, which lends the animal story its plausibility.\n\nThis precise realism is what makes the final challenge so effective, since the reader has been persuaded to accept the very story whose truth is then called into question.',
+          'Martel grounds the fantastical premise in meticulous, convincing detail about zoology, seafaring, and survival, which lends the animal story its plausibility.\n\nThis precise realism is what makes the final challenge so effective: the reader has been persuaded, fact by verifiable fact, to accept the very story whose truth is then called into question.',
       },
     ],
     studyQuestions: [
@@ -567,6 +615,38 @@ export const deepDives8: Record<string, BookDeepDive> = {
         arc:
           'His love and ingenuity shape Marie-Laure’s independence, and his fate during the war marks one of its personal costs.',
       },
+      {
+        name: 'Etienne LeBlanc',
+        role: 'Marie-Laure’s reclusive great-uncle in Saint-Malo',
+        motivation:
+          'Etienne, shattered by the First World War, wants only the safety of his tall house and his radios, until love for his great-niece demands more of him.',
+        arc:
+          'The man who has not left his home in decades ends up broadcasting for the resistance and walking out his own front door to find Marie-Laure, the novel’s quietest portrait of courage recovered.',
+      },
+      {
+        name: 'Jutta Pfennig',
+        role: 'Werner’s younger sister and his conscience',
+        motivation:
+          'Jutta wants the truth — she keeps listening to forbidden broadcasts and keeps asking the questions about right and wrong that her brother learns to avoid.',
+        arc:
+          'Left behind at the orphanage, she survives the war’s end and carries the story into the 1970s, receiving what remains of her brother and, with it, the novel’s burden of memory.',
+      },
+      {
+        name: 'Frederick',
+        role: 'Werner’s gentle, bird-loving schoolmate at Schulpforta',
+        motivation:
+          'Frederick wants to study birds and to remain decent, and he refuses — twice — to pour water on a bound prisoner when ordered.',
+        arc:
+          'The cadets beat him into permanent brain damage for that refusal, and his ruin becomes the standing measure of what Werner’s silence costs.',
+      },
+      {
+        name: 'Reinhold von Rumpel',
+        role: 'A Nazi sergeant major and gem appraiser hunting the Sea of Flames',
+        motivation:
+          'Dying of cancer, von Rumpel pursues the legendary diamond because its myth promises the one thing his rank cannot requisition: more life.',
+        arc:
+          'His methodical hunt narrows to Marie-Laure’s house in the siege of Saint-Malo, where the predator waiting in the ruins is finally stopped by Werner’s single decisive act.',
+      },
     ],
     themeAnalysis: [
       {
@@ -651,33 +731,57 @@ export const deepDives8: Record<string, BookDeepDive> = {
         name: 'Oscar de León',
         role: 'The protagonist, a Dominican-American "nerd"',
         motivation:
-          'Oscar longs above all for love and connection, and for a life as meaningful as the science-fiction and fantasy stories he adores.',
+          'Oscar wants one thing with the single-mindedness of the heroes in his space operas: to love and be loved, to kiss a girl who means it, and to finish the books he is writing — proof that a fat lonely kid from Paterson can matter.',
         arc:
-          'Repeatedly rejected and out of step with the masculine expectations placed on him, he ultimately pursues love to its tragic and, the novel insists, wondrous end.',
+          'Rejected through high school and college, half-destroyed by a rooftop leap after his first heartbreak, he finally loves Ybón with open eyes, takes the canefield beating that love costs, goes back anyway, and dies insisting it was worth it — an end the novel calls wondrous without irony.',
       },
       {
         name: 'Yunior',
         role: 'The narrator, Oscar’s friend and Lola’s boyfriend',
         motivation:
-          'Yunior is driven by his own conflicted masculinity, his guilt, and his impulse to tell and make sense of the family’s story.',
+          'Yunior performs the invulnerable Dominican player even while loving Lola, and he narrates Oscar’s life partly as penance — the one act of fidelity he has ever sustained.',
         arc:
-          'Through narrating Oscar’s life he confronts his own failures and comes to a deeper understanding of love, loss, and the curse that shadows them all.',
+          'The roommate who once tried to remake Oscar with jogging and tough love ends up his archivist, keeping the dead man’s manuscripts and dreaming that Lola’s daughter will one day come asking for them — his zafa against the curse he helped feed.',
       },
       {
         name: 'Lola',
         role: 'Oscar’s rebellious older sister',
         motivation:
-          'Lola is driven by a fierce desire for independence and escape from her domineering mother.',
+          'Lola wants a self her mother cannot reach: she shaves her head, runs away to a boardwalk boyfriend, and learns on her exile to Santo Domingo that the running never quite works.',
         arc:
-          'Her struggles and resilience mirror the family’s larger patterns and offer a counterpoint of survival to Oscar’s tragedy.',
+          'The daughter locked in open war with Beli becomes the woman who understands her, and the family’s future runs through her — her daughter Isis wears three azabaches against the fukú, the book’s small flag of hope.',
       },
       {
         name: 'Beli',
         role: 'Oscar and Lola’s mother',
         motivation:
-          'Beli is shaped by the trauma of her youth under the Trujillo dictatorship and by her fierce, often harsh love for her children.',
+          'Orphaned by Trujillo’s destruction of her family and scarred — literally, across her back — by her childhood, Beli wants escape so badly she mistakes a gangster’s attention for a way out, and later rules her own children as fiercely as she was ruled.',
         arc:
-          'Her harrowing backstory, revealed in the novel’s historical sections, explains much of the family’s damage and its curse.',
+          'Her love affair with a married man tied to the dictator’s family ends in a canefield beating she barely survives; the hardness that saves her there calcifies into the harshness her daughter flees, the novel’s clearest case of trauma handed down as temperament.',
+      },
+      {
+        name: 'Abelard Cabral',
+        role: 'Beli’s father, the family’s first casualty',
+        motivation:
+          'A respected surgeon under Trujillo, Abelard wants only to keep his beautiful eldest daughter out of the dictator’s sight — a crime in a regime that claimed first rights to other men’s daughters.',
+        arc:
+          'For one joke he may never have told, he is imprisoned, tortured, and erased; his fall begins the family’s ruin and poses the novel’s founding question — whether what struck him was a curse, or just what dictatorship does, or whether there is any difference.',
+      },
+      {
+        name: 'La Inca',
+        role: 'Beli’s guardian and the family’s counterspell',
+        motivation:
+          'The relative who rescues orphaned Beli from servitude wants to restore the family to what it was before Trujillo — through respectability, discipline, and prayer of almost supernatural force.',
+        arc:
+          'Her marathon praying after the canefield is the book’s great act of zafa; she cannot keep Beli in Santo Domingo or Oscar out of danger, but every survival in the novel passes through her hands.',
+      },
+      {
+        name: 'Ybón Pimentel',
+        role: 'The aging call girl Oscar loves',
+        motivation:
+          'Worn by her work and tied to a violent police captain, Ybón mostly wants peace — yet she keeps letting the strange, earnest American boy sit in her house and talk.',
+        arc:
+          'Whether she loves Oscar back stays deliberately unclear; what matters is that she is the first woman who treats him as a man rather than a joke, which is exactly why he cannot be talked out of her even at gunpoint.',
       },
     ],
     themeAnalysis: [
@@ -689,12 +793,12 @@ export const deepDives8: Record<string, BookDeepDive> = {
       {
         heading: 'The curse of fukú and history',
         body:
-          'The recurring idea of "fukú," a curse said to haunt the family and the wider Dominican world since the time of colonization, links personal misfortune to the larger violence of history and dictatorship.\n\nThe novel plays with whether the curse is supernatural or simply a name for the long shadow that trauma and tyranny cast across generations.',
+          'Where the plot introduces the curse, the theme sections live in its ambiguity. Trujillo operates in the novel as the fukú’s high priest — a dictator so total that Dominicans half-believed he commanded supernatural forces — and every disaster in the family can be traced with equal plausibility to his regime or to the doom that regime rode in on. Abelard falls for a sentence; Beli is beaten in a canefield; Oscar is marched to the same canefield a generation later, and the repetition reads either as a curse keeping its appointments or as violence reproducing itself the way violence does.\n\nDíaz never adjudicates. A golden-eyed mongoose appears to the dying as the counterforce, a blank-faced man appears to the doomed, and the reader is left holding the same choice the narrator holds: whether to call inherited catastrophe magic or history. The novel’s wager is that for the people inside it, the distinction makes no practical difference — which is precisely what makes a folk explanation rational.',
       },
       {
         heading: 'Masculinity and belonging',
         body:
-          'Oscar’s failure to fit the hypermasculine, hyper-sexual stereotype of Dominican manhood drives much of the novel’s pathos and humor, and his outsider status, as a "nerd" and as a hyphenated American, dramatizes the difficulty of belonging fully to any one culture or role.\n\nThe novel treats his refusal to abandon his own nature, even at great cost, as a quiet form of heroism.',
+          'Oscar’s failure to fit the hypermasculine, hyper-sexual stereotype of Dominican manhood drives much of the novel’s pathos and humor. The narration measures him constantly against the expectation — no Dominican man, Yunior insists, dies a virgin — and the joke curdles as the reader realizes Yunior’s own compulsive conquests have made him no happier and considerably less honest.\n\nThe deeper exile is cultural: Santo Domingo finds Oscar too American, Paterson finds him too Dominican, and he lives as a hyphenated kid whose truest country is the genre shelf. The novel treats his refusal to abandon his own nature — the Elvish, the role-playing campaigns, the earnest unfashionable love — as a quiet form of heroism, and it lets him win the argument posthumously: the player-narrator spends the whole book writing like the nerd he buried.',
       },
     ],
     motifs: [
@@ -763,50 +867,66 @@ export const deepDives8: Record<string, BookDeepDive> = {
         name: 'Kirsten Raymonde',
         role: 'An actress with the Traveling Symphony',
         motivation:
-          'Kirsten’s devotion belongs to art and to the Symphony, and she holds tightly to the fragments she keeps of a world she barely remembers.',
+          'Kirsten was eight, onstage as a child actress, the night Arthur died and the world ended, and she spends her adult life collecting what she cannot remember — breaking into abandoned houses for celebrity-magazine clippings of a man she knew for weeks and a childhood she has lost entirely.',
         arc:
-          'A child the night civilization fell, she becomes a resilient survivor and keeper of culture who confronts the Prophet and carries art forward into the new world.',
+          'The girl who cannot recall her first year on the road — and wears two knife tattoos for the part of it she refuses to discuss — becomes the book’s fiercest argument that art and survival skill are not opposites: she plays Titania in the evenings and throws knives the rest of the day, and she faces the Prophet with both trainings at once.',
       },
       {
         name: 'Arthur Leander',
         role: 'The famous actor who dies as the novel opens',
         motivation:
-          'Arthur is driven, in the pre-collapse chapters, by ambition, love, and regret across his celebrated career.',
+          'Arthur spends the pre-collapse chapters trading up — from Delano Island to Toronto to Hollywood, from Miranda to Elizabeth to younger still — and only at the end, rehearsing Lear and planning to fly to his son, does he begin wanting back the things he traded.',
         arc:
-          'Though he dies at the outset, his relationships radiate outward to connect nearly every character, making him the hidden center of the novel’s web.',
+          'Dead on page one, he is the novel’s hidden center of gravity: his three marriages, his oldest friend, his son, and the child actress at his feet radiate outward into every storyline, so that the book becomes, among other things, the afterlife of one unremarkable famous man.',
       },
       {
         name: 'The Prophet',
         role: 'A dangerous cult leader in the post-collapse world',
         motivation:
-          'Messianic certainty and a hunger for control over the survivors he rules define the Prophet.',
+          'The Prophet preaches that the pandemic was a cleansing and that his followers are the light — a theology that conveniently licenses him to claim towns, wives, and absolute obedience.',
         arc:
-          'He embodies the threat of fear-based tyranny that can fill the void after collapse, and his connection to the pre-pandemic world is revealed as the strands converge.',
+          'The revelation that he is Tyler, Arthur’s son, raised at the airport on two texts — the Book of Revelation and his mother’s copies of the same comic Kirsten treasures — is the novel’s coldest symmetry: the identical pages produced an artist in one child and a tyrant in the other, and what differed was everything around them.',
       },
       {
         name: 'Miranda',
         role: 'Arthur’s first wife and creator of the "Station Eleven" comic',
         motivation:
-          'Miranda’s art sustains her privately; she makes the comic for herself rather than for fame.',
+          'Miranda draws Dr. Eleven and the Undersea for herself, through two bad relationships and a shipping-executive career, answering anyone who asks what the work is for with the fact that the work is the point.',
         arc:
-          'Her self-made comic survives her to become a thread of meaning and connection running through the post-collapse world.',
+          'The outsider from Delano Island who never fit Hollywood becomes, invisibly and posthumously, the most influential artist alive: the handful of copies she printed outlast the civilization that ignored her, shaping both the best and the worst people in the new world.',
+      },
+      {
+        name: 'Jeevan Chaudhary',
+        role: 'The paparazzo-turned-paramedic who opens the novel',
+        motivation:
+          'Jeevan has churned through jobs — photographer, entertainment journalist, paramedic trainee — looking for work that feels honorable, and the night he performs CPR on Arthur Leander is the first time the search feels over.',
+        arc:
+          'Warned of the Georgia Flu by a doctor friend hours ahead of the panic, he barricades himself with his wheelchair-bound brother and survives the collapse; years later he is a settlement’s self-taught doctor, the one character who fully converts the old world’s aimlessness into the new world’s usefulness.',
+      },
+      {
+        name: 'Clark Thompson',
+        role: 'Arthur’s oldest friend, curator of the Museum of Civilization',
+        motivation:
+          'A corporate consultant who once diagnosed executives as “high-functioning sleepwalkers,” Clark wants, after the collapse strands him in the Severn City Airport, to stay awake — and begins shelving useless beautiful objects, credit cards and smartphones and a snow globe, so the past will have a room.',
+        arc:
+          'He grows old as the airport’s gentle historian, raising a museum out of a departure lounge, and in the novel’s final pages he is granted its one glimpse of the future: a town to the south with electric light, which he watches like a man seeing ships return.',
       },
     ],
     themeAnalysis: [
       {
         heading: '"Survival is insufficient"',
         body:
-          'The Traveling Symphony’s motto, borrowed from "Star Trek," encapsulates the novel’s central argument that human beings need more than mere survival, that art, beauty, and meaning are essential to a life worth living.\n\nThe persistence of Shakespeare and music after the collapse insists that culture is not a luxury but a necessity of the human spirit.',
+          'The Traveling Symphony’s motto, borrowed from "Star Trek," encapsulates the novel’s central argument that human beings need more than mere survival — that art, beauty, and meaning are essential to a life worth living. Mandel is sly about the sourcing: her argument for high culture travels under a quotation from syndicated television, which is the book’s way of refusing the usual hierarchy between Shakespeare and pop.\n\nThe Symphony tests the motto nightly in practice. The troupe tried performing modern plays in its early years and found that audiences twenty years past the collapse wanted *King Lear* and *A Midsummer Night’s Dream* instead — the old plays hold, Mandel suggests, because they were written by a man who knew plague towns and candlelight himself. Against this the Prophet offers the rival consolation of meaning through doctrine, and the novel stages its deepest conflict not as art versus barbarism but as two different answers to the same unkillable hunger for significance.',
       },
       {
         heading: 'Interconnection across time',
         body:
-          'Mandel structures the novel as a web of interlocking lives moving between the pre- and post-collapse worlds, all radiating outward from Arthur Leander.\n\nThis structure dramatizes the novel’s belief in the hidden connections among people and across time, so that small objects and relationships acquire profound resonance.',
+          'Mandel structures the novel as a web of interlocking lives moving between the pre- and post-collapse worlds, all radiating outward from Arthur Leander. The paperweight that passes from Clark to Miranda to Arthur to Kirsten — a lump of glass with a storm cloud inside, useless in any practical sense — is the structure in miniature: objects and people keep arriving in each other’s stories decades apart, carrying meanings none of their owners can see whole.\n\nOnly the reader ever holds the entire web. The characters live inside their fragments — Kirsten never learns who Miranda was; Jeevan never learns what became of the child he watched from the wings — and the poignancy of the book comes from that asymmetry. Connection, Mandel suggests, is real whether or not it is ever perceived, and the novel’s structure lets the reader experience what its characters can only intuit.',
       },
       {
         heading: 'Memory and what endures',
         body:
-          'Through recurring objects like the "Station Eleven" comic and a glass paperweight, and through the "Museum of Civilization," the novel meditates on what survives after catastrophe.\n\nIt treats memory and art as the threads that carry the best of a vanished civilization into whatever comes next.',
+          'The novel sorts what outlasts catastrophe into the deliberate and the accidental. The deliberate is curation — the Museum of Civilization’s shelves of passports and stilettos, the newspaper a librarian prints in New Petoskey, the interviews he conducts for an archive almost no one will read. The accidental is more moving: a comic printed in a vanity run of a dozen copies becomes scripture and talisman both, while the entire output of the lost world’s server farms simply evaporates.\n\nMandel’s quiet heresy is that the pandemic only accelerates what time does anyway. The pre-collapse chapters are already full of vanished things — marriages, friendships, a Hollywood dinner party no two guests remember alike — so that the Georgia Flu becomes an extreme case of the ordinary condition. What endures, in either world, is what someone loved enough to carry, and the book’s hope rests on how unpredictable that loving turns out to be.',
       },
     ],
     motifs: [

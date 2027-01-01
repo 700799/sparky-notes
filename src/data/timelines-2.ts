@@ -94,7 +94,7 @@ export const timelinesBySlug2: Record<string, TimelineBeat[]> = {
     },
     {
       stage: 'The climax',
-      beat: 'Convicted by a narrow margin and invited to name his own penalty, he proposes free dinners in the Prytaneum like an Olympic champion; the insulted jury chooses death by a wider vote than the verdict.',
+      beat: 'Convicted by a narrow margin and invited to name his own penalty, he proposes a hero’s reward rather than a punishment; the insulted jury chooses death by a wider vote than the verdict.',
     },
     {
       stage: 'Falling action',
@@ -388,7 +388,7 @@ export const timelinesBySlug2: Record<string, TimelineBeat[]> = {
     },
     {
       stage: 'Aftermath',
-      beat: 'The novel barely fictionalizes its source — history teacher Ron Jones ran the real Third Wave at a Palo Alto high school in 1967, and it spiraled just as fast.',
+      beat: 'The novel barely fictionalizes its source — the real experiment spiraled just as fast, and ended the same way.',
     },
   ],
   scythe: [
@@ -614,7 +614,7 @@ export const timelinesBySlug2: Record<string, TimelineBeat[]> = {
     },
     {
       stage: 'The climax',
-      beat: 'Launched in a ship stripped to a tarp-covered convertible, he falls short of the intercept — until he punctures his glove and steers the leak "like Iron Man," close enough for Lewis to haul him in.',
+      beat: 'Launched with a tarp for a nose cone, he comes up short of the rendezvous; Hermes buys back the difference by blowing an airlock and thrusting on its own escaping air, and Beck rides the tether out to grab him at closing speed.',
     },
     {
       stage: 'Resolution',
@@ -849,7 +849,7 @@ export const timelinesBySlug2: Record<string, TimelineBeat[]> = {
     },
     {
       stage: 'The climax',
-      beat: 'The devices remake four industries in a decade — iPod, iTunes, iPhone, iPad — while pancreatic cancer advances through a body whose owner spent nine crucial months fighting it with diets before consenting to surgery.',
+      beat: 'One device after another — iPod, iTunes, iPhone, iPad — remakes music, phones, and publishing within a decade, while pancreatic cancer advances through a body whose owner spent nine crucial months fighting it with diets before consenting to surgery.',
     },
     {
       stage: 'Falling action',
@@ -1083,7 +1083,7 @@ export const timelinesBySlug2: Record<string, TimelineBeat[]> = {
     },
     {
       stage: 'Aftermath',
-      beat: 'The book sold in the millions across Europe — and drew a public attribution dispute in 2013, when Nassim Taleb accused it of leaning too closely on his ideas, a charge Dobelli contested.',
+      beat: 'The book sold in the millions across Europe, and success brought scrutiny: the loudest dispute of its afterlife was over how much it owed the writers it summarized.',
     },
   ],
 
@@ -1169,7 +1169,7 @@ export const timelinesBySlug2: Record<string, TimelineBeat[]> = {
     },
     {
       stage: 'Aftermath',
-      beat: 'The little tennis book seeded an industry: Gallwey spun up Inner Game sequels for golf, music, and work, and Timothy Whitmore-school business coaching — including the GROW model — traces straight back to it.',
+      beat: 'The little tennis book seeded an industry: Gallwey spun up Inner Game sequels for golf, music, and work, and the business coaching John Whitmore developed from it — including the GROW model — traces straight back to the court.',
     },
   ],
 
@@ -1259,7 +1259,7 @@ export const timelinesBySlug2: Record<string, TimelineBeat[]> = {
     },
     {
       stage: 'Aftermath',
-      beat: 'Bamboo slips unearthed at Yinqueshan in 1972 confirmed the text’s antiquity, and its afterlife keeps widening — from Mao’s campaigns to boardrooms, courtrooms, and locker rooms.',
+      beat: 'Archaeology eventually ended centuries of doubt about the text’s age, and its afterlife keeps widening — from Mao’s campaigns to boardrooms, courtrooms, and locker rooms.',
     },
   ],
   confessions: [

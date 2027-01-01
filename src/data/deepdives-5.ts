@@ -121,7 +121,7 @@ export const deepDives5: Record<string, BookDeepDive> = {
 
   'things-fall-apart': {
     whatMakesItFamous:
-      '*Things Fall Apart* is the most widely read work of African literature and a landmark of postcolonial fiction, the book that, more than any other, allowed African storytelling to answer back to the European literature that had so long misrepresented the continent. It has sold many millions of copies, been translated into dozens of languages, and become a standard text in classrooms around the world.\n\nIts fame rests on the way Chinua Achebe renders a complex, fully realized Igbo society in all its richness before colonialism arrives to dismantle it, refuting the colonial myth of a "dark continent" without culture, and on the tragic power of its central figure, Okonkwo, whose personal downfall mirrors the larger collapse of his world.',
+      '*Things Fall Apart* is the most widely read work of African literature and a landmark of postcolonial fiction, the book that, more than any other, allowed African storytelling to answer back to the European literature that had so long misrepresented the continent. It has sold many millions of copies, been translated into dozens of languages, and become a standard text in classrooms around the world.\n\nAchebe’s achievement is a complex, fully realized Igbo society rendered in all its richness before colonialism arrives to dismantle it — a standing refutation of the colonial myth of a "dark continent" without culture — and, in Okonkwo, a tragic central figure whose personal downfall mirrors the larger collapse of his world.',
     plotSummary: [
       {
         heading: 'The world of Umuofia',
@@ -294,7 +294,7 @@ export const deepDives5: Record<string, BookDeepDive> = {
       {
         heading: 'Mass hysteria and moral panic',
         body:
-          'The play anatomizes the way fear, once it has been ignited, becomes self-sustaining and devours an entire community, since accusation comes to equal guilt, any denial is taken as further proof of guilt, and even to question the panic is to fall under suspicion.\n\nMiller shows how social hysteria can collapse reason and due process, turning ordinary neighbors into accusers and victims with terrifying speed.',
+          'The play anatomizes fear as a thing with momentum: once the first accusations succeed, the hysteria sustains itself, and even to question the proceedings is to fall under suspicion. The fate of Mary Warren is Miller’s cruelest demonstration — she comes to court to tell the truth, and when the other girls turn their screaming performance against her, she saves herself by rejoining them and denouncing Proctor, the man who brought her.\n\nMiller shows how social hysteria collapses reason and due process, turning ordinary neighbors into accusers and victims with terrifying speed — and he is careful to show that many participants are not cynics but believers, which is what makes the machine so hard to stop.',
       },
       {
         heading: 'Integrity and the value of a name',
@@ -472,7 +472,7 @@ export const deepDives5: Record<string, BookDeepDive> = {
 
   'beloved': {
     whatMakesItFamous:
-      '*Beloved* is widely regarded as Toni Morrison’s masterpiece and as one of the most important American novels of the twentieth century, a book that won the Pulitzer Prize in 1988 and contributed substantially to Morrison’s Nobel Prize in Literature in 1993. It gave searing literary form to the trauma of American slavery, and it opens with a stark dedication: "Sixty Million and more."\n\nThe novel’s fame rests on the way Morrison fuses brutal historical reality with the techniques of ghost story and magical realism, on the unflinching moral complexity of its central act, and on the sheer power of its prose, which together make it a cornerstone of American literature and a frequent presence in both classrooms and the debates over what books should be taught.',
+      '*Beloved* is widely regarded as Toni Morrison’s masterpiece and as one of the most important American novels of the twentieth century, a book that won the Pulitzer Prize in 1988 and contributed substantially to Morrison’s Nobel Prize in Literature in 1993. It gave searing literary form to the trauma of American slavery, and it opens with a stark dedication: "Sixty Million and more."\n\nWhat earned the novel its stature is Morrison’s fusion of brutal historical reality with the techniques of ghost story and magical realism, the unflinching moral complexity of its central act, and the sheer power of its prose — together they make it a cornerstone of American literature and a frequent presence in both classrooms and the debates over what books should be taught.',
     plotSummary: [
       {
         heading: 'A haunted house in Ohio',

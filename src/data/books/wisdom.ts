@@ -18,7 +18,7 @@ export const wisdom: Book[] = [
     emoji: '🦊',
     hook: 'Talking foxes, tortoises, and lions deliver the oldest life lessons in Western storytelling.',
     summary:
-      'Aesop’s Fables is a collection of several hundred very short stories, most of them starring talking animals, that has been read, retold, and taught for roughly two and a half thousand years. Each fable sets up a simple situation — a race between a tortoise and a hare, a fox eyeing grapes it cannot reach, a shepherd boy who raises false alarms — and resolves it with a pointed lesson about human nature, traditionally stated at the end as the "moral of the story."\n\nThe fables attributed to Aesop, a storyteller said to have lived in ancient Greece in the sixth century BCE, were passed down orally for generations before being collected and written down centuries later. Together they form a compact education in practical wisdom, covering honesty and deception, persistence and laziness, kindness and cruelty, and the endless contest between the clever and the strong. Many of their lessons are so deeply woven into everyday English — "sour grapes," "crying wolf," "a wolf in sheep’s clothing," "the lion’s share" — that people quote Aesop daily without knowing it.',
+      'Aesop’s Fables is a collection of several hundred very short stories, most of them starring talking animals, that has been read, retold, and taught for roughly two and a half thousand years. Each fable sets up a simple situation — an ant laying up food while a grasshopper sings, a crow flattered out of her cheese, a lion spared by a tiny mouse — and resolves it with a pointed lesson about human nature, traditionally stated at the end as the "moral of the story."\n\nThe fables attributed to Aesop, a storyteller said to have lived in ancient Greece in the sixth century BCE, were passed down orally for generations before being collected and written down centuries later. Together they form a compact education in practical wisdom, covering honesty and deception, persistence and laziness, kindness and cruelty, and the endless contest between the clever and the strong. Many of their lessons are so deeply woven into everyday English — "look before you leap," "don’t count your chickens," "one good turn deserves another" — that people quote Aesop daily without knowing it.',
     literaryAnalysis: [
       {
         heading: 'The Fable as a Teaching Machine',
@@ -84,7 +84,7 @@ export const wisdom: Book[] = [
       {
         title: 'Morals that built the language',
         detail:
-          'The boy who cried wolf, sour grapes, the lion’s share — Aesop is quoted daily without credit.',
+          'The dog in the manger, familiarity breeds contempt, a bird in the hand — everyday English is full of uncredited Aesop.',
       },
     ],
   },
@@ -244,7 +244,7 @@ export const wisdom: Book[] = [
       {
         title: 'Rejected 121 times',
         detail:
-          'Turned down by 121 publishers, it became one of the best-selling philosophy books ever.',
+          'Only one publisher said yes; the rest passed on what became a defining book of the 1970s.',
       },
     ],
   },

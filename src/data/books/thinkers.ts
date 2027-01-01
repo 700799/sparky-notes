@@ -165,7 +165,7 @@ export const thinkers: Book[] = [
       {
         title: 'He proposed free dinners',
         detail:
-          'Invited to name his own punishment, Socrates suggested the city reward him with meals in the Prytaneum, the honor given Olympic champions.',
+          'His counter-offer — that the city should feed him as a public benefactor — turned his own sentencing into one last act of philosophy.',
       },
     ],
   },

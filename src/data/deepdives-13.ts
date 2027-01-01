@@ -117,7 +117,7 @@ export const deepDives13: Record<string, BookDeepDive> = {
 
   'born-a-crime': {
     whatMakesItFamous:
-      '*Born a Crime* is that rare celebrity memoir that outgrew its celebrity, arriving in 2016 as the new Daily Show host’s backstory and settling within a few years into syllabi as one of the most taught memoirs in American schools. Its fame rests on the premise compressed in the title, that under apartheid’s Immorality Act the author’s own birth was evidence of his parents’ crime, and on the book’s ability to explain a totalitarian racial system through the escapades of one ungovernable boy.\n\nIt is equally famous for Patricia Noah, the fearless, devout, minibus-leaping mother whom readers routinely call one of the great characters of modern nonfiction, and whose survival of a gunshot to the head gives the book its staggering final chapter. The audiobook, performed by Noah in all its languages and voices, is itself celebrated as one of the best ever recorded.',
+      '*Born a Crime* is that rare celebrity memoir that outgrew its celebrity, arriving in 2016 as the new Daily Show host’s backstory and settling within a few years into syllabi as one of the most taught memoirs in American schools. The premise is compressed into the title — under apartheid’s Immorality Act the author’s own birth was evidence of his parents’ crime — and the book earned its reputation by explaining a totalitarian racial system through the escapades of one ungovernable boy.\n\nIt is equally famous for Patricia Noah, the fearless, devout, minibus-leaping mother whom readers routinely call one of the great characters of modern nonfiction, and whose survival of a gunshot to the head gives the book its staggering final chapter. The audiobook, performed by Noah in all its languages and voices, is itself celebrated as one of the best ever recorded.',
     plotSummary: [
       {
         heading: 'A crime walks and talks',
@@ -238,7 +238,7 @@ export const deepDives13: Record<string, BookDeepDive> = {
       {
         heading: 'Slowing down without stopping',
         body:
-          'The final movement is an honest negotiation with age, as times slow year by year regardless of training, and the author, now approaching sixty, adds triathlons, fails publicly at a swim leg, and decides that the records that matter are continuations rather than speeds. The dilemma the book resolves is whether effort retains meaning when improvement ends, and its answer is the quiet climax of the New York finish line, crossed unremarkably, followed by the epitaph he drafts for himself: a writer and runner who, at the very least, never walked.\n\nNothing is triumphant, and that is the point. The book’s finish lines are all provisional, and the real event is the practice that continues past the last page.',
+          'The final movement is an honest negotiation with age, as times slow year by year regardless of training, and the author, now approaching sixty, adds triathlons, fails publicly at a swim leg, and decides that the records that matter are continuations rather than speeds. The dilemma the book resolves is whether effort retains meaning when improvement ends, and its answer is the quiet climax of the New York finish line, crossed unremarkably, with no personal best and no regret.\n\nNothing is triumphant, and that is the point. The book’s finish lines are all provisional, and the real event is the practice that continues past the last page.',
       },
     ],
     characters: [
@@ -278,7 +278,7 @@ export const deepDives13: Record<string, BookDeepDive> = {
       {
         heading: 'Aging and the meaning of effort',
         body:
-          'The memoir faces the athlete’s universal dilemma, that effort eventually stops producing improvement, and relocates meaning from outcomes to the act itself, continuation as its own record. The drafted epitaph condenses the settlement. Never walking is a standard available at any age and any speed, and that is why the book consoles readers far from any finish line.',
+          'The memoir faces the athlete’s universal dilemma, that effort eventually stops producing improvement, and relocates meaning from outcomes to the act itself, continuation as its own record. A personal best, on this accounting, is not a time but a streak: another season begun, another marathon entered, another morning the shoes went on. That standard is available at any age and any speed, which is why the book consoles readers far from any finish line.',
       },
     ],
     motifs: [
@@ -298,9 +298,9 @@ export const deepDives13: Record<string, BookDeepDive> = {
           'Always crossed and never final, each finish line models the book’s view of goals as waypoints in a practice that has no terminus.',
       },
       {
-        name: 'The epitaph',
+        name: 'The runner’s blues',
         meaning:
-          'The imagined gravestone — he never walked — compresses the whole ethic into a standard of continuation rather than victory.',
+          'The flat, unnameable malaise that settles over him after the Saroma ultra — his term for desire gone quiet — stands for the costs of achievement that arrive only after the achieving.',
       },
     ],
     style: [

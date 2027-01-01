@@ -646,9 +646,9 @@ export const classics4: Book[] = [
           'The court accepts unprovable "visions" as proof — a collapse of reason that dooms the innocent.',
       },
       {
-        title: '"It is my name!"',
+        title: 'Elizabeth’s last mercy',
         detail:
-          'Proctor hangs rather than sign a lie — integrity as the one thing the hysteria cannot take.',
+          'Offered one chance to talk her husband down from the gallows, Elizabeth will not rob him of what the signing would have cost — the play’s devastating final grace.',
       },
     ],
   },

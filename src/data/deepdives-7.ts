@@ -261,42 +261,58 @@ export const deepDives7: Record<string, BookDeepDive> = {
         name: 'Kya Clark',
         role: 'The "Marsh Girl," abandoned and self-raised',
         motivation:
-          'Kya is driven by the need to survive, by a deep longing for love and connection, and by her profound bond with the natural world that becomes her true home.',
+          'Kya wants what keeps being taken from her: a family that stays. When people prove unreliable she transfers that longing to the marsh, collecting its shells and feathers with a scientist’s rigor and a daughter’s devotion.',
         arc:
-          'She grows from an abandoned child into a self-taught naturalist and survivor, learning to trust selectively while never fully escaping the isolation and prejudice that have shaped her.',
+          'She grows from a six-year-old hiding from truant officers into a self-taught naturalist whose collections become published field guides, and into a woman who loves twice, learns what betrayal costs, and protects herself the way the creatures she studies do — an arc the final pages ask the reader to judge.',
       },
       {
         name: 'Tate Walker',
         role: 'The gentle local boy who teaches Kya to read',
         motivation:
-          'Tate genuinely loves Kya, and he shares her passion for the natural world.',
+          'Tate loves both Kya and the marsh that made her, and he is the one person who approaches her curiosity as an equal’s — leaving rare feathers at a stump as courtship long before he dares leave a note.',
         arc:
-          'Though he wounds Kya by leaving for college, he matures into a faithful partner who returns and supports her, representing constancy against a backdrop of abandonment.',
+          'He wounds Kya more deeply than her family did, by promising to return from college and then staying away because he cannot imagine her in his world; his long repentance — sending her a publisher, waiting years for her trust — makes him the book’s argument that abandonment is a choice some people unmake.',
       },
       {
         name: 'Chase Andrews',
         role: 'The popular townsman whose death drives the mystery',
         motivation:
-          'Chase is driven by desire and by a sense of entitlement, pursuing Kya while remaining bound to his place in respectable town society.',
+          'Chase wants Kya the way he wants everything Barkley Cove offers its golden boy — available on his terms, hidden when convenient — and he keeps promising marriage while engaged to someone from his own world.',
         arc:
-          'His charm conceals cruelty and dishonesty, and his death is the event around which the novel’s mystery and Kya’s trial turn.',
+          'The shell necklace Kya strings for him, which he wears even after betraying her and which vanishes from his body the night he dies, turns his charm-and-cruelty arc into the trial’s central piece of evidence.',
+      },
+      {
+        name: 'Jumpin’ and Mabel',
+        role: 'The couple who run the wharf gas station, Kya’s truest family',
+        motivation:
+          'Jumpin’ trades gas and supplies for Kya’s mussels without ever making charity of it, and Mabel gathers donated clothes for the growing girl; as Black residents of a segregated 1950s town, they understand exactly what Barkley Cove’s contempt feels like.',
+        arc:
+          'They protect Kya for decades without intruding on her wildness — Jumpin’ quietly alerts Tate when Chase leaves marks on her — and at the trial they sit in the courtroom’s colored section as the nearest thing to parents the defendant has ever had.',
+      },
+      {
+        name: 'Jodie Clark',
+        role: 'Kya’s older brother, the last sibling to leave',
+        motivation:
+          'Jodie flees their father’s fists like the rest, but he is the one who taught Kya the marsh’s channels and birds first, and the guilt of leaving a seven-year-old behind follows him into adulthood.',
+        arc:
+          'He returns years later, a war veteran who has seen her name on a published book, bringing news of their mother’s fate; his reappearance lets Kya grieve the family she lost and accept the smaller, chosen family that remains.',
       },
     ],
     themeAnalysis: [
       {
         heading: 'Nature as refuge and teacher',
         body:
-          'The marsh is almost a character in its own right: Kya’s refuge, her teacher, and her family when human beings fail her, rendered with loving precision by Owens, herself a wildlife scientist.\n\nThe natural world also becomes a lens through which Kya interprets human behavior, including patterns of survival, courtship, and isolation drawn from the animals she observes.',
+          'The marsh is almost a character in its own right: Kya’s refuge, her teacher, and her family when human beings fail her, rendered with loving precision by Owens, herself a wildlife scientist. The gulls Kya feeds at dawn are the one appointment she never breaks, and the title itself comes from her mother’s phrase for the marsh’s deepest reaches — go far enough into the wild, “where the crawdads sing,” and you are beyond the reach of human judgment.\n\nThe natural world also becomes the lens through which Kya interprets human behavior, and not always comfortingly. She reads Chase’s courtship against the displays of competing male birds, her own wariness against the camouflage of prey, and — in the novel’s most loaded observation — notices that female fireflies can switch their flash signals to lure a male of another species and devour him. Nature, in this book, teaches tenderness and ruthlessness with the same patient voice, and the ending turns on which lesson the reader believes Kya absorbed.',
       },
       {
         heading: 'Isolation and prejudice',
         body:
-          'The novel examines how a community’s prejudice against an outsider shapes a life, since the town’s contempt for the "Marsh Girl" both deepens Kya’s loneliness and predisposes it to assume her guilt.\n\nHer extreme isolation produces both her remarkable self-reliance and a lasting wariness of other people, and the book asks the reader to weigh the cruelty of social judgment.',
+          'The novel examines how a community’s contempt shapes the person it excludes. Barkley Cove invents the “Marsh Girl” long before it knows anything true about Kya — children dare each other to touch her shack, shopkeepers watch her hands, and the one day she tries school the laughter drives her out permanently — so the town builds the very wildness it then fears. When Chase’s body is found, suspicion lands on her by reflex; the sheriff needs a culprit and the town has been rehearsing her guilt for twenty years.\n\nHer extreme isolation produces both her remarkable self-reliance and a lasting wariness of other people. The book’s sharpest move is the defense attorney’s closing argument, which tells the jurors plainly that they excluded her first and accused her second; the verdict becomes a referendum not on Kya but on whether the town can see what it has done.',
       },
       {
         heading: 'Survival and the instinct to endure',
         body:
-          'Survival is the novel’s bedrock: Kya endures abandonment, poverty, and loss through resourcefulness and sheer will.\n\nOwens repeatedly draws parallels between Kya’s survival and the strategies of the marsh creatures she studies, suggesting that the instinct to endure, and sometimes to protect oneself by any means, is woven into the natural order.',
+          'Survival is the novel’s bedrock: a seven-year-old learns to cook grits, dodge truant officers, run a boat, and turn mussels into money because no adult stays long enough to do it for her. Owens counts the cost honestly — what keeps Kya alive also keeps her alone, and every skill is a scar with a use.\n\nThe book repeatedly sets Kya’s choices beside the strategies of the creatures she studies, and it declines to draw a moral line between them. In the marsh, deception, territoriality, and self-protection are not vices but adaptations; the novel’s final revelation asks whether the same biology-eyed forgiveness extends to its heroine, and readers have been arguing about the answer since publication.',
       },
     ],
     motifs: [
@@ -731,17 +747,17 @@ export const deepDives7: Record<string, BookDeepDive> = {
       {
         heading: 'The cost of utopia',
         body:
-          'The novel examines the trade-off at the heart of its community, which has purchased safety, order, and the absence of pain by surrendering freedom, choice, deep emotion, and even the experience of color and love.\n\nLowry argues that a life engineered to be without suffering is also a life without genuine joy, meaning, or full humanity, so that the apparent utopia is revealed as a profound loss.',
+          'The community’s bargain touches everything, and Lowry itemizes it with chilling domestic calm. Climate control has abolished weather and flattened hills for crop efficiency; family units are assembled by application and dissolved when the children are grown; the old are celebrated at a ceremony and then quietly sent away. Nothing hurts, and nothing is chosen — even spouses and careers arrive by committee.\n\nThe ledger’s cruelest line is love. When Jonas asks his parents whether they love him, they laugh gently and correct his vocabulary: love is too imprecise a word, too generalized to mean anything. The scene lands harder than any act of violence in the book, because it shows the utopia working exactly as designed — kind, reasonable, and incapable of the one thing that would justify all the rest.',
       },
       {
         heading: 'Memory and humanity',
         body:
-          'Memory is the novel’s central concern, since the community has chosen to offload all of its painful and joyful memory onto a single person in order to spare everyone else.\n\nThe book suggests that memory, including the memory of suffering, is essential to wisdom, empathy, and the capacity to make meaningful choices, and that a people without memory is a people without true humanity.',
+          'The community has not destroyed its past; it has quarantined it in a single person, which lets everyone else live unburdened while keeping history on call. When an unfamiliar problem appears — an off-course plane, a proposal to increase birthrates — the Elders consult the Receiver the way one consults an archive, and then return gratefully to not knowing.\n\nThe system’s fragility is embodied in Rosemary, the failed Receiver before Jonas, who asked for release rather than carry the anguish, and whose escaped memories briefly flooded a community with feelings it had no skills to bear. That catastrophe is the loophole the Giver and Jonas exploit, and it makes Lowry’s point structurally: memory is load-bearing, and a society that will not carry its own history is one crisis away from collapse.',
       },
       {
         heading: 'Individuality versus conformity',
         body:
-          'The enforced Sameness of the community erases difference, choice, and individuality in the name of harmony, and Jonas’s awakening is in large part the discovery of himself as a distinct person capable of desire and dissent.\n\nThe novel champions the value of individuality and the right to choose, even at the cost of safety and comfort.',
+          'Conformity in the community is not enforced by police but by ritual and chemistry. Children chant formula apologies that are formula-accepted; families share dreams each morning so that even sleep is supervised; and at the first flicker of adolescent desire, the Stirrings, every citizen begins a daily pill that smothers them for life. Jonas’s private rebellions are correspondingly small and enormous — he stops taking the pill, and he withholds the truth of his training, the first secret anyone in his family has ever kept.\n\nHis awakening is in large part the discovery of himself as a distinct person capable of desire and dissent, and the novel tracks it through language: the boy trained to prize precision discovers feelings the approved vocabulary cannot name. Lowry’s case for individuality is not that it is comfortable but that without it, words like caring and community are costumes with no one inside them.',
       },
     ],
     motifs: [
@@ -820,7 +836,7 @@ export const deepDives7: Record<string, BookDeepDive> = {
         motivation:
           'Sam wants to be valued for who she is, and to make the most of her last year before college.',
         arc:
-          'She befriends and gently guides Charlie, and her belief that people "accept the love we think we deserve" helps him begin to value himself.',
+          'She befriends and gently guides Charlie, and her parting demand that he stop being a bystander in his own life helps him begin to value himself.',
       },
       {
         name: 'Patrick',
@@ -853,7 +869,7 @@ export const deepDives7: Record<string, BookDeepDive> = {
       {
         heading: 'Self-worth and the love we accept',
         body:
-          'The novel’s most famous idea, that "we accept the love we think we deserve," runs throughout the book as Charlie and his friends navigate relationships shaped by their wounds and self-perceptions.\n\nCharlie’s growth is in part the slow process of coming to believe that he deserves better, healthier love than he has allowed himself.',
+          'The novel’s most famous idea — Bill’s answer about why people settle for whatever love they believe they have earned — runs throughout the book as Charlie and his friends navigate relationships shaped by their wounds and self-perceptions.\n\nCharlie’s growth is in part the slow process of coming to believe that he deserves better, healthier love than he has allowed himself.',
       },
     ],
     motifs: [
@@ -889,7 +905,7 @@ export const deepDives7: Record<string, BookDeepDive> = {
       { prompt: 'How does the epistolary form shape your relationship with Charlie as a narrator?', type: 'discussion' },
       { prompt: 'What does it mean to be a "wallflower," and how does Charlie learn to participate in his own life?', type: 'discussion' },
       { prompt: 'How does the gradual revelation of Charlie’s trauma change your understanding of his behavior throughout the novel?', type: 'discussion' },
-      { prompt: 'Analyze the line "we accept the love we think we deserve" and its significance across the novel.', type: 'essay' },
+      { prompt: 'Analyze Mr. Anderson’s advice to Charlie about the love people accept, and trace how it plays out across the novel.', type: 'essay' },
       { prompt: 'Discuss how the novel handles mental health, trauma, and healing.', type: 'essay' },
       { prompt: 'Examine how the epistolary structure and the withholding of Charlie’s trauma work together to create the novel’s emotional impact.', type: 'essay' },
     ],
