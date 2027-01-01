@@ -92,7 +92,7 @@ export const deepDives4: Record<string, BookDeepDive> = {
       {
         name: 'Rose of Sharon’s final act',
         meaning:
-          'Her decision to breastfeed a starving stranger functions as a kind of secular communion, embodying the novel’s deepest conviction that human beings owe one another care even when they have nothing left to give.',
+          'Her decision to breastfeed a starving stranger is a kind of secular communion, the novel’s deepest conviction made flesh: human beings owe one another care even when they have nothing left to give.',
       },
     ],
     style: [
@@ -170,7 +170,7 @@ export const deepDives4: Record<string, BookDeepDive> = {
         motivation:
           'As a wild, intuitive child, Pearl lives according to her own nature rather than the rules of the adults around her.',
         arc:
-          'She functions as a living symbol of both her mother’s "sin" and of natural, unrepressed truth, and she becomes fully humanized only once Dimmesdale openly acknowledges her as his child.',
+          'She is the living emblem of her mother’s "sin" and of natural, unrepressed truth at once, and she becomes fully human only when Dimmesdale openly acknowledges her as his child.',
       },
     ],
     themeAnalysis: [
@@ -238,7 +238,7 @@ export const deepDives4: Record<string, BookDeepDive> = {
 
   'the-adventures-of-huckleberry-finn': {
     whatMakesItFamous:
-      'Ernest Hemingway famously declared that "all modern American literature comes from one book," and that book was *The Adventures of Huckleberry Finn*. Its revolutionary use of authentic American vernacular and of a child’s first-person voice reshaped the entire national literature, and Huck’s decision to help his friend Jim escape from slavery stands as one of the most celebrated moral turning points in all of fiction.\n\nPublished in 1884 and 1885, the novel is also one of the most controversial and frequently challenged books in America, debated endlessly for its racial slurs and its depiction of race. The tension between its profoundly anti-racist heart and its difficult language keeps it perpetually at the center of national arguments about literature, history, and what students should be asked to read.',
+      'Ernest Hemingway famously declared that "all modern American literature comes from one book," and that book was *The Adventures of Huckleberry Finn*. Its revolutionary use of authentic American vernacular and of a child’s first-person voice reshaped the entire national literature, and Huck’s decision to help his friend Jim escape from slavery is one of the most celebrated moral turning points in all of fiction.\n\nPublished in 1884 and 1885, the novel is also one of the most controversial and frequently challenged books in America, debated endlessly for its racial slurs and its depiction of race. The tension between its profoundly anti-racist heart and its difficult language keeps it perpetually at the center of national arguments about literature, history, and what students should be asked to read.',
     plotSummary: [
       {
         heading: 'Escape down the river',
@@ -279,15 +279,15 @@ export const deepDives4: Record<string, BookDeepDive> = {
         motivation:
           'Tom is driven by a hunger for adventure and elaborate games drawn straight from the romantic novels he has read.',
         arc:
-          'He serves as a foil to Huck, and his frivolous, needlessly cruel "rescue" of Jim exposes the real cruelty hidden within romanticized convention.',
+          'Set beside Huck, he shows what book-fed romanticism is actually worth: his frivolous, needlessly cruel "rescue" of Jim exposes the real cruelty hidden inside the conventions he plays at.',
       },
       {
         name: 'The Duke and the King',
         role: 'Two traveling confidence men',
         motivation:
-          'These two are motivated entirely by greed and by the pursuit of one fraud after another.',
+          'Greed, and nothing else, moves the pair from one fraud to the next.',
         arc:
-          'They function as comic villains whose schemes repeatedly expose the gullibility, greed, and hypocrisy of the river towns Huck and Jim pass through.',
+          'They are comic villains whose schemes keep exposing the gullibility, greed, and hypocrisy of the river towns Huck and Jim pass through.',
       },
     ],
     themeAnalysis: [
@@ -299,7 +299,7 @@ export const deepDives4: Record<string, BookDeepDive> = {
       {
         heading: 'Freedom and the river',
         body:
-          'The Mississippi River functions as a space of freedom, friendship, and natural morality, while the shore is consistently where Huck and Jim encounter society’s violence, greed, and hypocrisy.\n\nThis structural contrast frames Twain’s satire, suggesting that it is "civilization," and not the supposedly uncivilized raft, that is the true source of cruelty and corruption.',
+          'The Mississippi runs through the novel as a space of freedom, friendship, and natural morality, while the shore is consistently where Huck and Jim meet society’s violence, greed, and hypocrisy.\n\nThis structural contrast frames Twain’s satire, suggesting that it is "civilization," and not the supposedly uncivilized raft, that is the true source of cruelty and corruption.',
       },
       {
         heading: 'Racism and hypocrisy',
@@ -321,7 +321,7 @@ export const deepDives4: Record<string, BookDeepDive> = {
       {
         name: 'Disguises and lies',
         meaning:
-          'The constant role-playing practiced by Huck and especially by the con men underscores the wide gap between appearance and truth in supposedly "civilized" society.',
+          'The constant role-playing practiced by Huck, and perfected by the con men, keeps measuring the gap between appearance and truth in supposedly "civilized" society.',
       },
       {
         name: 'Money',
@@ -404,7 +404,7 @@ export const deepDives4: Record<string, BookDeepDive> = {
         motivation:
           'St. John is driven by religious duty and missionary ambition, and he proposes to Jane a marriage of service entirely without love.',
         arc:
-          'He functions as a foil who represents cold duty divorced from feeling, an offer that Jane decisively rejects in favor of love between equals.',
+          'He is duty with all the feeling drained out of it, and Jane decisively refuses what he offers, holding out instead for love between equals.',
       },
     ],
     themeAnalysis: [
@@ -438,7 +438,7 @@ export const deepDives4: Record<string, BookDeepDive> = {
       {
         name: 'The madwoman in the attic',
         meaning:
-          'Bertha serves as Jane’s dark double and as a symbol of repressed female rage and of the era’s treatment of women deemed inconvenient or unstable.',
+          'Bertha is Jane’s dark double: the repressed rage of women, and the era’s way of disposing of those it found inconvenient or unstable, given a body and locked in an attic.',
       },
       {
         name: 'Birds',
@@ -472,7 +472,7 @@ export const deepDives4: Record<string, BookDeepDive> = {
 
   'animal-farm': {
     whatMakesItFamous:
-      '*Animal Farm* is the most famous political allegory ever written, a short and deceptively simple "fairy story" that doubles as a devastating satire of the Russian Revolution and of the way power corrupts any revolution. Its closing pronouncement that "all animals are equal, but some animals are more equal than others" is one of the most frequently quoted lines in all of political discourse.\n\nPublished in 1945, Orwell’s fable is taught all over the world as an introduction to satire, allegory, and propaganda. Its particular genius is that the barnyard story works perfectly well as a tale for children while its political warning applies to every era and every ideology, which is why it has never lost its relevance.',
+      '*Animal Farm* is the most famous political allegory ever written, a short and deceptively simple "fairy story" that doubles as a devastating satire of the Russian Revolution and of the way power corrupts any revolution. Its closing pronouncement, granting some animals more equality than others, is one of the most frequently quoted lines in all of political discourse.\n\nPublished in 1945, Orwell’s fable is taught all over the world as an introduction to satire, allegory, and propaganda. Its particular genius is that the barnyard story works perfectly well as a tale for children while its political warning applies to every era and every ideology, which is why it has never lost its relevance.',
     plotSummary: [
       {
         heading: 'The rebellion',
@@ -513,13 +513,13 @@ export const deepDives4: Record<string, BookDeepDive> = {
         motivation:
           'Squealer’s purpose is to justify the pigs’ growing power through persuasion, manipulation, and outright lies.',
         arc:
-          'He serves as the mouthpiece of propaganda, continually rewriting the past so that it always appears to match the needs of the present.',
+          'He is propaganda on four legs, forever rewriting the past so that it matches whatever the present happens to need.',
       },
       {
         name: 'Boxer',
         role: 'The loyal carthorse, representing the working class',
         motivation:
-          'Boxer is motivated by an earnest devotion to the farm, captured in his personal mottoes that he "will work harder" and that "Napoleon is always right."',
+          'An earnest devotion to the farm moves Boxer, condensed into his two personal mottoes: "I will work harder" and "Napoleon is always right."',
         arc:
           'His faith is ultimately betrayed when he is worked to exhaustion and then sold for slaughter, making him the novel’s tragic emblem of the exploited and discarded worker.',
       },
@@ -572,7 +572,7 @@ export const deepDives4: Record<string, BookDeepDive> = {
       {
         heading: 'Irony and understatement',
         body:
-          'Orwell’s plain, controlled prose and his use of deadpan irony cause the horror of the story to land all the harder, since the calm, matter-of-fact tone with which he describes terrible betrayals serves to heighten rather than soften the satire.',
+          'Orwell’s plain, controlled prose and his deadpan irony make the horror of the story land all the harder: the calm, matter-of-fact tone in which he reports terrible betrayals heightens the satire instead of softening it.',
       },
     ],
     studyQuestions: [
@@ -580,7 +580,7 @@ export const deepDives4: Record<string, BookDeepDive> = {
       { prompt: 'How does Squealer’s propaganda actually work, and where do you see similar techniques being used today?', type: 'discussion' },
       { prompt: 'Why is the fate of Boxer the emotional climax of the book, and what does he represent?', type: 'discussion' },
       { prompt: 'Analyze Animal Farm as an allegory of the Russian Revolution, mapping its characters onto the relevant historical figures.', type: 'essay' },
-      { prompt: 'Discuss how language, and especially the repeated rewriting of the commandments, functions as a tool of power.', type: 'essay' },
+      { prompt: 'Discuss how language, and especially the repeated rewriting of the commandments, works as a tool of power.', type: 'essay' },
       { prompt: 'Examine the final scene of the novel and explain what it reveals about Orwell’s view of power and revolution.', type: 'essay' },
     ],
     aboutAuthor:

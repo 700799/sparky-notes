@@ -81,6 +81,13 @@ export interface BookDeepDive {
    * "The climax". Authored per-slug in `timelines.ts`.
    */
   timeline?: TimelineBeat[];
+  /**
+   * The one thing the author wants the reader to understand, in plain
+   * language. Authored per-slug in `insights.ts`.
+   */
+  centralIdea?: string;
+  /** The most important insights to take away — 4–6 complete sentences. */
+  keyInsights?: string[];
 }
 
 export interface Book {

@@ -101,7 +101,7 @@ export const wisdom2: Book[] = [
       {
         heading: 'A Bridge Built from Both Sides',
         body:
-          'The book’s structure enacts its purpose, devoting its first half to the Indian and Chinese background because Watts believed Zen is unintelligible ripped from its roots, and its second half to practice and art because he believed it is equally unintelligible as mere history. The result is a bridge with footings in both scholarship and experience, which is why it outlasted more academic and more devotional rivals alike.',
+          'Half the book is history and half is practice because Watts believed Zen is unintelligible either way alone: ripped from its Indian and Chinese roots it becomes nonsense, and reduced to its history it becomes a museum piece. The result is a bridge with footings in both scholarship and experience, which is why it outlasted more academic and more devotional rivals alike.',
       },
       {
         heading: 'The Ego as Optical Illusion',

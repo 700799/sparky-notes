@@ -4,7 +4,7 @@ import type { BookDeepDive } from './types';
 export const deepDives11: Record<string, BookDeepDive> = {
   meditations: {
     whatMakesItFamous:
-      '*Meditations* is the only book of its kind in world literature: the private spiritual exercises of a man who held absolute power and used his notebook to keep it from corrupting him. Because Marcus Aurelius wrote for no reader but himself, the book has a sincerity no published philosophy can match, and for centuries statesmen, soldiers, and prisoners have carried it as equipment — Frederick the Great rode with it, and it has been quoted from Renaissance courts to modern locker rooms.\n\nIts modern fame is larger than at any time since antiquity. The twenty-first-century Stoicism revival made Marcus its patron saint, new translations became bestsellers, and the book’s one-line disciplines — control what you can, confine yourself to the present, waste no time arguing what a good man should be — now circulate daily across the same internet whose distractions they are used to resist.',
+      '*Meditations* is the only book of its kind in world literature: the private spiritual exercises of a man who held absolute power and used his notebook to keep it from corrupting him. Because Marcus Aurelius wrote for no reader but himself, the book has a sincerity no published philosophy can match, and for centuries statesmen, soldiers, and prisoners have carried it as equipment — Frederick the Great rode with it, and it has been quoted from Renaissance courts to modern locker rooms.\n\nThe twenty-first-century Stoicism revival made Marcus its patron saint: new translations became bestsellers, and the book’s one-line disciplines — control what you can, confine yourself to the present, waste no time arguing what a good man should be — now circulate daily across the same internet whose distractions they are used to resist.',
     plotSummary: [
       {
         heading: 'Book 1: The debts',
@@ -56,7 +56,7 @@ export const deepDives11: Record<string, BookDeepDive> = {
       {
         heading: 'Self-discipline as daily maintenance',
         body:
-          'The book’s deepest lesson is structural rather than stated: virtue decays without maintenance, which is why an old man who has ruled wisely for decades still writes himself the same reminders every morning. Discipline in the Meditations is not a conquest but a practice, like keeping a camp fortified, and the notebook itself is the discipline made visible.\n\nThis is what separates Marcus from every self-help descendant — he assumes relapse, budgets for it, and begins again without drama.',
+          'The book’s deepest lesson is structural rather than stated: virtue decays without maintenance, which is why an old man who has ruled wisely for decades still writes himself the same reminders every morning. Discipline in the Meditations means upkeep, like keeping a camp fortified, and the notebook itself is that upkeep made visible.\n\nThis is what separates Marcus from every self-help descendant — he assumes relapse, budgets for it, and begins again without drama.',
       },
       {
         heading: 'The inner citadel',
@@ -413,7 +413,7 @@ export const deepDives11: Record<string, BookDeepDive> = {
       {
         heading: 'Chapters 1–37: The Way that cannot be named',
         body:
-          'The first half, traditionally the Tao Ching or Classic of the Way, opens by disqualifying its own subject: the Tao that can be told is not the eternal Tao. What follows approaches the unnameable by indirection — the Way is the valley, the mother, the uncarved block, the empty hub that makes the wheel useful — each image teaching that the source of all things is fertile precisely because it does not assert itself.\n\nInterwoven with the metaphysics are its first consequences: opposites create each other, so the sage avoids extremes; striving defeats itself, so the sage acts without forcing and teaches without words; and the softest things ride over the hardest, announcing the book’s great inversion of values. The central dilemma of the whole text is set here — how to act at all in a world where force rebounds and naming distorts — and wu-wei is the answer the remaining chapters unfold.',
+          'The first half, traditionally the Tao Ching or Classic of the Way, opens by disqualifying its own subject: the Tao that can be told is not the eternal Tao. What follows approaches the unnameable by indirection — the Way is the valley, the mother, the uncarved block, the empty hub that makes the wheel useful — each image teaching that the source of all things is fertile precisely because it does not assert itself.\n\nInterwoven with the metaphysics are its first consequences: opposites create each other, so the sage avoids extremes; striving defeats itself, so the sage acts without forcing and teaches without words; and the softest things ride over the hardest, announcing the book’s great inversion of values. The central dilemma of the whole text is set here — how to act at all when force rebounds and naming distorts — and wu-wei is the answer the remaining chapters unfold.',
       },
       {
         heading: 'Chapters 38–63: Power that does not grasp',
@@ -460,7 +460,7 @@ export const deepDives11: Record<string, BookDeepDive> = {
       {
         heading: 'Wu-wei: effectiveness without forcing',
         body:
-          'The book’s signature idea is not passivity but a theory of skilled action: work with the grain of situations and people, intervene at the easy early stage, and let results complete themselves, the way a farmer does not tug on seedlings to help them grow. Forcing, by contrast, generates the resistance that defeats it — a claim the text applies equally to self-cultivation, persuasion, and statecraft.\n\nModern vocabularies keep rediscovering it, from flow states to nudge policy to the engineering maxim that the best process eliminates steps rather than adding effort.',
+          'The book’s signature idea is a theory of skilled action: work with the grain of situations and people, intervene at the easy early stage, and let results complete themselves, the way a farmer does not tug on seedlings to help them grow. Forcing, by contrast, generates the resistance that defeats it — a claim the text applies equally to self-cultivation, persuasion, and statecraft.\n\nModern vocabularies keep rediscovering it, from flow states to nudge policy to the engineering maxim that the best process eliminates steps rather than adding effort.',
       },
       {
         heading: 'The strength of the soft and the low',
@@ -499,7 +499,7 @@ export const deepDives11: Record<string, BookDeepDive> = {
       {
         heading: 'Poetry doing the work of argument',
         body:
-          'The text argues almost entirely through image, parallelism, and paradox, in lines so compressed that Chinese editions fit the whole book on a few pages. The style enacts the doctrine — a teaching against assertion can hardly proceed by assertions — so the chapters suggest, invert, and withdraw, leaving the reader to complete the thought, which is why no two translations agree and why the book survives translation anyway.',
+          'The text argues almost entirely through image, parallelism, and paradox, in lines so compressed that Chinese editions fit the whole book on a few pages. A teaching against assertion can hardly proceed by assertions, so the chapters suggest, invert, and withdraw, leaving the reader to complete the thought, which is why no two translations agree and why the book survives translation anyway.',
       },
       {
         heading: 'A composite voice polished by centuries',
@@ -545,7 +545,7 @@ export const deepDives11: Record<string, BookDeepDive> = {
 
   'politics-and-the-english-language': {
     whatMakesItFamous:
-      '*Politics and the English Language* is the most influential essay about writing in the English language, and the rare piece of style advice that is also a theory of political survival. Its six rules hang, literally, on newsroom walls; its specimens of fog — "pacification," "elimination of unreliable elements" — founded the modern study of euphemism; and its thesis sentence, that political language is designed to make lies sound truthful and murder respectable, may be the most quoted definition of propaganda ever written.\n\nThe essay is also famous as the workshop of *Nineteen Eighty-Four*. Orwell wrote it in late 1945, as he began drafting the novel, and the nonfiction argument — corrupt language corrupts thought, and engineered language can make certain thoughts impossible — became Newspeak three years later. Students meet the essay as a writing guide and discover it is a civil-defense manual; that double identity is why it has never gone out of date.',
+      '*Politics and the English Language* is the most influential essay about writing in the English language, and the rare piece of style advice that is also a theory of political survival. Its six rules hang, literally, on newsroom walls; its specimens of fog — "pacification," "elimination of unreliable elements" — founded the modern study of euphemism; and its thesis sentence, about political language making lies sound truthful and murder respectable, may be the most quoted definition of propaganda ever written.\n\nThe essay is also famous as the workshop of *Nineteen Eighty-Four*. Orwell wrote it in late 1945, as he began drafting the novel, and the nonfiction argument — corrupt language corrupts thought, and engineered language can make certain thoughts impossible — became Newspeak three years later. Students meet the essay as a writing guide and discover it is a civil-defense manual; that double identity is why it has never gone out of date.',
     plotSummary: [
       {
         heading: 'The diagnosis: five specimens of decay',
@@ -560,7 +560,7 @@ export const deepDives11: Record<string, BookDeepDive> = {
       {
         heading: 'The climax and the cure: politics, then six rules',
         body:
-          'The argument now reaches its destination and its climax: in our age there is no keeping out of politics, and political speech is largely the defense of the indefensible, so it must consist of euphemism, question-begging, and cloudy vagueness — villages are bombed and it is called pacification, populations are deported and it is called transfer, people are imprisoned without trial and it is called elimination of unreliable elements. The fog is not a failure of the style; it is the purpose of the style, since a picture of the reality would indict the policy. Language of this kind, Orwell says, is designed to make lies sound truthful and murder respectable.\n\nThe resolution is practical: think the picture first and let meaning choose the word; and when in doubt, apply the six rules — never use a stale metaphor, prefer the short word, cut every cuttable word, prefer the active voice, prefer everyday English to jargon, and break any of these rules sooner than say anything outright barbarous. The essay ends with a dissenter’s consolation: one cannot change all this in a moment, but one can at least change one’s own habits, and now and then, loudly enough, jeer a worn-out phrase into the dustbin where it belongs.',
+          'The argument now reaches its destination and its climax: in our age there is no keeping out of politics, and political speech is largely the defense of the indefensible, so it must consist of euphemism, question-begging, and cloudy vagueness — villages are bombed and it is called pacification, populations are deported and it is called transfer, people are imprisoned without trial and it is called elimination of unreliable elements. The fog is not a failure of the style; it is the purpose of the style, since a picture of the reality would indict the policy. Language of this kind, Orwell says, is engineered so that lies come out sounding truthful and murder sounding respectable.\n\nThe resolution is practical: think the picture first and let meaning choose the word; and when in doubt, apply the six rules — never use a stale metaphor, prefer the short word, cut every cuttable word, prefer the active voice, prefer everyday English to jargon, and break any rule here rather than write something outright barbarous. The essay ends with a dissenter’s consolation: one cannot change all this in a moment, but one can at least change one’s own habits, and now and then, loudly enough, jeer a worn-out phrase into the dustbin where it belongs.',
       },
     ],
     characters: [
@@ -629,7 +629,7 @@ export const deepDives11: Record<string, BookDeepDive> = {
       {
         heading: 'The plain style as proof of concept',
         body:
-          'The essay performs its own thesis, arguing in short words, active verbs, and concrete images, so that the contrast with its specimens is itself the evidence. Orwell’s famous ambition elsewhere — prose like a windowpane — governs every paragraph, and the deliberate plainness gives the jokes and the anger equal clarity.',
+          'The essay is written the way it says writing should be done — short words, active verbs, concrete images — so that the contrast with its specimens is itself the evidence. Orwell’s famous ambition elsewhere — prose like a windowpane — governs every paragraph, and the deliberate plainness gives the jokes and the anger equal clarity.',
       },
       {
         heading: 'Polemic with a confession inside',
@@ -675,7 +675,7 @@ export const deepDives11: Record<string, BookDeepDive> = {
 
   'mans-search-for-meaning': {
     whatMakesItFamous:
-      '*Man’s Search for Meaning* is one of the most influential books of the twentieth century — a Library of Congress survey famously ranked it among the ten books that most shaped American readers’ lives — and the text through which millions first confronted both the Holocaust and the question of what makes life worth living. Its central testimony, that even in Auschwitz a human being retained the freedom to choose their attitude, gave the resilience literature its cornerstone and therapy one of its most quoted sentences.\n\nIts fame rests on an unrepeatable authority: the book is survivor memoir and psychiatric theory fused, the founder of logotherapy reporting from the laboratory no one would choose. Dictated in nine days in 1946 and nearly published anonymously, it has sold more than sixteen million copies in fifty languages, and it remains the book pressed into the hands of the grieving, the imprisoned, and the lost — not because it consoles easily, but because its consolation was tested at the limit.',
+      '*Man’s Search for Meaning* is one of the most influential books of the twentieth century — a Library of Congress survey famously ranked it among the ten books that most shaped American readers’ lives — and the text through which millions first confronted both the Holocaust and the question of what makes life worth living. Its central testimony, that even in Auschwitz a human being retained the freedom to choose their attitude, gave the resilience literature its cornerstone and therapy one of its most quoted sentences.\n\nIts fame rests on an unrepeatable authority: the book is survivor memoir and psychiatric theory fused, the founder of logotherapy reporting from the laboratory no one would choose. Frankl nearly published it anonymously, convinced the argument should not lean on its author’s name; instead the name became inseparable from the argument, carried into some fifty languages and quoted wherever suffering needs an answer — not an easy consolation, but one tested at the limit.',
     plotSummary: [
       {
         heading: 'Descent: admission and the death of illusions',
@@ -685,7 +685,7 @@ export const deepDives11: Record<string, BookDeepDive> = {
       {
         heading: 'The long middle: apathy, and the discoveries that resisted it',
         body:
-          'The second phase is the camp’s true climate — apathy, the deadening of feeling that armored prisoners against beatings, hunger, and the daily sight of death. Within it Frankl records his discoveries like field notes: prisoners woke from dreams of bread into a reality worse than nightmare; the body outlasted textbooks’ predictions; and inner life, paradoxically, intensified — men marched in the dark discussing their wives, and Frankl, conjuring his wife Tilly’s face, understood in that moment the truth sung by poets, that love is the ultimate and highest goal to which a human being can aspire, and that it surpasses even the beloved’s physical existence.\n\nHere too stands the book’s climax, the scene its entire philosophy hangs from: men who walked through the huts comforting others and giving away their last piece of bread. They were few, Frankl says, but they offered sufficient proof that everything can be taken from a man but one thing — the last of the human freedoms, to choose one’s attitude in any given set of circumstances. Survival itself, he observed, tracked meaning: prisoners who lost their why — marked by the morning they refused to rise and lit their last cigarette — died soon after, while those with a person to find or a work to finish could bear almost any how.',
+          'The second phase is the camp’s true climate — apathy, the deadening of feeling that armored prisoners against beatings, hunger, and the daily sight of death. Within it Frankl records his discoveries like field notes: prisoners woke from dreams of bread into a reality worse than nightmare; the body outlasted textbooks’ predictions; and inner life, paradoxically, intensified — men marched in the dark discussing their wives, and Frankl, conjuring his wife Tilly’s face, understood in that moment the truth sung by poets, that love is the ultimate and highest goal to which a human being can aspire, and that it surpasses even the beloved’s physical existence.\n\nHere too stands the book’s climax, the scene its entire philosophy hangs from: men who walked through the huts comforting others and giving away their last piece of bread. They were few, Frankl says, but they offered sufficient proof of the book’s most famous claim — that the last of the human freedoms, the choice of one’s own attitude, survives when everything else has been stripped away. Survival itself, he observed, tracked meaning: prisoners who lost their why — marked by the morning they refused to rise and lit their last cigarette — died soon after, while those with a person to find or a work to finish could bear almost any how.',
       },
       {
         heading: 'Release, and the theory the camps proved',
@@ -771,7 +771,7 @@ export const deepDives11: Record<string, BookDeepDive> = {
       {
         heading: 'Memoir fused to treatise',
         body:
-          'The book’s two-part architecture — narrative first, logotherapy second — performs its thesis: experience yields meaning when a stance is taken toward it, and the theory is the stance Frankl took toward his own catastrophe. Later editions added the essay on tragic optimism, extending the structure; the whole remains short enough to read in a night, which its author intended, since the people who need it most rarely have leisure.',
+          'The book splits into memoir and treatise, and the order matters: experience yields meaning once a stance is taken toward it, and logotherapy is the stance Frankl took toward his own catastrophe. Later editions added the essay on tragic optimism, extending the structure; the whole remains short enough to read in a night, which its author intended, since the people who need it most rarely have leisure.',
       },
     ],
     studyQuestions: [

@@ -14,7 +14,7 @@ export const deepDives13: Record<string, BookDeepDive> = {
       {
         heading: 'The crash',
         body:
-          'The middle of the book is the fall: a celebrity marriage to Brooke Shields that estranges him from himself, a wrecked wrist, indifference curdling into despair, and a 1997 season in which his ranking collapses to No. 141 and he uses crystal meth supplied by an assistant. When a failed drug test arrives, he writes the ATP a letter containing a lie — that the drug entered his system accidentally — and the governing body accepts it, a deception whose disclosure in this book caused its own firestorm.\n\nThe turning point is deliberately unglamorous, since rebuilding begins in minor-league challenger events, carrying his own bags, asking for the first time whether he might choose tennis rather than merely serve it.',
+          'The middle of the book is the fall: a celebrity marriage to Brooke Shields that estranges him from himself, a wrecked wrist, indifference curdling into despair, and a 1997 season in which his ranking collapses to No. 141 and he uses crystal meth supplied by an assistant. When a failed drug test arrives, he writes the ATP a letter containing a lie — that the drug entered his system accidentally — and the governing body accepts it, a deception whose disclosure in this book caused its own firestorm.\n\nThe turning point is deliberately unglamorous: rebuilding begins in minor-league challenger events, carrying his own bags, asking for the first time whether he might choose tennis rather than merely serve it.',
       },
       {
         heading: 'Choosing the life he was given',
@@ -42,14 +42,14 @@ export const deepDives13: Record<string, BookDeepDive> = {
         role: 'The coach who rebuilds him, apostle of “winning ugly”',
         motivation:
           'Gilbert wants Andre to stop trying to hit perfect shots and start playing percentages, substituting craft and patience for the perfectionism that was destroying him.',
-        arc: 'His arrival marks the memoir’s philosophical hinge, since his gospel of good-enough tennis becomes Andre’s gospel of a good-enough, therefore livable, life.',
+        arc: 'His arrival is the memoir’s philosophical hinge: the gospel of good-enough tennis becomes Andre’s gospel of a good-enough, therefore livable, life.',
       },
       {
         name: 'Stefanie Graf',
         role: 'Fellow legend, eventual wife',
         motivation:
           'Graf, raised by her own demanding tennis father, wants the quiet, private life that fame denied them both.',
-        arc: 'She enters late and functions as the book’s proof that the damage was survivable, the one person with whom Andre’s history needs no translation.',
+        arc: 'She enters late, as the book’s proof that the damage was survivable, the one person with whom Andre’s history needs no translation.',
       },
     ],
     themeAnalysis: [
@@ -66,7 +66,7 @@ export const deepDives13: Record<string, BookDeepDive> = {
       {
         heading: 'Hatred as a form of bond',
         body:
-          'The memoir’s most unsettling insight is that hating tennis never meant being free of it, since hatred binds as tightly as love and is, in Andre’s case, indistinguishable from family. His eventual peace comes not from converting hatred to love but from adding meaning alongside it — the school, the marriage, the chosen final seasons — a mature settlement that readers in any unchosen obligation recognize immediately.',
+          'The memoir’s most unsettling insight is that hating tennis never meant being free of it. Hatred binds as tightly as love, and in Andre’s case it is indistinguishable from family. His eventual peace comes not from converting hatred to love but from adding meaning alongside it — the school, the marriage, the chosen final seasons — a mature settlement that readers in any unchosen obligation recognize immediately.',
       },
     ],
     motifs: [
@@ -162,7 +162,7 @@ export const deepDives13: Record<string, BookDeepDive> = {
       {
         heading: 'Language as the master key',
         body:
-          'The memoir’s central discovery is that apartheid’s racial lines, drawn on skin, could be crossed by sound, since a boy who answered in your own language stopped being a category and became a person. Noah presents multilingualism not as a talent but as survival equipment issued by his mother, and the theme widens into the book’s real subject, that empathy has a grammar and that systems of division depend on people never learning each other’s.',
+          'The memoir’s central discovery is that apartheid’s racial lines, drawn on skin, could be crossed by sound: a boy who answered in your own language stopped being a category and became a person. Noah presents multilingualism not as a talent but as survival equipment issued by his mother, and the theme widens into the book’s real subject, that empathy has a grammar and that systems of division depend on people never learning each other’s.',
       },
       {
         heading: 'The machinery of racism, explained from inside',
@@ -201,12 +201,12 @@ export const deepDives13: Record<string, BookDeepDive> = {
       {
         heading: 'Stand-up architecture on the page',
         body:
-          'Each chapter is built like a long-form comedy bit, with setup, escalation, and a landed punchline, but the punchlines detonate into insight rather than mere laughter, a structure Noah honed on stage and transposed intact. The comic timing is load-bearing, since it keeps scenes of genuine horror readable without ever making them small.',
+          'Each chapter is built like a long-form comedy bit, with setup, escalation, and a landed punchline, but the punchlines detonate into insight rather than mere laughter, a structure Noah honed on stage and transposed intact. The comic timing is load-bearing; it keeps scenes of genuine horror readable without ever making them small.',
       },
       {
         heading: 'The essay-then-story chapter form',
         body:
-          'The book’s signature formal device is the italic preamble that explains a piece of apartheid’s machinery before the chapter dramatizes it, welding historical context to personal narrative so neither floats free. The form has been widely imitated in memoir since, and it is the main reason the book functions simultaneously as autobiography and as an accessible history of the regime.',
+          'The book’s signature formal device is the italic preamble that explains a piece of apartheid’s machinery before the chapter dramatizes it, welding historical context to personal narrative so neither floats free. The form has been widely imitated in memoir since, and it is the main reason the book works simultaneously as autobiography and as an accessible history of the regime.',
       },
     ],
     studyQuestions: [
@@ -223,7 +223,7 @@ export const deepDives13: Record<string, BookDeepDive> = {
 
   'what-i-talk-about-when-i-talk-about-running': {
     whatMakesItFamous:
-      'This is the book nonrunners read to understand runners and writers read to understand discipline, a memoir whose mantra — pain is inevitable, suffering is optional — has been printed on race bibs and quoted at mile twenty for nearly two decades. Its fame also rests on access, since Murakami is famously private, gives few interviews, and explains himself almost nowhere else; this slim training log is the closest thing his global readership has to an autobiography.\n\nAmong writers it is famous as a craft book in disguise, the fullest statement of Murakami’s conviction that novels are written with the body, that focus and endurance can be trained like mileage, and that talent without a container spills uselessly. It is routinely listed among the best books ever written about running and among the best about writing, a double canonization almost no other book holds.',
+      'This is the book nonrunners read to understand runners and writers read to understand discipline, a memoir whose mantra — pain is inevitable, suffering is optional — has been printed on race bibs and quoted at mile twenty for nearly two decades. Its fame also rests on access. Murakami is famously private, gives few interviews, and explains himself almost nowhere else; this slim training log is the closest thing his global readership has to an autobiography.\n\nAmong writers it is famous as a craft book in disguise, the fullest statement of Murakami’s conviction that novels are written with the body, that focus and endurance can be trained like mileage, and that talent without a container spills uselessly. It is routinely listed among the best books ever written about running and among the best about writing, a double canonization almost no other book holds.',
     plotSummary: [
       {
         heading: 'How a bar owner became a novelist who runs',
@@ -233,12 +233,12 @@ export const deepDives13: Record<string, BookDeepDive> = {
       {
         heading: 'A year of training, a life of mileage',
         body:
-          'The memoir’s present tense follows roughly a year, from summer training in Hawaii through the New York City Marathon, braided with the signature races of the past: the original course from Athens to Marathon, run alone in brutal heat for a magazine; the annual marathons kept up for a quarter century; and the 1996 hundred-kilometer ultramarathon at Lake Saroma, where, around the sixty-kilometer wall, despair gives way to an eerie, egoless calm, as if he had passed through something and come out the other side.\n\nThe Saroma chapter is the book’s strange summit, since the breakthrough carries a cost, a long afterward of diminished racing desire he calls runner’s blues.',
+          'The memoir’s present tense follows roughly a year, from summer training in Hawaii through the New York City Marathon, braided with the signature races of the past: the original course from Athens to Marathon, run alone in brutal heat for a magazine; the annual marathons kept up for a quarter century; and the 1996 hundred-kilometer ultramarathon at Lake Saroma, where, around the sixty-kilometer wall, despair gives way to an eerie, egoless calm, as if he had passed through something and come out the other side.\n\nThe Saroma chapter is the book’s strange summit, for the breakthrough carries a cost: a long afterward of diminished racing desire he calls runner’s blues.',
       },
       {
         heading: 'Slowing down without stopping',
         body:
-          'The final movement is an honest negotiation with age, as times slow year by year regardless of training, and the author, now approaching sixty, adds triathlons, fails publicly at a swim leg, and decides that the records that matter are continuations rather than speeds. The dilemma the book resolves is whether effort retains meaning when improvement ends, and its answer is the quiet climax of the New York finish line, crossed unremarkably, followed by the epitaph he drafts for himself: a writer and runner who, at the very least, never walked.\n\nNothing is triumphant, and that is the point, since the book’s finish lines are all provisional and the real event is the practice that continues past the last page.',
+          'The final movement is an honest negotiation with age, as times slow year by year regardless of training, and the author, now approaching sixty, adds triathlons, fails publicly at a swim leg, and decides that the records that matter are continuations rather than speeds. The dilemma the book resolves is whether effort retains meaning when improvement ends, and its answer is the quiet climax of the New York finish line, crossed unremarkably, followed by the epitaph he drafts for himself: a writer and runner who, at the very least, never walked.\n\nNothing is triumphant, and that is the point. The book’s finish lines are all provisional, and the real event is the practice that continues past the last page.',
       },
     ],
     characters: [
@@ -278,7 +278,7 @@ export const deepDives13: Record<string, BookDeepDive> = {
       {
         heading: 'Aging and the meaning of effort',
         body:
-          'The memoir faces the athlete’s universal dilemma, that effort eventually stops producing improvement, and relocates meaning from outcomes to the act itself, continuation as its own record. The drafted epitaph condenses the settlement, since never walking is a standard available at any age and any speed, which is why the book consoles readers far from any finish line.',
+          'The memoir faces the athlete’s universal dilemma, that effort eventually stops producing improvement, and relocates meaning from outcomes to the act itself, continuation as its own record. The drafted epitaph condenses the settlement. Never walking is a standard available at any age and any speed, and that is why the book consoles readers far from any finish line.',
       },
     ],
     motifs: [
@@ -307,12 +307,12 @@ export const deepDives13: Record<string, BookDeepDive> = {
       {
         heading: 'The anti-inspirational sports book',
         body:
-          'The prose is level, dry, and faintly amused, recording triumph and failure in the same register, and the book derives its strange power from this refusal of uplift, since a voice that will not inflate can be trusted when it finally does assert something. The style is the argument, a demonstration that steadiness outperforms intensity over any distance that matters.',
+          'The prose is level, dry, and faintly amused, recording triumph and failure in the same register, and the book derives its strange power from this refusal of uplift: a voice that will not inflate can be trusted when it finally does assert something. The style is the argument, a demonstration that steadiness outperforms intensity over any distance that matters.',
       },
       {
         heading: 'Memoir in the key of a training log',
         body:
-          'Chapters are dated and placed like journal entries, digressive in the manner of a mind on a long run, and the structure’s looseness is deceptive, since the braided timelines deliver the life story complete without ever announcing themselves as autobiography. Murakami calls it a kind of memoir built around running, and the modesty of the form is why readers accept its occasional, carefully rationed profundity.',
+          'Chapters are dated and placed like journal entries, digressive in the manner of a mind on a long run, and the structure’s looseness is deceptive; the braided timelines deliver the life story complete without ever announcing themselves as autobiography. Murakami calls it a kind of memoir built around running, and the modesty of the form is why readers accept its occasional, carefully rationed profundity.',
       },
     ],
     studyQuestions: [
@@ -329,7 +329,7 @@ export const deepDives13: Record<string, BookDeepDive> = {
 
   'steve-jobs': {
     whatMakesItFamous:
-      'This is the definitive biography of the defining businessman of the digital age, commissioned by its subject, researched through more than forty interviews with him as he was dying, and released nineteen days after his death, when grief made it for a time the most visible book on earth. Its fame was compounded by the access paradox at its core, since Jobs, the most controlling marketer of his generation, demanded no control over the contents, asked only to design the cover, and told Isaacson to write honestly because books that flatter do not last.\n\nThe result fixed the public image of Jobs — the reality distortion field, the binary verdicts of genius or bozo, the fused perfectionism and cruelty — and became the template for the modern tech biography, the founding document of every subsequent argument about whether greatness excuses brutality. A major film, countless founder imitations, and a genre of rebuttal memoirs by former colleagues all orbit this book.',
+      'This is the definitive biography of the defining businessman of the digital age, commissioned by its subject, researched through more than forty interviews with him as he was dying, and released nineteen days after his death, when grief made it for a time the most visible book on earth. Its fame was compounded by an access paradox: Jobs, the most controlling marketer of his generation, demanded no control over the contents, asked only to design the cover, and told Isaacson to write honestly because books that flatter do not last.\n\nThe result fixed the public image of Jobs — the reality distortion field, the binary verdicts of genius or bozo, the fused perfectionism and cruelty — and became the template for the modern tech biography, the founding document of every subsequent argument about whether greatness excuses brutality. A major film, countless founder imitations, and a genre of rebuttal memoirs by former colleagues all orbit this book.',
     plotSummary: [
       {
         heading: 'The garage and the first ascent',
@@ -420,7 +420,7 @@ export const deepDives13: Record<string, BookDeepDive> = {
       {
         heading: 'The biographer as calm instrument',
         body:
-          'Isaacson, practiced on Franklin and Einstein, writes in an even, chronological, scene-driven style that lets sources contradict each other inside the same chapter, reserving judgment for brief, plainly labeled assessments. The steadiness is strategic, since a subject this polarizing is best served by a narrator nobody can accuse of either worship or vendetta.',
+          'Isaacson, practiced on Franklin and Einstein, writes in an even, chronological, scene-driven style that lets sources contradict each other inside the same chapter, reserving judgment for brief, plainly labeled assessments. The steadiness is strategic. A subject this polarizing is best served by a narrator nobody can accuse of either worship or vendetta.',
       },
       {
         heading: 'Product chapters as character study',
@@ -442,7 +442,7 @@ export const deepDives13: Record<string, BookDeepDive> = {
 
   outliers: {
     whatMakesItFamous:
-      '*Outliers* is the book that put “ten thousand hours” into the world’s vocabulary and self-made success on trial, the third and biggest of Gladwell’s run of era-defining bestsellers. Its set pieces — the January birthdays of hockey stars, the Beatles serving their apprenticeship in Hamburg clubs, teenage Bill Gates with unlimited terminal time in 1968 — are now cultural common property, retold by people who have never read the book.\n\nIt is equally famous as a lightning rod. The ten-thousand-hour rule became the most contested simplification in popular science, disputed by the very researcher whose work inspired it, and the book’s larger claim, that success is harvested from hidden soils of timing, culture, and opportunity, turned a psychology book into a permanent exhibit in America’s argument about merit. Few books of its generation are simultaneously this beloved, this criticized, and this durable.',
+      '*Outliers* is the book that put “ten thousand hours” into the world’s vocabulary and self-made success on trial, the third and biggest of Gladwell’s run of era-defining bestsellers. Its set pieces — the January birthdays of hockey stars, the Beatles serving their apprenticeship in Hamburg clubs, teenage Bill Gates with unlimited terminal time in 1968 — are now cultural common property, retold by people who have never read the book.\n\nIt is equally famous as a lightning rod. The ten-thousand-hour rule became the most contested simplification in popular science, disputed by the very researcher whose work inspired it, and the book’s larger claim, that success is harvested from hidden soils of timing, culture, and opportunity, turned a psychology book into a permanent exhibit in America’s argument about merit. No other book of its generation is simultaneously this beloved, this criticized, and this durable.',
     plotSummary: [
       {
         heading: 'The opportunity half',
@@ -533,7 +533,7 @@ export const deepDives13: Record<string, BookDeepDive> = {
       {
         heading: 'The puzzle-story-principle engine',
         body:
-          'Every chapter opens with an anomaly, descends into an irresistible narrative, and surfaces with a general rule, the New Yorker feature form scaled to book length and run at peak smoothness. The architecture is why the cases are retold at dinner tables, and also why critics object, since the form’s confidence outruns the studies’ caveats by design.',
+          'Every chapter opens with an anomaly, descends into an irresistible narrative, and surfaces with a general rule, the New Yorker feature form scaled to book length and run at peak smoothness. The architecture is why the cases are retold at dinner tables, and also why critics object: the form’s confidence outruns the studies’ caveats by design.',
       },
       {
         heading: 'The hospitable contrarian voice',
@@ -555,12 +555,12 @@ export const deepDives13: Record<string, BookDeepDive> = {
 
   'the-tipping-point': {
     whatMakesItFamous:
-      '*The Tipping Point* added a phrase to the English language, launched the modern genre of counterintuitive pop social science, and made an unknown New Yorker staff writer into the most influential nonfiction author of his era. Published in 2000, before social media existed, it supplied the conceptual kit — contagion, stickiness, context, the special few — with which the viral internet would later be explained, often by people using its vocabulary unaware of the source.\n\nIts fame now has a second layer, since the book’s most policy-relevant chapter, tying New York’s crime drop to broken-windows theory, aged badly enough that Gladwell himself returned in 2024’s Revenge of the Tipping Point to revise it, one of the more public acts of self-correction in publishing memory. The book is thus doubly canonical, as the founding text of idea-epidemic thinking and as the standing case study in what popularization owes the truth.',
+      '*The Tipping Point* added a phrase to the English language, launched the modern genre of counterintuitive pop social science, and made an unknown New Yorker staff writer into the most influential nonfiction author of his era. Published in 2000, before social media existed, it supplied the conceptual kit — contagion, stickiness, context, the special few — with which the viral internet would later be explained, often by people using its vocabulary unaware of the source.\n\nIts fame now has a second layer. The book’s most policy-relevant chapter, tying New York’s crime drop to broken-windows theory, aged badly enough that Gladwell himself returned in 2024’s Revenge of the Tipping Point to revise it, one of the more public acts of self-correction in publishing memory. The book is thus doubly canonical, as the founding text of idea-epidemic thinking and as the standing case study in what popularization owes the truth.',
     plotSummary: [
       {
         heading: 'The epidemic premise and the Law of the Few',
         body:
-          'The book opens with Hush Puppies, a dead shoe brand resurrected because a handful of downtown Manhattan kids wore them ironically, and with Baltimore’s syphilis spike, paired cases arguing that social change behaves epidemiologically, driven by small causes crossing thresholds. The first rule, the Law of the Few, profiles the carriers: Connectors like Roger Horchow and Lois Weisberg who bridge distant social worlds, Mavens like Mark Alpert who accumulate and generously share market knowledge, and Salesmen like the financial adviser Tom Gau whose persuasive energy is almost physical.\n\nPaul Revere’s ride supplies the historical proof, since William Dawes rode the same night with the same news and raised few militias, the message mattering less than the man who carried it.',
+          'The book opens with Hush Puppies, a dead shoe brand resurrected because a handful of downtown Manhattan kids wore them ironically, and with Baltimore’s syphilis spike, paired cases arguing that social change behaves epidemiologically, driven by small causes crossing thresholds. The first rule, the Law of the Few, profiles the carriers: Connectors like Roger Horchow and Lois Weisberg who bridge distant social worlds, Mavens like Mark Alpert who accumulate and generously share market knowledge, and Salesmen like the financial adviser Tom Gau whose persuasive energy is almost physical.\n\nPaul Revere’s ride supplies the historical proof: William Dawes rode the same night with the same news and raised few militias, so the message mattered less than the man who carried it.',
       },
       {
         heading: 'Stickiness and the children’s television laboratory',
@@ -570,7 +570,7 @@ export const deepDives13: Record<string, BookDeepDive> = {
       {
         heading: 'The Power of Context, and the crime drop',
         body:
-          'The third rule argues that behavior is exquisitely sensitive to environment, dramatized by New York’s 1990s crime collapse, which the book attributes in part to broken-windows policing, the scrubbed graffiti and fare-gate enforcement that signaled order. The Stanford Prison Experiment and the bystander studies deepen the claim that situation routinely overpowers character, and the rule of 150 — Dunbar’s number, applied at Gore-Tex’s maker — scales it to institutions.\n\nThe book’s dilemma is left deliberately double-edged, since levers small enough to tip epidemics are small enough for anyone to pull, and the climax is the synthesis itself, the assertion that the world is not immovable but poised, waiting for precisely placed pressure.',
+          'The third rule argues that behavior is exquisitely sensitive to environment, dramatized by New York’s 1990s crime collapse, which the book attributes in part to broken-windows policing, the scrubbed graffiti and fare-gate enforcement that signaled order. The Stanford Prison Experiment and the bystander studies deepen the claim that situation routinely overpowers character, and the rule of 150 — Dunbar’s number, applied at Gore-Tex’s maker — scales it to institutions.\n\nThe book’s dilemma is left deliberately double-edged, because levers small enough to tip epidemics are small enough for anyone to pull, and the climax is the synthesis itself, the assertion that the world is not immovable but poised, waiting for precisely placed pressure.',
       },
     ],
     characters: [
@@ -586,7 +586,7 @@ export const deepDives13: Record<string, BookDeepDive> = {
         role: 'Archetype: the information broker, embodied by Mark Alpert',
         motivation:
           'Mavens accumulate prices, products, and fixes not for advantage but for the pleasure of helping, which makes their recommendations uniquely trusted.',
-        arc: 'They function as the epidemic’s databases, and their descendants are visible in every review culture and subreddit the internet later built.',
+        arc: 'They are the epidemic’s databases, and their descendants are visible in every review culture and subreddit the internet later built.',
       },
       {
         name: 'The Salesman',
@@ -607,7 +607,7 @@ export const deepDives13: Record<string, BookDeepDive> = {
       {
         heading: 'Change as contagion',
         body:
-          'The governing theme is that ideas and behaviors spread through populations like pathogens, with thresholds, carriers, and sudden phase shifts, a model that replaces the gradualist picture of social change with a geometry of cliffs. The metaphor’s power is its generality, and its danger is the same, since treating everything as an epidemic can flatten the differences between shoes, syphilis, and civic order, a tension the book manages but never resolves.',
+          'The governing theme is that ideas and behaviors spread through populations like pathogens, with thresholds, carriers, and sudden phase shifts, a model that replaces the gradualist picture of social change with a geometry of cliffs. The metaphor’s power is its generality, and its danger is the same: treating everything as an epidemic can flatten the differences between shoes, syphilis, and civic order, a tension the book manages but never resolves.',
       },
       {
         heading: 'The leverage of the small',
@@ -663,7 +663,7 @@ export const deepDives13: Record<string, BookDeepDive> = {
       { prompt: 'Compare the Stickiness Factor with Made to Stick’s SUCCESs framework as explanations of why messages survive.', type: 'essay' },
     ],
     aboutAuthor:
-      'Malcolm Gladwell wrote The Tipping Point at thirty-six, expanding a 1996 New Yorker article about New York’s crime drop into a debut that publishers bid over a million dollars for, a scandal at the time and a bargain in hindsight, as it went on to sell millions of copies and sit on bestseller lists for years. He has said the book was born from covering the AIDS epidemic as a science reporter, when he first internalized how contagion mathematics could describe society, and from an outsider’s fascination, as a Canadian in New York, with why the city was suddenly, visibly changing.\n\nThe book’s afterlife became part of his biography: broken-windows policing, which the crime chapter helped glamorize, curdled in public judgment after two decades of stop-and-frisk data, and in 2024 Gladwell published Revenge of the Tipping Point, explicitly auditing his younger self’s claims and calling the original’s policing enthusiasm a mistake. The sequel confirmed the original’s status, since only a book that had genuinely tipped the culture could make its own correction a news event.',
+      'Malcolm Gladwell wrote The Tipping Point at thirty-six, expanding a 1996 New Yorker article about New York’s crime drop into a debut that publishers bid over a million dollars for, a scandal at the time and a bargain in hindsight, as it went on to sell millions of copies and sit on bestseller lists for years. He has said the book was born from covering the AIDS epidemic as a science reporter, when he first internalized how contagion mathematics could describe society, and from an outsider’s fascination, as a Canadian in New York, with why the city was suddenly, visibly changing.\n\nThe book’s afterlife became part of his biography: broken-windows policing, which the crime chapter helped glamorize, curdled in public judgment after two decades of stop-and-frisk data, and in 2024 Gladwell published Revenge of the Tipping Point, explicitly auditing his younger self’s claims and calling the original’s policing enthusiasm a mistake. The sequel confirmed the original’s status: only a book that had genuinely tipped the culture could make its own correction a news event.',
   },
 
   'made-to-stick': {
@@ -678,12 +678,12 @@ export const deepDives13: Record<string, BookDeepDive> = {
       {
         heading: 'The first three principles: Simple, Unexpected, Concrete',
         body:
-          'Simplicity means finding the core and compressing it like a commander’s intent, illustrated by Southwest’s “THE low-fare airline,” a sentence that lets ten thousand employees make the founder’s decision without him. Unexpectedness breaks a listener’s guessing machine and then holds attention with curiosity gaps, the method of the Nordstrom service legends and the enclosure-free zoo signs.\n\nConcreteness is the chapter where the Curse of Knowledge meets its cure, since abstractions vary by listener while sensory specifics land identically for everyone, which is why the Nature Conservancy sells landscapes rather than biodiversity metrics and why a teacher’s single vivid example outlives a semester of definitions.',
+          'Simplicity means finding the core and compressing it like a commander’s intent, illustrated by Southwest’s “THE low-fare airline,” a sentence that lets ten thousand employees make the founder’s decision without him. Unexpectedness breaks a listener’s guessing machine and then holds attention with curiosity gaps, the method of the Nordstrom service legends and the enclosure-free zoo signs.\n\nConcreteness is the chapter where the Curse of Knowledge meets its cure. Abstractions vary by listener while sensory specifics land identically for everyone, which is why the Nature Conservancy sells landscapes rather than biodiversity metrics and why a teacher’s single vivid example outlives a semester of definitions.',
       },
       {
         heading: 'The last three principles, and the climax in a mess hall',
         body:
-          'Credibility can be borrowed from authorities or built internally, through vivid details, testable claims — the Reagan-era question “Are you better off than you were four years ago?” — and the startling route of Barry Marshall, who drank a beaker of ulcer bacteria to end an argument his data could not. Emotion means making people feel rather than calculate, anchored in the research finding that donors give more to one named child than to statistics about millions, and Stories function as flight simulators, rehearsals that program future behavior, from Jared’s sandwich transformation to nurses’ shift-change narratives.\n\nThe book’s climax is deliberately humble: Floyd Lee’s Pegasus mess hall in Iraq, where a cook who decided he was in charge of morale, not food, proves the framework’s point that transformative communication is a choice of framing available to anyone, anywhere in the hierarchy.',
+          'Credibility can be borrowed from authorities or built internally, through vivid details, testable claims — the Reagan-era question “Are you better off than you were four years ago?” — and the startling route of Barry Marshall, who drank a beaker of ulcer bacteria to end an argument his data could not. Emotion means making people feel rather than calculate, anchored in the research finding that donors give more to one named child than to statistics about millions, and Stories function as flight simulators, rehearsals that program future behavior, from Jared’s sandwich transformation to nurses’ shift-change narratives.\n\nThe book’s climax is deliberately humble: Floyd Lee’s Pegasus mess hall in Iraq, where a cook who decided he was in charge of morale, not food, proves the framework’s point that communication with the power to change behavior is a choice of framing available to anyone, anywhere in the hierarchy.',
       },
     ],
     characters: [
@@ -720,7 +720,7 @@ export const deepDives13: Record<string, BookDeepDive> = {
       {
         heading: 'The Curse of Knowledge',
         body:
-          'The book’s unifying diagnosis is that expertise degrades communication, since once you know something you cannot simulate the mind that does not, and every abstract, acronym-laden briefing in the world is this curse speaking. The six principles are all, at bottom, decentering devices, forced exercises in hearing your own message as a stranger, which is why the framework transfers across fields that share nothing but the presence of experts.',
+          'The book’s unifying diagnosis is that expertise degrades communication: once you know something you cannot simulate the mind that does not, and every abstract, acronym-laden briefing in the world is this curse speaking. The six principles are all, at bottom, decentering devices, forced exercises in hearing your own message as a stranger, which is why the framework transfers across fields that share nothing but the presence of experts.',
       },
       {
         heading: 'Stickiness is amoral',
@@ -730,7 +730,7 @@ export const deepDives13: Record<string, BookDeepDive> = {
       {
         heading: 'Communication as design, not gift',
         body:
-          'Against the myth of the natural storyteller, the book insists that sticky messages are found and built, by hunting the core, testing against the guessing machine, and swapping abstractions for things you can picture. The democratizing claim is the book’s lasting appeal, since it relocates eloquence from charisma to checklist, available to the shy scientist as readily as the salesman.',
+          'Against the myth of the natural storyteller, the book insists that sticky messages are found and built, by hunting the core, testing against the guessing machine, and swapping abstractions for things you can picture. The democratizing claim is the book’s lasting appeal. Eloquence moves from charisma to checklist, available to the shy scientist as readily as the salesman.',
       },
     ],
     motifs: [

@@ -4,7 +4,7 @@ import type { BookDeepDive } from './types';
 export const deepDives6: Record<string, BookDeepDive> = {
   'the-handmaids-tale': {
     whatMakesItFamous:
-      '*The Handmaid’s Tale* is the most influential dystopian novel of recent decades and one of the defining works of feminist literature, a book whose imagery of red-robed, white-bonneted women has become a globally recognized symbol of resistance to the control of women’s bodies. It has been adapted into film, opera, and a hugely successful television series, and protesters now dress as Handmaids at demonstrations around the world.\n\nIts fame rests on the chilling plausibility of its premise, since Margaret Atwood famously insisted on including nothing in the novel that human societies had not already done somewhere at some time, and on its searching exploration of power, gender, language, and the fragility of hard-won rights.',
+      '*The Handmaid’s Tale* is the most influential dystopian novel of recent decades and one of the defining works of feminist literature, a book whose imagery of red-robed, white-bonneted women has become a globally recognized symbol of resistance to the control of women’s bodies. It has been adapted into film, opera, and a hugely successful television series, and protesters now dress as Handmaids at demonstrations around the world.\n\nWhat keeps the novel chilling is its plausibility. Atwood held herself to a famous rule while writing it, allowing nothing into Gilead that human societies had not already done somewhere, at some time, and the book examines power, gender, language, and the fragility of hard-won rights with that rule always in force.',
     plotSummary: [
       {
         heading: 'The Republic of Gilead',
@@ -27,7 +27,7 @@ export const deepDives6: Record<string, BookDeepDive> = {
         name: 'Offred',
         role: 'The narrator, a Handmaid in the Republic of Gilead',
         motivation:
-          'Offred is driven by her desire to survive, to hold on to her memories and her sense of self, and ultimately to be reunited with the daughter who was taken from her.',
+          'Offred wants to survive, to hold on to her memories and her sense of self, and one day to find the daughter who was taken from her.',
         arc:
           'She moves from numb survival toward small acts of rebellion and a fragile hope, and her ultimate fate is left deliberately uncertain.',
       },
@@ -60,7 +60,7 @@ export const deepDives6: Record<string, BookDeepDive> = {
       {
         heading: 'The control of women’s bodies',
         body:
-          'The entire structure of Gilead rests upon the control of female reproduction, and Atwood imagines a society that reduces fertile women to, in effect, "two-legged wombs," dramatizing how the regulation of women’s bodies can serve as the very foundation of patriarchal power.\n\nThe red habits of the Handmaids and the ritualized "Ceremony" render this control literal and horrifying.',
+          'The entire structure of Gilead rests upon the control of female reproduction, and Atwood imagines a society that reduces fertile women to, in effect, "two-legged wombs," dramatizing how the regulation of women’s bodies can become the very foundation of patriarchal power.\n\nThe red habits of the Handmaids and the ritualized "Ceremony" render this control literal and horrifying.',
       },
       {
         heading: 'Language, literacy, and resistance',
@@ -87,7 +87,7 @@ export const deepDives6: Record<string, BookDeepDive> = {
       {
         name: 'The Latin phrase in the closet',
         meaning:
-          'The mock-Latin message "Nolite te bastardes carborundorum," left by a previous Handmaid, functions as a secret talisman of endurance and as a fragile link of solidarity across time.',
+          'The mock-Latin message "Nolite te bastardes carborundorum," left by a previous Handmaid, is a secret talisman of endurance and a fragile link of solidarity across time.',
       },
       {
         name: 'Flowers and gardens',
@@ -99,7 +99,7 @@ export const deepDives6: Record<string, BookDeepDive> = {
       {
         heading: 'Fragmented first-person narration',
         body:
-          'Atwood tells the story through Offred’s fragmented, present-tense narration, which moves restlessly between her constrained present and her remembered past, mirroring the way a traumatized mind holds on to and circles around what it has lost.\n\nOffred frequently reminds the reader that she is constructing and revising her own account, which underscores the novel’s concern with storytelling as both survival and resistance.',
+          'Atwood tells the story through Offred’s fragmented, present-tense narration, which moves restlessly between her constrained present and her remembered past, mirroring the way a traumatized mind holds on to and circles around what it has lost.\n\nOffred frequently reminds the reader that she is constructing and revising her own account, and in her hands storytelling becomes both survival and resistance.',
       },
       {
         heading: 'The framing "Historical Notes"',
@@ -121,7 +121,7 @@ export const deepDives6: Record<string, BookDeepDive> = {
 
   'the-kite-runner': {
     whatMakesItFamous:
-      '*The Kite Runner* was an international publishing phenomenon, one of the best-selling novels of the early twenty-first century, and for millions of Western readers it was the first book to give a human face to Afghanistan and its turbulent recent history. Its unforgettable refrain, "For you, a thousand times over," and its searing story of childhood betrayal and adult atonement have made it a fixture of book clubs and classrooms alike.\n\nThe novel’s fame rests on its emotional power as a story of guilt and the search for redemption, on its intimate portrait of Afghan culture across decades of upheaval, and on the timely window it offers onto a country that has rarely been seen from the inside in popular Western fiction.',
+      '*The Kite Runner* was an international publishing phenomenon, one of the best-selling novels of the early twenty-first century, and for millions of Western readers it was the first book to give a human face to Afghanistan and its turbulent recent history. Its unforgettable refrain, "For you, a thousand times over," and its searing story of childhood betrayal and adult atonement have made it a fixture of book clubs and classrooms alike.\n\nReaders stay for the emotional force of the thing: a story of guilt and atonement that actually costs its narrator something, an intimate portrait of Afghan culture across decades of upheaval, and a view from inside a country that Western fiction had rarely seen except through headlines.',
     plotSummary: [
       {
         heading: 'Two boys in Kabul',
@@ -131,7 +131,7 @@ export const deepDives6: Record<string, BookDeepDive> = {
       {
         heading: 'Exile and a new life in America',
         body:
-          'When the Soviet invasion comes, Amir and his father flee Afghanistan and build a new immigrant life in California, where Amir grows up, marries, and becomes a writer, while his father struggles to adjust to a diminished existence far from home.\n\nYears later, a telephone call from an old family friend, Rahim Khan, summons Amir back toward his past with the promise that there is "a way to be good again," and Amir learns a devastating secret, that Hassan was in fact his own half-brother.',
+          'When the Soviet invasion comes, Amir and his father flee Afghanistan and build a new immigrant life in California, where Amir grows up, marries, and becomes a writer, while his father struggles to adjust to a diminished existence far from home.\n\nYears later, a telephone call from an old family friend, Rahim Khan, summons Amir back toward his past with the promise that he can still set things right, and Amir learns a devastating secret, that Hassan was in fact his own half-brother.',
       },
       {
         heading: 'Return and atonement',
@@ -238,7 +238,7 @@ export const deepDives6: Record<string, BookDeepDive> = {
 
   'night': {
     whatMakesItFamous:
-      '*Night* is one of the most important and widely read works of Holocaust literature, a slim but devastating memoir of Elie Wiesel’s experience as a teenage boy in the Nazi concentration camps of Auschwitz and Buchenwald. It is taught in schools throughout the world as a foundational text of Holocaust education and as a primary act of witness against genocide and denial.\n\nIts fame rests on the unbearable power of its firsthand testimony, on the spare and restrained prose with which Wiesel records the unspeakable, and on the moral authority of its author, who devoted his life to bearing witness and who was awarded the Nobel Peace Prize for that work.',
+      '*Night* is one of the most important and widely read works of Holocaust literature, a slim but devastating memoir of Elie Wiesel’s experience as a teenage boy in the Nazi concentration camps of Auschwitz and Buchenwald. It is taught in schools throughout the world as a foundational text of Holocaust education and as a primary act of witness against genocide and denial.\n\nNo book of its size carries comparable weight. It is firsthand testimony set down in spare, restrained prose, and behind it stands the moral authority of a writer who gave the rest of his life to bearing witness and received the Nobel Peace Prize for that work.',
     plotSummary: [
       {
         heading: 'Warnings ignored in Sighet',
@@ -269,7 +269,7 @@ export const deepDives6: Record<string, BookDeepDive> = {
         name: "Eliezer's father (Shlomo)",
         role: 'Eliezer’s father, a respected member of the Sighet community',
         motivation:
-          'Shlomo is motivated by his concern for his son and by his struggle to survive alongside him.',
+          'Shlomo’s whole concern is his son, and his struggle is to stay alive beside him.',
         arc:
           'His gradual physical decline, and Eliezer’s anguished mixture of devotion and resentment as he cares for him, form the emotional center of the memoir until his death just before liberation.',
       },
@@ -347,7 +347,7 @@ export const deepDives6: Record<string, BookDeepDive> = {
 
   'a-raisin-in-the-sun': {
     whatMakesItFamous:
-      '*A Raisin in the Sun* is a landmark of American theater, the first play written by a Black woman to be produced on Broadway, where it opened in 1959 to great acclaim. Its honest portrait of a working-class Black family on Chicago’s South Side, and its dramatization of dreams, dignity, and the barriers of racial discrimination, made it a watershed moment in American drama and a perennial fixture of stage and classroom.\n\nIts fame rests on the richness of its characters, on the way it gave voice to Black American experience on the mainstream stage, and on its prophetic engagement with issues, including housing discrimination and the racial wealth gap, that remain urgent decades after Lorraine Hansberry wrote it.',
+      '*A Raisin in the Sun* is a landmark of American theater, the first play written by a Black woman to be produced on Broadway, where it opened in 1959 to great acclaim. Its honest portrait of a working-class Black family on Chicago’s South Side, and its dramatization of dreams, dignity, and the barriers of racial discrimination, made it a watershed moment in American drama and a perennial fixture of stage and classroom.\n\nThe play has lasted because its characters are too rich to date, because it brought Black American life to the mainstream stage on its own terms, and because the problems it names, housing discrimination and the racial wealth gap among them, never stopped being news.',
     plotSummary: [
       {
         heading: 'A family and a check',
@@ -378,9 +378,9 @@ export const deepDives6: Record<string, BookDeepDive> = {
         name: 'Lena (Mama) Younger',
         role: 'The family’s matriarch',
         motivation:
-          'Mama is motivated by her dream of a better home for her family and by her deep-rooted values of faith, pride, and love.',
+          'Mama wants a house with a yard for her family, and she holds to her deep-rooted values of faith, pride, and love.',
         arc:
-          'She serves as the family’s moral center, and her decision to entrust money and authority to Walter Lee gives him the chance to grow into his dignity.',
+          'She is the family’s moral center, and her decision to entrust money and authority to Walter Lee gives him the chance to grow into his dignity.',
       },
       {
         name: 'Beneatha Younger',
@@ -394,7 +394,7 @@ export const deepDives6: Record<string, BookDeepDive> = {
         name: 'Ruth Younger',
         role: 'Walter’s weary, pragmatic wife',
         motivation:
-          'Ruth is motivated by her desire to hold the family together and to secure a better life for her child.',
+          'Ruth works to hold the family together and to win a better life for her child.',
         arc:
           'Worn down by hardship and an unexpected pregnancy, she finds renewed hope in the prospect of the new house and in Walter’s eventual reclaiming of his dignity.',
       },
@@ -459,7 +459,7 @@ export const deepDives6: Record<string, BookDeepDive> = {
 
   'the-house-on-mango-street': {
     whatMakesItFamous:
-      '*The House on Mango Street* is one of the most widely taught works of Latina literature and a beloved modern coming-of-age classic, told in a series of short, poetic vignettes that have made it accessible and influential across grade levels from middle school through college. Its young narrator, Esperanza, and her dream of a house and a self of her own have spoken to millions of readers.\n\nIts fame rests on the lyrical beauty of Sandra Cisneros’s spare, image-rich prose, on its pioneering place in centering a Latina voice and the Chicago barrio in American literature, and on the way it gives universal coming-of-age themes a specific cultural texture.',
+      '*The House on Mango Street* is one of the most widely taught works of Latina literature and a beloved modern coming-of-age classic, told in a series of short, poetic vignettes that have made it accessible and influential across grade levels from middle school through college. Its young narrator, Esperanza, and her dream of a house and a self of her own have spoken to millions of readers.\n\nCisneros’s spare, image-rich prose sits closer to poetry than to conventional fiction, and the book earned its standing by putting a Latina voice and the Chicago barrio at the center of American literature while giving the universal business of growing up a local habitation and a name.',
     plotSummary: [
       {
         heading: 'A new house that is not the dream',
@@ -492,7 +492,7 @@ export const deepDives6: Record<string, BookDeepDive> = {
         motivation:
           'Sally seeks escape from her abusive father, and she pursues that escape through boys and an early marriage.',
         arc:
-          'Her story, in which she marries young only to be controlled by her husband, serves as a cautionary example of the confinement Esperanza is determined to avoid.',
+          'Her story, in which she marries young only to be controlled by her husband, becomes the cautionary tale of exactly the confinement Esperanza is determined to avoid.',
       },
       {
         name: 'Esperanza’s mother',
@@ -568,7 +568,7 @@ export const deepDives6: Record<string, BookDeepDive> = {
 
   'persepolis': {
     whatMakesItFamous:
-      '*Persepolis* is one of the most acclaimed and widely read graphic memoirs ever published, a work that helped to establish the graphic novel as a serious literary form and that gave readers around the world an intimate, human view of Iran during and after the 1979 Islamic Revolution. Its stark, expressive black-and-white artwork and its fearless young narrator have made it a classroom staple and an internationally recognized work, later adapted into an award-winning animated film.\n\nIts fame rests on the way Marjane Satrapi uses the comics form to render complex political history and tender personal memory with equal clarity, refusing to let the West reduce Iran to caricature and insisting on the ordinary humanity of Iranians living under an oppressive regime.',
+      '*Persepolis* is one of the most acclaimed and widely read graphic memoirs ever published, a work that helped to establish the graphic novel as a serious literary form and that gave readers around the world an intimate, human view of Iran during and after the 1979 Islamic Revolution. Its stark, expressive black-and-white artwork and its fearless young narrator have made it a classroom staple and an internationally recognized work, later adapted into an award-winning animated film.\n\nSatrapi’s particular achievement is to make the comics page hold political history and tender personal memory at once. She refuses to let the West reduce Iran to caricature, and the book insists, panel after panel, on the ordinary humanity of people living under an oppressive regime.',
     plotSummary: [
       {
         heading: 'A childhood amid revolution',
@@ -607,9 +607,9 @@ export const deepDives6: Record<string, BookDeepDive> = {
         name: "Marji's grandmother",
         role: 'Marji’s wise and forthright grandmother',
         motivation:
-          'The grandmother is motivated by a deep commitment to integrity and to remaining true to oneself.',
+          'Integrity above everything: the grandmother insists on remaining true to oneself, whatever the cost.',
         arc:
-          'She serves as Marji’s moral guide, offering the memoir’s central counsel that one should always stay true to oneself and that, while one can forgive, one should never forget.',
+          'She is Marji’s moral guide, offering the memoir’s central counsel that one should always stay true to oneself and that, while one can forgive, one should never forget.',
       },
     ],
     themeAnalysis: [
@@ -626,7 +626,7 @@ export const deepDives6: Record<string, BookDeepDive> = {
       {
         heading: 'Rebellion, voice, and the personal as political',
         body:
-          'From wearing forbidden Western sneakers to talking back to figures of authority, Marji’s small acts of defiance reflect the book’s insistence that personal expression is itself political under a repressive regime.\n\nSatrapi humanizes Iranians against Western stereotypes, showing ordinary people who resist, love, and survive, which serves as a deliberate corrective to one-dimensional portrayals of the Middle East.',
+          'From wearing forbidden Western sneakers to talking back to figures of authority, Marji’s small acts of defiance reflect the book’s insistence that personal expression is itself political under a repressive regime.\n\nSatrapi humanizes Iranians against Western stereotypes, showing ordinary people who resist, love, and survive — a deliberate corrective to one-dimensional portrayals of the Middle East.',
       },
     ],
     motifs: [
@@ -638,7 +638,7 @@ export const deepDives6: Record<string, BookDeepDive> = {
       {
         name: 'Black-and-white art',
         meaning:
-          'The stark black-and-white style itself functions as a motif, rendering both the moral starkness of the regime and the clarity of a child’s perception, while resisting easy sentimentality.',
+          'The stark black-and-white style is itself a motif, rendering both the moral starkness of the regime and the clarity of a child’s perception, while resisting easy sentimentality.',
       },
       {
         name: 'Cigarettes and Western goods',
@@ -677,7 +677,7 @@ export const deepDives6: Record<string, BookDeepDive> = {
 
   'the-joy-luck-club': {
     whatMakesItFamous:
-      '*The Joy Luck Club* was a landmark bestseller that brought Chinese American voices and the immigrant mother-daughter relationship into the mainstream of American literature, and it has remained a beloved and widely taught novel since its publication in 1989. Its interwoven structure, following four immigrant mothers and their American-born daughters, gave moving form to the experience of living between two cultures.\n\nIts fame rests on the emotional resonance of its mother-daughter stories, on its vivid movement between pre-revolutionary China and contemporary San Francisco, and on its pioneering place in opening American publishing and film, through its successful 1993 adaptation, to Asian American stories.',
+      '*The Joy Luck Club* was a landmark bestseller that brought Chinese American voices and the immigrant mother-daughter relationship into the mainstream of American literature, and it has remained a beloved and widely taught novel since its publication in 1989. Its interwoven structure, following four immigrant mothers and their American-born daughters, gave moving form to the experience of living between two cultures.\n\nThe mother-daughter stories struck a nerve that has never stopped humming. The novel moves with great vividness between pre-revolutionary China and contemporary San Francisco, and its successful 1993 film adaptation helped open American publishing and Hollywood to Asian American stories.',
     plotSummary: [
       {
         heading: 'The empty seat at the table',
@@ -794,7 +794,7 @@ export const deepDives6: Record<string, BookDeepDive> = {
 
   'fight-club': {
     whatMakesItFamous:
-      '*Fight Club* is a cult classic of contemporary fiction whose influence far outstrips its modest initial sales, thanks in large part to the iconic 1999 film adaptation, and it has become a defining text about masculinity, consumerism, and disaffection at the turn of the twenty-first century. Its rules ("the first rule of Fight Club is: you do not talk about Fight Club"), its twist, and its anti-consumerist creed have all permeated popular culture.\n\nIts fame rests on the savage energy of Chuck Palahniuk’s prose, on the shocking psychological revelation at its center, and on its provocative, and frequently misread, diagnosis of a generation of alienated men, which has kept it a subject of debate ever since.',
+      '*Fight Club* is a cult classic of contemporary fiction whose influence far outstrips its modest initial sales, thanks in large part to the iconic 1999 film adaptation, and it has become a defining text about masculinity, consumerism, and disaffection at the turn of the twenty-first century. Its rules ("the first rule of Fight Club is: you do not talk about Fight Club"), its twist, and its anti-consumerist creed have all permeated popular culture.\n\nPalahniuk’s prose has a savage energy that made the book travel, and the psychological revelation at its center still lands hard on first reading. Its diagnosis of a generation of alienated men, quoted as often as it is misread, has kept the novel argued over ever since.',
     plotSummary: [
       {
         heading: 'An insomniac’s empty life',
@@ -825,7 +825,7 @@ export const deepDives6: Record<string, BookDeepDive> = {
         name: 'Tyler Durden',
         role: 'The charismatic anarchist who is revealed to be the narrator’s alter ego',
         motivation:
-          'Tyler is driven by a desire to tear down consumer society and conventional masculinity and to liberate men through destruction.',
+          'Tyler wants to tear down consumer society and conventional masculinity and to liberate men through destruction.',
         arc:
           'As the embodiment of the narrator’s repressed desires for freedom, rebellion, and power, he grows more dominant and dangerous until the narrator confronts and tries to extinguish him.',
       },
@@ -833,9 +833,9 @@ export const deepDives6: Record<string, BookDeepDive> = {
         name: 'Marla Singer',
         role: 'A fellow support-group "tourist" and the narrator’s love interest',
         motivation:
-          'Marla is motivated by her own nihilism and damage, and, beneath that, by a need for genuine connection.',
+          'Nihilism and damage drive Marla on the surface; underneath them is a need for genuine connection.',
         arc:
-          'She disrupts the narrator’s routines and becomes entangled with both of his selves, ultimately serving as a tether to reality and to the possibility of human connection.',
+          'She disrupts the narrator’s routines and becomes entangled with both of his selves, and she is finally his one tether to reality and to the possibility of human connection.',
       },
     ],
     themeAnalysis: [
@@ -903,7 +903,7 @@ export const deepDives6: Record<string, BookDeepDive> = {
 
   'the-alchemist': {
     whatMakesItFamous:
-      '*The Alchemist* is one of the best-selling books of all time, translated into more languages than almost any other modern novel, and it has become a global touchstone of inspirational and philosophical fiction. Its simple fable of a shepherd boy following his dream, and its much-quoted refrain that "when you want something, all the universe conspires in helping you to achieve it," have made it a fixture of self-help culture and a book passed eagerly from reader to reader.\n\nIts fame rests on the universal appeal of its parable about following one’s "Personal Legend," on the accessible simplicity of its allegorical style, and on the way it has resonated with millions of readers searching for purpose, even as critics have debated whether its wisdom is profound or merely comforting.',
+      '*The Alchemist* is one of the best-selling books of all time, translated into more languages than almost any other modern novel, and it has become a global touchstone of inspirational and philosophical fiction. Its simple fable of a shepherd boy following his dream, and its much-quoted refrain about the whole universe conspiring on behalf of the dreamer, have made it a fixture of self-help culture and a book passed eagerly from reader to reader.\n\nThe parable of the "Personal Legend" travels across cultures the way few modern stories do. Its allegorical simplicity asks nothing of the reader but attention, and millions of people searching for purpose have answered, even as critics go on debating whether the book’s wisdom is profound or merely comforting.',
     plotSummary: [
       {
         heading: 'A recurring dream',
@@ -918,7 +918,7 @@ export const deepDives6: Record<string, BookDeepDive> = {
       {
         heading: 'The treasure at home',
         body:
-          'Santiago finally reaches the pyramids, only to discover, through an encounter with strangers, that the treasure he sought was in fact buried back home in Spain, beneath the very tree where he first had the dream.\n\nThe fable closes with the revelation that the true reward lay in the transformative journey itself, and that the treasure had been waiting where he began all along, visible to him only because of everything he had learned along the way.',
+          'Santiago finally reaches the pyramids, only to discover, through an encounter with strangers, that the treasure he sought was in fact buried back home in Spain, beneath the very tree where he first had the dream.\n\nThe fable closes with the revelation that the true reward lay in the journey that remade him, and that the treasure had been waiting where he began all along, visible to him only because of everything he had learned along the way.',
       },
     ],
     characters: [
@@ -934,7 +934,7 @@ export const deepDives6: Record<string, BookDeepDive> = {
         name: 'Melchizedek',
         role: 'The mysterious old king of Salem',
         motivation:
-          'Melchizedek is motivated by a desire to set Santiago on the path of his Personal Legend.',
+          'Melchizedek appears for a single purpose, to set Santiago on the path of his Personal Legend.',
         arc:
           'He appears near the start of the novel to introduce its central ideas and to give Santiago the encouragement and the symbols he needs to begin his journey.',
       },
@@ -944,7 +944,7 @@ export const deepDives6: Record<string, BookDeepDive> = {
         motivation:
           'The Alchemist seeks to guide Santiago toward an understanding of the Soul of the World and toward trust in his own heart.',
         arc:
-          'He serves as Santiago’s final and most important teacher, deepening the boy’s spiritual understanding as they cross the desert together.',
+          'Santiago’s final and most important teacher, he deepens the boy’s spiritual understanding as they cross the desert together.',
       },
       {
         name: 'Fatima',
@@ -991,7 +991,7 @@ export const deepDives6: Record<string, BookDeepDive> = {
       {
         name: 'Alchemy',
         meaning:
-          'The art of alchemy, the transformation of base metal into gold, serves as a metaphor for the spiritual transformation of the self that Santiago undergoes.',
+          'The art of alchemy, the transformation of base metal into gold, is the novel’s governing metaphor for the spiritual transformation of the self that Santiago undergoes.',
       },
     ],
     style: [
@@ -1015,6 +1015,6 @@ export const deepDives6: Record<string, BookDeepDive> = {
       { prompt: 'Examine alchemy as a metaphor for personal and spiritual transformation in the novel.', type: 'essay' },
     ],
     aboutAuthor:
-      'Paulo Coelho (born 1947) is a Brazilian novelist and one of the most widely read authors in the world. Before becoming a writer he worked as a songwriter and a journalist, and as a young man he was confined more than once to psychiatric institutions and later imprisoned during Brazil’s military dictatorship, experiences that fed his lifelong search for meaning. A transformative pilgrimage along the Camino de Santiago in Spain deeply influenced his spiritual outlook and his fiction.\n\nHe wrote *The Alchemist*, published in 1988, in only a few weeks, and although it sold poorly at first, it gradually became a worldwide phenomenon and one of the best-selling books in history, translated into dozens of languages. Coelho has continued to write fiction exploring spirituality, dreams, and personal destiny, and *The Alchemist* in particular has made him a central figure in the modern literature of inspiration and self-discovery.',
+      'Paulo Coelho (born 1947) is a Brazilian novelist and one of the most widely read authors in the world. Before becoming a writer he worked as a songwriter and a journalist, and as a young man he was confined more than once to psychiatric institutions and later imprisoned during Brazil’s military dictatorship, experiences that fed his lifelong search for meaning. A pilgrimage along the Camino de Santiago in Spain changed the course of his life and deeply influenced his spiritual outlook and his fiction.\n\nHe wrote *The Alchemist*, published in 1988, in only a few weeks, and although it sold poorly at first, it gradually became a worldwide phenomenon and one of the best-selling books in history, translated into dozens of languages. Coelho has continued to write fiction exploring spirituality, dreams, and personal destiny, and *The Alchemist* in particular has made him a central figure in the modern literature of inspiration and self-discovery.',
   },
 };

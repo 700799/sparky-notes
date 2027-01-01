@@ -4,7 +4,7 @@ import type { BookDeepDive } from './types';
 export const deepDives12: Record<string, BookDeepDive> = {
   'the-hunger-games': {
     whatMakesItFamous:
-      '*The Hunger Games* detonated in 2008 and reorganized publishing around it, selling tens of millions of copies, topping bestseller lists for years, and launching the film franchise that made Jennifer Lawrence a star. It turned dystopia into the dominant mode of young-adult fiction for a decade, and its vocabulary — tributes, districts, the Capitol, “the odds be ever in your favor” — entered the language so completely that real protest movements, notably in Thailand and across the 2020s, adopted its three-finger salute as a symbol of resistance to authoritarian rule.\n\nIts durability comes from the respectability of its violence: this is a book about children killing children that parents, teachers, and critics embraced, because Collins aims every arrow at the audience rather than the arena. The novel is a machine for making readers complicit — you, too, are watching children fight for entertainment — and that discomfort is precisely why it stays assigned, discussed, and re-adapted while its imitators have faded.',
+      '*The Hunger Games* detonated in 2008 and reorganized publishing around it, selling tens of millions of copies, topping bestseller lists for years, and launching the film franchise that made Jennifer Lawrence a star. It turned dystopia into the dominant mode of young-adult fiction for a decade, and its vocabulary — tributes, districts, the Capitol, “the odds be ever in your favor” — entered the language so completely that real protest movements, notably in Thailand and across the 2020s, adopted its three-finger salute as a symbol of resistance to authoritarian rule.\n\nIts durability comes from the respectability of its violence: this is a book about children killing children that parents, teachers, and critics embraced, because Collins aims every arrow at the audience rather than the arena. The novel is a machine for making readers complicit — you, too, are watching children fight for entertainment — and that discomfort is why it stays assigned, discussed, and re-adapted while its imitators have faded.',
     plotSummary: [
       {
         heading: 'The reaping and the volunteer',
@@ -56,17 +56,17 @@ export const deepDives12: Record<string, BookDeepDive> = {
       {
         heading: 'Spectacle as social control',
         body:
-          'The Games are not merely punishment but programming, in both senses: a yearly demonstration that the Capitol owns the districts’ children, packaged as the nation’s biggest entertainment event. Collins shows control operating through cameras rather than guns wherever possible, and the novel’s chilliest scenes are not deaths but production meetings — interviews, costumes, edited recaps — where atrocity is formatted for broadcast.\n\nThe theme asks readers to locate themselves honestly in the apparatus, since the book’s audience and the Capitol’s audience are watching the same show.',
+          'The Games are programming in both senses: a yearly demonstration that the Capitol owns the districts’ children, packaged as the nation’s biggest entertainment event. Collins shows control operating through cameras rather than guns wherever possible, and the novel’s chilliest scenes are not deaths but production meetings — interviews, costumes, edited recaps — where atrocity is formatted for broadcast.\n\nReaders are asked to locate themselves honestly in the apparatus: the book’s audience and the Capitol’s audience are watching the same show.',
       },
       {
         heading: 'Survival versus humanity',
         body:
-          'The arena is engineered to reduce children to weapons, and the novel measures each character by what they refuse to become: Peeta declares he will die as himself, Katniss kills only defensively, and the flowers over Rue insist on grief in a format built to erase it. Collins keeps the moral arithmetic uncomfortable — Katniss’s survival depends on deaths she did not cause but benefits from — so that innocence is never an available position.\n\nThe theme’s power is its refusal of easy heroism: staying human in the Games costs exactly as much as it would anywhere else.',
+          'The arena is engineered to reduce children to weapons, and the novel measures each character by what they refuse to become: Peeta declares he will die as himself, Katniss kills only defensively, and the flowers over Rue insist on grief in a format built to erase it. Collins keeps the moral arithmetic uncomfortable — Katniss’s survival depends on deaths she did not cause but benefits from — so that innocence is never an available position.\n\nWhat gives the idea its force is the refusal of easy heroism: staying human in the Games costs what it costs anywhere else.',
       },
       {
         heading: 'Hunger, class, and the body',
         body:
-          'Food maps the novel’s politics with brutal economy — tesserae trade a child’s extra lottery entries for grain, District 12 starves while the Capitol vomits to keep eating, and the bread of each district is a dialect of deprivation. Katniss’s body, trained by hunger into a hunter’s instrument, is then waxed, styled, and costumed into a consumable image, the same extraction performed at a different altitude.\n\nThe theme grounds the dystopia in material reality: before it is a story about television, it is a story about who eats.',
+          'Food maps the novel’s politics with brutal economy — tesserae trade a child’s extra lottery entries for grain, District 12 starves while the Capitol vomits to keep eating, and the bread of each district is a dialect of deprivation. Katniss’s body, trained by hunger into a hunter’s instrument, is then waxed, styled, and costumed into a consumable image, the same extraction performed at a different altitude.\n\nAll of it grounds the dystopia in material reality: before this is a story about television, it is a story about who eats.',
       },
     ],
     motifs: [
@@ -193,17 +193,17 @@ export const deepDives12: Record<string, BookDeepDive> = {
       {
         heading: 'The pleasure of obedience',
         body:
-          'The novel’s central discovery is that conformity is not imposed on the students but welcomed by them: the drills feel like varsity athletics, the equality of rules relieves social anxiety, and even homework improves. Strasser locates fascism’s engine in comfort rather than cruelty, which is what makes the book genuinely frightening — the students’ five-day descent begins with entirely positive feelings.\n\nThe theme dismantles the reader’s favorite defense, since everyone believes they would resist misery, but The Wave never offers misery until it is too late to resist.',
+          'The novel’s central discovery is that conformity is not imposed on the students but welcomed by them: the drills feel like varsity athletics, the equality of rules relieves social anxiety, and even homework improves. Strasser locates fascism’s engine in comfort rather than cruelty, which is what makes the book genuinely frightening — the students’ five-day descent begins with entirely positive feelings.\n\nThat is what dismantles the reader’s favorite defense: everyone believes they would resist misery, and The Wave never offers misery until it is too late to resist.',
       },
       {
         heading: 'How movements punish questions',
         body:
-          'The Wave’s first casualty is inquiry: within days, asking why is reframed as disloyalty, and the school paper — the institution built for questions — becomes the movement’s designated enemy. The novel tracks the escalation from social pressure to threats to violence with documentary plainness, showing each step as a small, deniable increment.\n\nLaurie’s arc argues that the free press and the lone dissenter are not luxuries but early-warning systems, and that both get expensive exactly when they are most needed.',
+          'The Wave’s first casualty is inquiry: within days, asking why is reframed as disloyalty, and the school paper — the institution built for questions — becomes the movement’s designated enemy. The novel tracks the escalation from social pressure to threats to violence with documentary plainness, showing each step as a small, deniable increment.\n\nLaurie’s arc argues that the free press and the lone dissenter are early-warning systems rather than luxuries, and that both get expensive at exactly the moment they are most needed.',
       },
       {
         heading: 'Experiments escape their designers',
         body:
-          'Ross plans a one-day demonstration and loses control of it by the second afternoon, and the book is as much about his failure as his students’: the teacher enjoys command, rationalizes each escalation as pedagogy, and needs his own wife to name what he has become. The theme generalizes beyond classrooms — systems built to prove a point about power become power — and it gives the novel its adult readership.\n\nThe real Ron Jones reported the same loss of control in 1967, which is why the story refuses to stay safely fictional.',
+          'Ross plans a one-day demonstration and loses control of it by the second afternoon, and the book is as much about his failure as his students’: the teacher enjoys command, rationalizes each escalation as pedagogy, and needs his own wife to name what he has become. None of this stays in the classroom: systems built to prove a point about power become power, which is what gives the novel its adult readership.\n\nThe real Ron Jones reported the same loss of control in 1967, which is why the story refuses to stay safely fictional.',
       },
     ],
     motifs: [
@@ -316,7 +316,7 @@ export const deepDives12: Record<string, BookDeepDive> = {
         role: 'The old-guard master who chooses them both',
         motivation:
           'Faraday believes the scythehood must be held only by those who despise it, and he teaches killing as a moral discipline surrounded by study, ritual, and grief.',
-        arc: 'His faked self-gleaning, meant to free his apprentices, instead exposes them to the order’s worst — the novel’s quiet lesson that individual integrity cannot substitute for institutional reform.',
+        arc: 'His faked self-gleaning, meant to free his apprentices, instead exposes them to the order’s worst — the novel’s hard lesson that individual integrity cannot substitute for institutional reform.',
       },
       {
         name: 'Scythe Goddard',
@@ -362,7 +362,7 @@ export const deepDives12: Record<string, BookDeepDive> = {
       {
         name: 'Fire',
         meaning:
-          'In a world where every death is reversible, fire is the exception that makes killing permanent — which is why Rowan’s burnings, of Goddard and later of corrupt scythes, read as the return of true death into utopia.',
+          'Every death in this world is reversible except one: fire makes killing permanent, which is why Rowan’s burnings — Goddard first, corrupt scythes later — read as the return of true death into utopia.',
       },
     ],
     style: [
@@ -467,12 +467,12 @@ export const deepDives12: Record<string, BookDeepDive> = {
       {
         heading: 'Gender as law, clothing as fate',
         body:
-          'The novel’s engine is the brute fact that Parvana’s entire legal existence changes with a haircut: the same child, in pants, may walk, work, and speak. Ellis uses the disguise to expose gender rules as arbitrary and enforced rather than natural, and the reader feels the regime’s architecture precisely because a twelve-year-old can pass through its walls by costume.\n\nThe theme cuts both ways, since every freedom Kaseem enjoys indicts the condition of every woman who cannot dress her way out.',
+          'The novel’s engine is the brute fact that Parvana’s entire legal existence changes with a haircut: the same child, in pants, may walk, work, and speak. Ellis uses the disguise to expose gender rules as arbitrary and enforced rather than natural, and the reader feels the regime’s architecture because a twelve-year-old can pass through its walls by costume.\n\nThe insight cuts both ways: every freedom Kaseem enjoys indicts the condition of every woman who cannot dress her way out.',
       },
       {
         heading: 'Literacy as power',
         body:
-          'Parvana’s market trade — reading other people’s letters — makes the book’s argument wordlessly: the regime that closed the schools has manufactured a nation that must pay a child to know what its own mail says. Her father’s stories, her mother’s buried journalism, and the secret magazine extend the case, presenting reading and writing as the tools tyranny must confiscate first.\n\nThe theme explains the novel’s global classroom life, since every student reading it is holding the exact weapon Parvana smuggles.',
+          'Parvana’s market trade — reading other people’s letters — makes the book’s argument wordlessly: the regime that closed the schools has manufactured a nation that must pay a child to know what its own mail says. Her father’s stories, her mother’s buried journalism, and the secret magazine extend the case, presenting reading and writing as the tools tyranny must confiscate first.\n\nHence the novel’s global classroom life: every student reading it is holding the weapon Parvana smuggles.',
       },
       {
         heading: 'Survival without rescue',
@@ -511,7 +511,7 @@ export const deepDives12: Record<string, BookDeepDive> = {
       {
         heading: 'The child’s-eye aperture',
         body:
-          'The narration stays locked to Parvana’s understanding, so politics arrive as their household consequences: a decree is experienced as an empty dinner, a front line as a missing family. The device universalizes without flattening — readers anywhere can enter through chores, sibling quarrels, and fear of soldiers — and it is why the book crosses borders so easily.',
+          'The narration stays locked to Parvana’s understanding, so politics arrive as their household consequences: a decree is experienced as an empty dinner, a front line as a missing family. The aperture universalizes without flattening — readers anywhere can enter through chores, sibling quarrels, and fear of soldiers — and it is why the book crosses borders so easily.',
       },
     ],
     studyQuestions: [
@@ -567,7 +567,7 @@ export const deepDives12: Record<string, BookDeepDive> = {
       {
         heading: 'The year completed',
         body:
-          'The book’s climax is deliberately gentle, a accumulation rather than a catastrophe: through storms, mishaps, and one season’s worth of doubt, Kiki’s service becomes part of how Koriko works, and the town that once stared now waves up at her. The turning point is internal — the evening she realizes the town has not changed, she has, and that belonging was never going to be granted, only built delivery by delivery.\n\nWhen the year ends, Kiki flies home for a visit as the custom allows, a working witch with a town of her own, and chooses freely what was once an obligation: she returns to Koriko, because the place where you are needed has become the place you are from. The sequels extend the life she has founded, but the first novel closes complete, a year-long apprenticeship in adulthood passed.',
+          'The book’s climax is deliberately gentle, an accumulation rather than a catastrophe: through storms, mishaps, and one season’s worth of doubt, Kiki’s service becomes part of how Koriko works, and the town that once stared now waves up at her. The turning point is internal — the evening she realizes the town has not changed, she has, and that belonging would never be granted; it would have to be built, delivery by delivery.\n\nWhen the year ends, Kiki flies home for a visit as the custom allows, a working witch with a town of her own, and chooses freely what was once an obligation: she returns to Koriko, because the place where you are needed has become the place you are from. The sequels extend the life she has founded, but the first novel closes complete, a year-long apprenticeship in adulthood passed.',
       },
     ],
     characters: [
@@ -590,7 +590,7 @@ export const deepDives12: Record<string, BookDeepDive> = {
         role: 'The baker who gives Kiki her start',
         motivation:
           'Osono operates on straightforward generosity and shrewd practicality, lending the strange new girl a room, a phone, and legitimacy because help is what neighbors are.',
-        arc: 'She becomes the first brick of Kiki’s belonging, modeling the book’s quiet thesis that communities are made by individual people deciding to be kind first.',
+        arc: 'She becomes the first brick of Kiki’s belonging, modeling the book’s working thesis that communities are made by individual people deciding to be kind first.',
       },
       {
         name: 'Tombo',
@@ -609,12 +609,12 @@ export const deepDives12: Record<string, BookDeepDive> = {
       {
         heading: 'One talent, fully spent',
         body:
-          'Kiki’s single spell poses the book’s central question — is one small gift enough? — and answers it by redefining the gift: flying matters because of what she carries, for whom, and how reliably. The theme pushes against prodigy culture, proposing that usefulness, consistency, and warmth convert a modest talent into a vocation.\n\nHer mother’s fading herbal craft deepens the idea, since magic in this world dwindles generation by generation, making the full use of what remains a kind of piety.',
+          'Kiki’s single spell poses the book’s central question — is one small gift enough? — and answers it by redefining the gift: flying matters because of what she carries, for whom, and how reliably. It is an argument against prodigy culture: usefulness, consistency, and warmth can convert a modest talent into a vocation.\n\nHer mother’s fading herbal craft deepens the idea, since magic in this world dwindles generation by generation, making the full use of what remains a kind of piety.',
       },
       {
         heading: 'The stranger becoming a neighbor',
         body:
-          'Koriko’s initial wariness of a witch is prejudice at its mildest and most realistic — not hatred but unfamiliarity — and the novel studies how it dissolves: through service, visibility, and time, never through argument. Kiki, visibly different in her black dress, wins no debates; she delivers packages until the different becomes the familiar.\n\nThe theme gives the gentle book its social edge, a child’s-eye model of how outsiders and communities actually metabolize each other.',
+          'Koriko’s initial wariness of a witch is prejudice at its mildest and most realistic — unfamiliarity rather than hatred — and the novel studies how it dissolves: through service, visibility, and time, never through argument. Kiki, visibly different in her black dress, wins no debates; she delivers packages until the different becomes the familiar.\n\nThis is the gentle book’s social edge — a child’s-eye model of how outsiders and communities actually metabolize each other.',
       },
     ],
     motifs: [
@@ -631,7 +631,7 @@ export const deepDives12: Record<string, BookDeepDive> = {
       {
         name: 'The black dress',
         meaning:
-          'The witch’s uniform marks Kiki as different in a town of colors; wearing it proudly is the novel’s quiet lesson in carrying an identity rather than hiding it.',
+          'The witch’s uniform marks Kiki as different in a town of colors; wearing it proudly is a small education in carrying an identity rather than hiding it.',
       },
       {
         name: 'The full moon',
@@ -704,7 +704,7 @@ export const deepDives12: Record<string, BookDeepDive> = {
       {
         heading: 'Three balls and one refusal',
         body:
-          'When Char, returned from a year abroad and openly in love, nears a proposal, Ella confronts the dilemma that gives the novel its force: a wife who must obey any order is not a bride but a weapon aimed at the crown — anyone commanding her could make her poison a king. She refuses him by letter in another’s name, breaking both their hearts to protect him, and attends his homecoming balls masked, unable to stay away.\n\nUnmasked by Hattie at the third ball, ordered by her stepfamily to refuse him, and then begged by Char himself — “Marry me, Ella” — she is caught between an order she must obey and a catastrophe she must prevent, and the curse meets a will finally stronger than it is. Her shattering “No! I won’t marry you. No one can force me!” breaks the spell that no fairy would lift, and the novel ends with the order reversed into choice: free at last to decide, she says yes, signing herself, in the book’s final joke, Ella of Frell, “unenchanted.”',
+          'When Char, returned from a year abroad and openly in love, nears a proposal, Ella confronts the dilemma that gives the novel its force: a wife who must obey any order is a standing weapon aimed at the crown, since anyone commanding her could make her poison a king. She refuses him by letter in another’s name, breaking both their hearts to protect him, and attends his homecoming balls masked, unable to stay away.\n\nUnmasked by Hattie at the third ball, ordered by her stepfamily to refuse him, and then begged by Char himself — “Marry me, Ella” — she is caught between an order she must obey and a catastrophe she must prevent, and the curse meets a will that has finally outgrown it. Her shattering “No! I won’t marry you. No one can force me!” breaks the spell that no fairy would lift, and the novel ends with the order reversed into choice: free at last to decide, she says yes, signing herself, in the book’s final joke, Ella of Frell, “unenchanted.”',
       },
     ],
     characters: [
@@ -751,7 +751,7 @@ export const deepDives12: Record<string, BookDeepDive> = {
       {
         heading: 'Rewriting the inherited story',
         body:
-          'The novel is a critique of Cinderella conducted from inside Cinderella, supplying the missing explanation for the heroine’s servitude and then refusing the tale’s passive rescue: no godmother transforms Ella’s fate, and the slipper scene arrives after she has already saved herself. The theme extends to Lucinda’s “gifts,” the wishes and blessings of fairy tales exposed as impositions nobody consented to.\n\nLevine keeps the furniture — pumpkin, ball, slipper — precisely so the reader can watch the meaning change, which is the whole art of retelling.',
+          'The novel is a critique of Cinderella conducted from inside Cinderella, supplying the missing explanation for the heroine’s servitude and then refusing the tale’s passive rescue: no godmother transforms Ella’s fate, and the slipper scene arrives after she has already saved herself. The critique extends to Lucinda’s “gifts,” the wishes and blessings of fairy tales exposed as impositions nobody consented to.\n\nLevine keeps the furniture — pumpkin, ball, slipper — so the reader can watch the meaning change, which is the whole art of retelling.',
       },
     ],
     motifs: [
@@ -785,7 +785,7 @@ export const deepDives12: Record<string, BookDeepDive> = {
       {
         heading: 'World-building by language',
         body:
-          'Kyrria is built less through maps than through invented tongues — gnomish phrases, Ayorthaian songs, ogrish purring — each rendered with real linguistic texture. The device embeds the novel’s theme in its craft, since Ella’s fluency is her freedom, and it gives the fairy-tale kingdom an unusually concrete, lived-in intelligence.',
+          'Kyrria is built less through maps than through invented tongues — gnomish phrases, Ayorthaian songs, ogrish purring — each rendered with real linguistic texture. Craft and theme lock together here — Ella’s fluency is her freedom — and the invented tongues give the fairy-tale kingdom an unusually concrete, lived-in intelligence.',
       },
     ],
     studyQuestions: [
@@ -878,7 +878,7 @@ export const deepDives12: Record<string, BookDeepDive> = {
       {
         heading: 'Problems defeat despair one at a time',
         body:
-          'The novel’s philosophy is procedural: Watney survives by refusing the aggregate — four years, no food, no radio — and engaging only the next solvable problem. Weir dramatizes rationality as an emotional discipline, in which arithmetic is what hope looks like when it has work to do.\n\nThe theme is why the book escaped its genre into graduation speeches and resilience curricula, offering a practical stance toward overwhelm that needs no rocket to apply.',
+          'The novel’s philosophy is procedural: Watney survives by refusing the aggregate — four years, no food, no radio — and engaging only the next solvable problem. Weir dramatizes rationality as an emotional discipline, in which arithmetic is what hope looks like when it has work to do.\n\nThis is how the book escaped its genre into graduation speeches and resilience curricula: it offers a practical stance toward overwhelm that needs no rocket to apply.',
       },
       {
         heading: 'The value of one life',
@@ -888,7 +888,7 @@ export const deepDives12: Record<string, BookDeepDive> = {
       {
         heading: 'Science as a way of speaking',
         body:
-          'Knowledge in the novel is conversation — with the dead probe, with mission control through hexadecimal signboards, with Mars itself through instruments — and every survival trick is also an act of communication re-established. The book celebrates not genius but method: measure, test, log, revise, and narrate, since the logs themselves are Watney speaking to a future that may only meet him as data.\n\nThe theme makes the novel a love letter to the scientific habit of mind, which is exactly how classrooms use it.',
+          'Knowledge in the novel is conversation — with the dead probe, with mission control through hexadecimal signboards, with Mars itself through instruments — and every survival trick is also an act of communication re-established. The book celebrates not genius but method: measure, test, log, revise, and narrate, since the logs themselves are Watney speaking to a future that may only meet him as data.\n\nTaken whole, the novel is a love letter to the scientific habit of mind, which is how classrooms use it.',
       },
     ],
     motifs: [
@@ -922,7 +922,7 @@ export const deepDives12: Record<string, BookDeepDive> = {
       {
         heading: 'Rigor played for keeps and for laughs',
         body:
-          'Weir famously worked the orbital mechanics, chemistry, and botany for real — his serial audience of engineers corrected him chapter by chapter — and grants himself only the opening storm as physics license. The comedy is load-bearing rather than decorative: the jokes are how the novel renders psychological survival, making it that rarity, a technically rigorous book whose pages turn on charm.',
+          'Weir famously worked the orbital mechanics, chemistry, and botany for real — his serial audience of engineers corrected him chapter by chapter — and grants himself only the opening storm as physics license. The comedy is load-bearing: the jokes are how the novel renders psychological survival, making it that rarity, a technically rigorous book whose pages turn on charm.',
       },
     ],
     studyQuestions: [
@@ -987,7 +987,7 @@ export const deepDives12: Record<string, BookDeepDive> = {
         role: 'The second sister, writer and engine of the novel',
         motivation:
           'Jo wants greatness — fame, money earned by her own pen, and a life wider than any parlor — and she wants her family never to change, two hungers the novel sets honestly at war.',
-        arc: 'She masters the temper that nearly cost Amy’s life, refuses the marriage that would have made her ornamental, and converts grief for Beth into authentic art, ending not tamed but translated — ambition rehoused in a school, a partnership, and a pen she finally respects.',
+        arc: 'She masters the temper that nearly cost Amy’s life, refuses the marriage that would have made her ornamental, and converts grief for Beth into authentic art, ending translated rather than tamed — ambition rehoused in a school, a partnership, and a pen she finally respects.',
       },
       {
         name: 'Meg March',
@@ -1022,7 +1022,7 @@ export const deepDives12: Record<string, BookDeepDive> = {
       {
         heading: 'Ambition and the price of a woman’s art',
         body:
-          'Jo’s career is the novel’s central experiment: writing for money, writing trash profitably, writing truth unprofitably, and finally writing from grief into art. Alcott — who lived the same ladder — refuses both punishments and fairy tales, showing ambition as labor with tradeoffs rather than a sin or a magic.\n\nThe theme is why the book reads as current in 2026: the negotiation between creative ambition, money, and love has changed its costumes, not its terms.',
+          'Jo’s career is the novel’s central experiment: writing for money, writing trash profitably, writing truth unprofitably, and finally writing from grief into art. Alcott — who lived the same ladder — refuses both punishments and fairy tales, showing ambition as labor with tradeoffs rather than a sin or a magic.\n\nThis is why the book reads as current in 2026: the negotiation between creative ambition, money, and love has changed its costumes, not its terms.',
       },
       {
         heading: 'Character as daily practice',

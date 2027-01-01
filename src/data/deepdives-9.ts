@@ -34,7 +34,7 @@ export const deepDives9: Record<string, BookDeepDive> = {
         name: 'The Lion',
         role: 'The embodiment of power and kingship',
         motivation:
-          'The lion acts as strength itself, taking what he pleases, which the other animals must survive by caution or cleverness.',
+          'The lion is strength itself, taking what he pleases, which the other animals must survive by caution or cleverness.',
         arc: 'He is by turns tyrant and beneficiary of mercy, and the fable of the mouse who frees him shows even absolute power depending, in the end, on the small and overlooked.',
       },
       {
@@ -117,7 +117,7 @@ export const deepDives9: Record<string, BookDeepDive> = {
 
   siddhartha: {
     whatMakesItFamous:
-      '*Siddhartha* is the most widely read Western novel about Eastern enlightenment, a slim parable that has served for a century as millions of readers’ first encounter with Buddhist and Hindu thought. Written by the German novelist Hermann Hesse, who later won the Nobel Prize in Literature, it found its greatest audience decades after publication, when the 1960s counterculture adopted it as a sacred text of the spiritual search, and it has remained a rite-of-passage book for seekers and students ever since.\n\nIts fame rests on the purity of its central idea, that wisdom cannot be taught but only lived, and on the serene, almost scriptural beauty of its prose. It is that rare philosophical novel that can be read in an afternoon and thought about for a lifetime, which is precisely why it keeps appearing in backpacks, dorm rooms, and classrooms a hundred years on.',
+      '*Siddhartha* is the most widely read Western novel about Eastern enlightenment, a slim parable that for a century has been millions of readers’ first encounter with Buddhist and Hindu thought. Written by the German novelist Hermann Hesse, who later won the Nobel Prize in Literature, it found its greatest audience decades after publication, when the 1960s counterculture adopted it as a sacred text of the spiritual search, and it has remained a rite-of-passage book for seekers and students ever since.\n\nThe central idea could not be purer, that wisdom cannot be taught but only lived, and the prose carries it in a serene, almost scriptural register. It is that rare philosophical novel that can be read in an afternoon and thought about for a lifetime, which is precisely why it keeps appearing in backpacks, dorm rooms, and classrooms a hundred years on.',
     plotSummary: [
       {
         heading: 'The seeker leaves home',
@@ -343,7 +343,7 @@ export const deepDives9: Record<string, BookDeepDive> = {
 
   'the-tao-of-pooh': {
     whatMakesItFamous:
-      '*The Tao of Pooh* pulled off one of the unlikeliest tricks in publishing, explaining an ancient Chinese philosophy through a teddy bear so successfully that it spent 49 weeks on the New York Times bestseller list and became, for the English-speaking world, the standard first book on Taoism. Four decades later it is still assigned in world religion and philosophy courses as the friendliest available doorway into Eastern thought.\n\nIts fame rests on a single inspired perception, that A. A. Milne’s Winnie-the-Pooh, calm, unhurried, and effortlessly effective, is a nearly perfect picture of the Taoist sage, while his cleverer and busier friends illustrate everything Taoism warns against. The book made "the Uncarved Block" and "effortless action" household ideas, and its gentle satire of the always-rushing modern person has only grown sharper with time.',
+      '*The Tao of Pooh* pulled off one of the unlikeliest tricks in publishing, explaining an ancient Chinese philosophy through a teddy bear so successfully that it spent 49 weeks on the New York Times bestseller list and became, for the English-speaking world, the standard first book on Taoism. Four decades later it is still assigned in world religion and philosophy courses as the friendliest available doorway into Eastern thought.\n\nOne inspired perception carries the whole book: A. A. Milne’s Winnie-the-Pooh, calm, unhurried, and effortlessly effective, is a nearly perfect picture of the Taoist sage, while his cleverer and busier friends illustrate everything Taoism warns against. The book made "the Uncarved Block" and "effortless action" household ideas, and its gentle satire of the always-rushing modern person has only grown sharper with time.',
     plotSummary: [
       {
         heading: 'The argument and the cast',
@@ -374,7 +374,7 @@ export const deepDives9: Record<string, BookDeepDive> = {
         role: 'Knowledge for its own sake',
         motivation:
           'Owl wants to appear learned, spelling impressively and explaining at length, whatever the actual problem may be.',
-        arc: 'He serves as Hoff’s figure for scholarship that circles above life without touching it, the mind so busy being clever that it misses the tail hanging right in front of it.',
+        arc: 'He is Hoff’s figure for scholarship that circles above life without touching it, the mind so busy being clever that it misses the tail hanging right in front of it.',
       },
       {
         name: 'Rabbit',
@@ -451,6 +451,6 @@ export const deepDives9: Record<string, BookDeepDive> = {
       { prompt: 'Research one criticism of the book’s presentation of Taoism and assess how much it matters for a general reader.', type: 'essay' },
     ],
     aboutAuthor:
-      'Benjamin Hoff (born 1946) is an American writer from Oregon who was working in Portland, with a background that included Asian art, fine arts, and a stint as a Japanese-trained tree pruner, when he wrote *The Tao of Pooh*, reportedly drafting much of it at night while employed elsewhere. Published in 1982, the little book became a slow-building phenomenon, ultimately spending 49 weeks on the New York Times bestseller list and settling into decades of course syllabi as the standard gentle introduction to Taoism.\n\nHoff followed it in 1992 with *The Te of Piglet*, which also became a bestseller, and then largely withdrew from the book world, publicly announcing in 2006 that he was leaving publishing, with complaints about the industry that were notably un-Pooh-like in their vinegar. The paradox suits the book: its lesson about stepping off the treadmill was written by a man who eventually took it.',
+      'Benjamin Hoff (born 1946) is an American writer from Oregon who was working in Portland, with a background that included Asian art, fine arts, and a stint as a Japanese-trained tree pruner, when he wrote *The Tao of Pooh*, reportedly drafting much of it at night while employed elsewhere. Published in 1982, the little book became a slow-building phenomenon, ultimately logging nearly a year on the New York Times bestseller list and settling into decades of course syllabi as the standard gentle introduction to Taoism.\n\nHoff followed it in 1992 with *The Te of Piglet*, which also became a bestseller, and then largely withdrew from the book world, publicly announcing in 2006 that he was leaving publishing, with complaints about the industry that were notably un-Pooh-like in their vinegar. The paradox suits the book: its lesson about stepping off the treadmill was written by a man who eventually took it.',
   },
 };

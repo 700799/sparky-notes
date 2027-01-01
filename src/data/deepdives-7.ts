@@ -4,7 +4,7 @@ import type { BookDeepDive } from './types';
 export const deepDives7: Record<string, BookDeepDive> = {
   'the-book-thief': {
     whatMakesItFamous:
-      '*The Book Thief* became an international phenomenon and a modern classic of young-adult and crossover fiction, spending years on the New York Times bestseller list and being translated into more than forty languages. It is celebrated above all for its audacious narrative choice of letting Death itself tell the story, and for the way it finds beauty, humor, and tenderness within one of history’s darkest periods.\n\nThe novel’s fame rests on the emotional power of its portrait of ordinary Germans during the Nazi era, on its moving meditation on the dual power of words to destroy and to save, and on a narrative voice so distinctive that it has made the book a staple of classrooms and book clubs alike.',
+      '*The Book Thief* became an international phenomenon and a modern classic of young-adult and crossover fiction, spending years on the New York Times bestseller list and being translated into more than forty languages. It is celebrated above all for its audacious narrative choice of letting Death itself tell the story, and for the way it finds beauty, humor, and tenderness within one of history’s darkest periods.\n\nWhat readers remember is the portrait of ordinary Germans in the Nazi years, the meditation on words and their double edge, and a narrative voice so distinctive that the book has become a staple of classrooms and book clubs alike.',
     plotSummary: [
       {
         heading: 'Arrival on Himmel Street',
@@ -121,7 +121,7 @@ export const deepDives7: Record<string, BookDeepDive> = {
 
   'the-hate-u-give': {
     whatMakesItFamous:
-      '*The Hate U Give* was a publishing landmark, debuting at the top of the New York Times bestseller list and remaining there for well over a year, and it became one of the defining young-adult novels of its generation. Written in the wake of the killings of Black Americans by police and the rise of the Black Lives Matter movement, it gave a vivid, human, and accessible voice to a national reckoning over race and policing.\n\nThe novel’s fame rests on the immediacy and authenticity of its teenage narrator, on its unflinching engagement with police violence and systemic racism, and on its successful adaptation into a major film, all of which have made it both a bestseller and a frequently taught, and frequently challenged, contemporary classic.',
+      '*The Hate U Give* was a publishing landmark, debuting at the top of the New York Times bestseller list and remaining there for well over a year, and it became one of the defining young-adult novels of its generation. Written in the wake of the killings of Black Americans by police and the rise of the Black Lives Matter movement, it gave a vivid, human, and accessible voice to a national reckoning over race and policing.\n\nStarr’s voice, immediate and utterly believable, carries the book. Its engagement with police violence and systemic racism never flinches, and a major film adaptation widened its reach, making it at once a bestseller and one of the most frequently taught, and most frequently challenged, novels of its decade.',
     plotSummary: [
       {
         heading: 'Two worlds',
@@ -152,7 +152,7 @@ export const deepDives7: Record<string, BookDeepDive> = {
         name: 'Khalil Harris',
         role: 'Starr’s childhood friend, killed by police',
         motivation:
-          'Khalil is motivated, the novel reveals, by his need to support his struggling family, which had drawn him toward dealing drugs.',
+          'The novel slowly reveals what drove Khalil: the need to support his struggling family, which had pulled him toward dealing drugs.',
         arc:
           'Though he dies at the start, the novel works to restore his full humanity against the media’s reductive portrayal of him as a "thug."',
       },
@@ -162,7 +162,7 @@ export const deepDives7: Record<string, BookDeepDive> = {
         motivation:
           'Mav is driven by his devotion to his family and his community and by his determination to raise his children with pride and knowledge of their history.',
         arc:
-          'A reformed figure who has chosen to stay and invest in Garden Heights, he serves as a moral anchor and teacher for Starr throughout her ordeal.',
+          'A reformed figure who has chosen to stay and invest in Garden Heights, he is Starr’s moral anchor and teacher throughout her ordeal.',
       },
       {
         name: 'Chris',
@@ -221,7 +221,7 @@ export const deepDives7: Record<string, BookDeepDive> = {
       {
         heading: 'Realism and topicality',
         body:
-          'The novel is written in a realist mode closely tied to contemporary events, drawing directly on real cases of police violence and the language of present-day activism.\n\nThis topicality gives the book urgency and has made it both widely embraced and, in some places, challenged or banned, which has only underscored its engagement with live public debates.',
+          'The novel is written in a realist mode closely tied to contemporary events, drawing directly on real cases of police violence and the language of present-day activism.\n\nThis topicality gives the book urgency and has made it both widely embraced and, in some places, challenged or banned, which has only drawn it deeper into the live public debates it engages.',
       },
     ],
     studyQuestions: [
@@ -238,7 +238,7 @@ export const deepDives7: Record<string, BookDeepDive> = {
 
   'where-the-crawdads-sing': {
     whatMakesItFamous:
-      '*Where the Crawdads Sing* was one of the best-selling novels of its era, spending well over a hundred weeks on the New York Times bestseller list and selling many millions of copies, an extraordinary success for a debut work of fiction. Championed by celebrity book clubs and later adapted into a feature film, it became a genuine cultural phenomenon.\n\nThe novel’s fame rests on its evocative depiction of the North Carolina marshes, on its blend of coming-of-age story, love story, and courtroom mystery, and on the haunting figure of Kya, the abandoned "Marsh Girl" whose resilience and isolation captured the imagination of an enormous readership.',
+      '*Where the Crawdads Sing* was one of the best-selling novels of its era, spending well over a hundred weeks on the New York Times bestseller list and selling many millions of copies, an extraordinary success for a debut work of fiction. Championed by celebrity book clubs and later adapted into a feature film, it became a genuine cultural phenomenon.\n\nThe North Carolina marshes are rendered so vividly that they amount to a main character, and around them the book braids a coming-of-age story, a love story, and a courtroom mystery. At the center stands Kya, the abandoned "Marsh Girl," whose resilience and solitude captured the imagination of an enormous readership.',
     plotSummary: [
       {
         heading: 'The abandoned child',
@@ -269,7 +269,7 @@ export const deepDives7: Record<string, BookDeepDive> = {
         name: 'Tate Walker',
         role: 'The gentle local boy who teaches Kya to read',
         motivation:
-          'Tate is motivated by his genuine love for Kya and by his shared passion for the natural world.',
+          'Tate genuinely loves Kya, and he shares her passion for the natural world.',
         arc:
           'Though he wounds Kya by leaving for college, he matures into a faithful partner who returns and supports her, representing constancy against a backdrop of abandonment.',
       },
@@ -286,7 +286,7 @@ export const deepDives7: Record<string, BookDeepDive> = {
       {
         heading: 'Nature as refuge and teacher',
         body:
-          'The marsh functions almost as a character in its own right, serving as Kya’s refuge, her teacher, and her family when human beings fail her, and Owens, herself a wildlife scientist, renders it with loving precision.\n\nThe natural world also becomes a lens through which Kya interprets human behavior, including patterns of survival, courtship, and isolation drawn from the animals she observes.',
+          'The marsh is almost a character in its own right: Kya’s refuge, her teacher, and her family when human beings fail her, rendered with loving precision by Owens, herself a wildlife scientist.\n\nThe natural world also becomes a lens through which Kya interprets human behavior, including patterns of survival, courtship, and isolation drawn from the animals she observes.',
       },
       {
         heading: 'Isolation and prejudice',
@@ -296,7 +296,7 @@ export const deepDives7: Record<string, BookDeepDive> = {
       {
         heading: 'Survival and the instinct to endure',
         body:
-          'At its core the novel is a story of survival, as Kya endures abandonment, poverty, and loss through resourcefulness and sheer will.\n\nOwens repeatedly draws parallels between Kya’s survival and the strategies of the marsh creatures she studies, suggesting that the instinct to endure, and sometimes to protect oneself by any means, is woven into the natural order.',
+          'Survival is the novel’s bedrock: Kya endures abandonment, poverty, and loss through resourcefulness and sheer will.\n\nOwens repeatedly draws parallels between Kya’s survival and the strategies of the marsh creatures she studies, suggesting that the instinct to endure, and sometimes to protect oneself by any means, is woven into the natural order.',
       },
     ],
     motifs: [
@@ -347,7 +347,7 @@ export const deepDives7: Record<string, BookDeepDive> = {
 
   'pachinko': {
     whatMakesItFamous:
-      '*Pachinko* was a finalist for the National Book Award and named one of the best books of its year by numerous publications, and it became a bestseller and later a acclaimed television series, bringing the history of the Korean diaspora in Japan to a wide international audience for the first time. Its sweeping, multigenerational scope and its quiet emotional power earned it comparisons to the great family sagas of world literature.\n\nThe novel’s fame rests on its illumination of a little-known history, the experience of ethnic Koreans in twentieth-century Japan, and on the way it weaves enormous historical forces into the intimate fabric of one family’s life across four generations.',
+      '*Pachinko* was a finalist for the National Book Award and named one of the best books of its year by numerous publications, and it became a bestseller and later an acclaimed television series, bringing the history of the Korean diaspora in Japan to a wide international audience for the first time. Its sweeping, multigenerational scope and its quiet emotional power earned it comparisons to the great family sagas of world literature.\n\nIt illuminated a history most Western readers had never encountered, the experience of ethnic Koreans in twentieth-century Japan, and it did so by weaving enormous historical forces into the intimate fabric of one family’s life across four generations.',
     plotSummary: [
       {
         heading: 'Sunja in occupied Korea',
@@ -378,7 +378,7 @@ export const deepDives7: Record<string, BookDeepDive> = {
         name: 'Isak',
         role: 'The gentle minister who marries Sunja',
         motivation:
-          'Isak is motivated by his Christian faith and his compassion, choosing to marry the pregnant Sunja and to claim her child as his own.',
+          'Faith and compassion govern Isak, who chooses to marry the pregnant Sunja and to claim her child as his own.',
         arc:
           'Though frail and ultimately imprisoned and broken by the authorities, he establishes the family in Japan and embodies a principled goodness that echoes through later generations.',
       },
@@ -459,7 +459,7 @@ export const deepDives7: Record<string, BookDeepDive> = {
 
   'homegoing': {
     whatMakesItFamous:
-      '*Homegoing* was a widely celebrated debut that won the National Book Critics Circle’s John Leonard Prize and the PEN/Hemingway Award, became a bestseller, and announced Yaa Gyasi as a major new voice in American letters while she was still in her twenties. Its ambitious structure, tracing eight generations across three hundred years, drew immediate acclaim for its scope and its emotional precision.\n\nThe novel’s fame rests on its panoramic yet intimate examination of the legacy of the transatlantic slave trade, following both an African and an African American family line, and on the formal daring of telling that vast history through a series of interconnected individual lives.',
+      '*Homegoing* was a widely celebrated debut that won the National Book Critics Circle’s John Leonard Prize and the PEN/Hemingway Award, became a bestseller, and announced Yaa Gyasi as a major new voice in American letters while she was still in her twenties. Its ambitious structure, tracing eight generations across three hundred years, drew immediate acclaim for its scope and its emotional precision.\n\nPanoramic yet intimate, the book examines the legacy of the transatlantic slave trade along both an African and an African American family line, and its formal daring, the telling of that vast history through a chain of single lives, is usually what readers talk about first.',
     plotSummary: [
       {
         heading: 'Two half-sisters in Ghana',
@@ -469,7 +469,7 @@ export const deepDives7: Record<string, BookDeepDive> = {
       {
         heading: 'Two lines across the centuries',
         body:
-          'Devoting each chapter to a single descendant and alternating between the two bloodlines, the novel traces Effia’s Ghanaian line through colonialism, tribal warfare, and the lingering disruptions of the slave trade, while it follows Esi’s American line through plantation slavery, the Civil War, the convict-leasing system, the Great Migration, the Harlem jazz scene, and the struggles of the twentieth century.\n\nEach chapter functions as a self-contained story while contributing to a larger mosaic of historical cause and consequence.',
+          'Devoting each chapter to a single descendant and alternating between the two bloodlines, the novel traces Effia’s Ghanaian line through colonialism, tribal warfare, and the lingering disruptions of the slave trade, while it follows Esi’s American line through plantation slavery, the Civil War, the convict-leasing system, the Great Migration, the Harlem jazz scene, and the struggles of the twentieth century.\n\nEach chapter stands on its own as a story while contributing to a larger mosaic of historical cause and consequence.',
       },
       {
         heading: 'Reconvergence',
@@ -675,7 +675,7 @@ export const deepDives7: Record<string, BookDeepDive> = {
 
   'the-giver': {
     whatMakesItFamous:
-      '*The Giver* won the Newbery Medal, the highest honor in American children’s literature, and went on to sell many millions of copies, becoming one of the most widely taught novels in middle schools and a gateway dystopia for countless young readers. It helped to popularize the dystopian genre for younger audiences long before the wave of young-adult dystopias that followed.\n\nThe novel’s fame rests on the elegance with which it introduces profound questions, about freedom, memory, conformity, and the value of human emotion, in a spare and accessible form, as well as on its famously ambiguous ending, which has provoked discussion among readers for decades.',
+      '*The Giver* won the Newbery Medal, the highest honor in American children’s literature, and went on to sell many millions of copies, becoming one of the most widely taught novels in middle schools and a gateway dystopia for countless young readers. It helped to popularize the dystopian genre for younger audiences long before the wave of young-adult dystopias that followed.\n\nIts staying power comes from the elegance with which it raises profound questions, about freedom, memory, conformity, and the worth of human feeling, in a form a twelve-year-old can finish in a weekend, and from a famously ambiguous ending that has kept classrooms arguing for decades.',
     plotSummary: [
       {
         heading: 'The community of Sameness',
@@ -706,7 +706,7 @@ export const deepDives7: Record<string, BookDeepDive> = {
         name: 'The Giver',
         role: 'The old Receiver who transmits the memories to Jonas',
         motivation:
-          'The Giver is motivated by the lonely burden of holding the community’s memories and by his desire to help Jonas, and ultimately to change the community itself.',
+          'The Giver carries the lonely burden of the community’s memories, and he wants to help Jonas and, at last, to change the community itself.',
         arc:
           'Weary and isolated, he becomes Jonas’s mentor and co-conspirator, helping to plan the escape that he hopes will return memory and humanity to the people.',
       },
@@ -714,7 +714,7 @@ export const deepDives7: Record<string, BookDeepDive> = {
         name: 'Jonas’s father',
         role: 'A Nurturer who cares for new infants',
         motivation:
-          'Jonas’s father is motivated by gentle, dutiful adherence to the community’s norms.',
+          'Gentle and dutiful, Jonas’s father follows the community’s norms without ever thinking to question them.',
         arc:
           'His matter-of-fact performance of a "release," revealed to be a killing, exposes for Jonas the horror that lies beneath the community’s placid surface.',
       },
@@ -787,7 +787,7 @@ export const deepDives7: Record<string, BookDeepDive> = {
 
   'the-perks-of-being-a-wallflower': {
     whatMakesItFamous:
-      '*The Perks of Being a Wallflower* became a beloved and enduring bestseller and a touchstone of contemporary young-adult literature, cherished by readers for its honest, tender portrayal of adolescence, mental illness, and the search for belonging. Its status was cemented by a successful 2012 film adaptation that Stephen Chbosky himself wrote and directed.\n\nThe novel’s fame rests on the intimacy of its epistolary form, on its frank and compassionate treatment of difficult subjects including trauma, depression, and sexuality, and on its much-quoted lines, which have made it a defining book for many young readers, even as it has frequently appeared on lists of banned and challenged books.',
+      '*The Perks of Being a Wallflower* became a beloved and enduring bestseller and a touchstone of contemporary young-adult literature, cherished by readers for its honest, tender portrayal of adolescence, mental illness, and the search for belonging. Its status was cemented by a successful 2012 film adaptation that Stephen Chbosky himself wrote and directed.\n\nThe letters give it an intimacy few novels manage, its treatment of trauma, depression, and sexuality is frank without being lurid, and its much-quoted lines have made it a defining book for many young readers, even as it appears year after year on lists of banned and challenged books.',
     plotSummary: [
       {
         heading: 'A wallflower begins high school',
@@ -818,7 +818,7 @@ export const deepDives7: Record<string, BookDeepDive> = {
         name: 'Sam',
         role: 'The kind senior Charlie falls in love with',
         motivation:
-          'Sam is motivated by a desire to be valued for who she is and to make the most of her last year before college.',
+          'Sam wants to be valued for who she is, and to make the most of her last year before college.',
         arc:
           'She befriends and gently guides Charlie, and her belief that people "accept the love we think we deserve" helps him begin to value himself.',
       },
@@ -834,7 +834,7 @@ export const deepDives7: Record<string, BookDeepDive> = {
         name: 'Bill',
         role: 'Charlie’s English teacher and mentor',
         motivation:
-          'Bill is motivated by his recognition of Charlie’s gifts and his desire to nurture them.',
+          'Bill sees Charlie’s gifts early and sets out to nurture them.',
         arc:
           'By giving Charlie books and encouragement, he supports the boy’s intellectual and emotional growth and his slow movement toward participation.',
       },

@@ -35,6 +35,8 @@ import { memorableBySlug } from './controversial';
 import { memorableBySlug2 } from './controversial-2';
 import { timelinesBySlug } from './timelines';
 import { timelinesBySlug2 } from './timelines-2';
+import { insightsBySlug } from './insights';
+import { insightsBySlug2 } from './insights-2';
 import { pathwayBySlug } from './pathways';
 
 export type { Book, GuideSection, Quote, Highlight } from './types';
@@ -63,6 +65,7 @@ const allDeepDives: Record<string, BookDeepDive> = {
 // their own per-slug maps and merged onto each book's deep dive here.
 const allMemorable: Record<string, string> = { ...memorableBySlug, ...memorableBySlug2 };
 const allTimelines = { ...timelinesBySlug, ...timelinesBySlug2 };
+const allInsights = { ...insightsBySlug, ...insightsBySlug2 };
 
 // Award backfill for notable existing winners, so award pills and the
 // "Decorated Reader" badge are meaningful across the established canon too.
@@ -97,11 +100,13 @@ export const books: Book[] = [
     const base = allDeepDives[b.slug];
     const controversial = allMemorable[b.slug];
     const timeline = allTimelines[b.slug];
+    const insights = allInsights[b.slug];
     const deepDive = base
       ? {
           ...base,
           ...(controversial ? { controversial } : {}),
           ...(timeline ? { timeline } : {}),
+          ...(insights ?? {}),
         }
       : undefined;
     const awards = b.awards ?? awardBackfill[b.slug];

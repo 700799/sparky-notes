@@ -118,7 +118,7 @@ export const classics4: Book[] = [
       {
         heading: 'A Woman Who Won’t Be Possessed',
         body:
-          'Jane’s refusal to compromise her autonomy for love or security anticipates 2026 conversations about consent, agency, and women defining success on their own terms. Her decision to leave a man she loves rather than lose herself models a kind of self-respect that resonates with modern discussions of healthy relationships and boundaries.',
+          'Jane’s refusal to compromise her autonomy for love or security anticipates 2026 conversations about consent, agency, and women defining success on their own terms. Her decision to leave a man she loves rather than lose herself models a self-respect that modern thinking about healthy relationships and boundaries has only recently caught up with.',
       },
       {
         heading: 'Reframing Mental Illness and the "Other"',
@@ -280,7 +280,7 @@ export const classics4: Book[] = [
       {
         heading: 'The Long Road Home and the Cost of War',
         body:
-          'Odysseus’s struggle to return and reintegrate after a decade of war resonates with 2026 understanding of veterans’ homecomings, PTSD, and the difficulty of coming home changed. His long, disoriented journey back to family and ordinary life is a timeless image of the lingering aftermath of conflict, well beyond the battlefield.',
+          'Odysseus’s struggle to return and reintegrate after a decade of war reads differently in light of what we now understand about veterans’ homecomings, PTSD, and the difficulty of coming home changed. His long, disoriented journey back to family and ordinary life is a timeless image of the lingering aftermath of conflict, well beyond the battlefield.',
       },
       {
         heading: 'Resisting the Sirens of Distraction',
@@ -317,7 +317,7 @@ export const classics4: Book[] = [
       {
         title: 'Penelope’s loom',
         detail:
-          'Penelope outwits the suitors for years by weaving and secretly unraveling a burial shroud each night.',
+          'Penelope holds off the suitors for years, weaving a shroud by day and undoing it by night.',
       },
       {
         title: 'The test of the bow',
@@ -361,7 +361,7 @@ export const classics4: Book[] = [
       {
         heading: 'Cultural Identity in a Globalized World',
         body:
-          'Achebe’s portrait of a culture struggling to survive the imposition of foreign systems speaks to 2026 concerns about globalization, cultural homogenization, and indigenous rights. As communities worldwide fight to preserve languages, traditions, and self-determination against dominant global forces, *Things Fall Apart* remains a foundational text on what is lost when one culture overwrites another.',
+          'Achebe’s portrait of a culture struggling to survive the imposition of foreign systems carries straight into 2026 concerns about globalization, cultural homogenization, and indigenous rights. As communities worldwide fight to preserve languages, traditions, and self-determination against dominant global forces, *Things Fall Apart* remains a foundational text on what is lost when one culture overwrites another.',
       },
       {
         heading: 'Whose History Gets Told',
@@ -442,7 +442,7 @@ export const classics4: Book[] = [
       {
         heading: 'Generational Trauma and Historical Reckoning',
         body:
-          'Beloved’s insistence that the trauma of slavery persists across generations speaks directly to 2026 conversations about intergenerational trauma, the lasting effects of historical injustice, and movements for racial reckoning and reparations. Morrison’s argument — that a society cannot move forward by burying its past — is at the heart of contemporary debates about how nations acknowledge historical wrongs.',
+          'Beloved’s insistence that the trauma of slavery persists across generations anticipated, by decades, the 2026 conversation about intergenerational trauma, the lasting effects of historical injustice, and movements for racial reckoning and reparations. Morrison’s argument — that a society cannot move forward by burying its past — is at the heart of contemporary debates about how nations acknowledge historical wrongs.',
       },
       {
         heading: 'Whose History Survives Censorship',
@@ -603,7 +603,7 @@ export const classics4: Book[] = [
       {
         heading: 'The Modern "Witch Hunt"',
         body:
-          'The phrase "witch hunt" remains a fixture of 2026 political rhetoric, and the play’s anatomy of how accusation can outrun evidence speaks to concerns about trial by social media, viral mob justice, and reputations destroyed before facts are established. Miller’s warning about how fear short-circuits due process is invoked across the political spectrum.',
+          'The phrase "witch hunt" remains a fixture of 2026 political rhetoric, and the play’s anatomy of how accusation can outrun evidence maps uncomfortably well onto trial by social media, viral mob justice, and reputations destroyed before facts are established. Miller’s warning about how fear short-circuits due process is invoked across the political spectrum.',
       },
       {
         heading: 'Disinformation and Manufactured Panic',

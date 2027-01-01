@@ -4,7 +4,7 @@ import type { BookDeepDive } from './types';
 export const deepDives8: Record<string, BookDeepDive> = {
   'the-color-purple': {
     whatMakesItFamous:
-      '*The Color Purple* won both the Pulitzer Prize for Fiction and the National Book Award, making Alice Walker the first Black woman to receive the Pulitzer for fiction, and it became a landmark of American and African American literature. It was adapted into a celebrated Steven Spielberg film and later a Tony-winning Broadway musical, cementing its place in the wider culture.\n\nThe novel’s fame rests on its unflinching portrayal of the lives of Black women in the early-twentieth-century South, on the radical intimacy of its epistolary form, and on its triumphant arc from abuse and silence toward self-worth, love, and independence, which has made it both deeply beloved and one of the most frequently challenged books in American schools.',
+      '*The Color Purple* won both the Pulitzer Prize for Fiction and the National Book Award, making Alice Walker the first Black woman to receive the Pulitzer for fiction, and it became a landmark of American and African American literature. It was adapted into a celebrated Steven Spielberg film and later a Tony-winning Broadway musical, cementing its place in the wider culture.\n\nWalker’s portrayal of Black women’s lives in the early-twentieth-century South refuses every comfort, and the epistolary form gives it a radical intimacy. The arc from abuse and silence toward self-worth, love, and independence has made the book deeply beloved and, at the same time, one of the most frequently challenged titles in American schools.',
     plotSummary: [
       {
         heading: 'Celie’s letters to God',
@@ -35,7 +35,7 @@ export const deepDives8: Record<string, BookDeepDive> = {
         name: 'Shug Avery',
         role: 'A blues singer and Celie’s friend and lover',
         motivation:
-          'Shug is driven by her desire for freedom, pleasure, and authenticity, living on her own terms in a way few women around her dare to.',
+          'Freedom, pleasure, and authenticity are what Shug wants, and she lives on her own terms in a way few women around her dare to.',
         arc:
           'She becomes the catalyst for Celie’s awakening, teaching her self-respect, love, and a more joyful spirituality, even as she remains restless and independent.',
       },
@@ -43,7 +43,7 @@ export const deepDives8: Record<string, BookDeepDive> = {
         name: 'Sofia',
         role: 'Celie’s strong-willed daughter-in-law',
         motivation:
-          'Sofia is driven by an unbreakable refusal to be dominated by any man or to accept mistreatment.',
+          'An unbreakable refusal to be dominated by any man, or to accept mistreatment, defines Sofia.',
         arc:
           'Her fierce defiance brings her brutal punishment at the hands of a racist society, and her partial breaking and recovery illustrate both the cost of resistance and its dignity.',
       },
@@ -51,7 +51,7 @@ export const deepDives8: Record<string, BookDeepDive> = {
         name: 'Mister (Albert)',
         role: 'Celie’s abusive husband',
         motivation:
-          'Mister is driven early on by a desire to dominate and by his own thwarted love for Shug.',
+          'Early on Mister wants only to dominate, a need entangled with his own thwarted love for Shug.',
         arc:
           'After Celie leaves him and his cruelty collapses his life, he is gradually humbled and partially redeemed, eventually reaching a tentative peace with Celie.',
       },
@@ -99,7 +99,7 @@ export const deepDives8: Record<string, BookDeepDive> = {
       {
         heading: 'Unflinching subject matter',
         body:
-          'Walker treats abuse, racism, and sexuality with a directness that was groundbreaking and remains powerful, refusing to look away from the cruelty her characters endure.\n\nThis frankness is balanced by the novel’s ultimate movement toward joy and redemption, so that the darkness serves a story of survival and transformation rather than despair.',
+          'Walker treats abuse, racism, and sexuality with a directness that shocked readers in 1982 and has lost none of its force, refusing to look away from the cruelty her characters endure.\n\nThis frankness is balanced by the novel’s ultimate movement toward joy and redemption, so that the darkness serves a story of survival and transformation rather than despair.',
       },
     ],
     studyQuestions: [
@@ -116,7 +116,7 @@ export const deepDives8: Record<string, BookDeepDive> = {
 
   'the-underground-railroad': {
     whatMakesItFamous:
-      '*The Underground Railroad* won both the Pulitzer Prize and the National Book Award and became a number-one bestseller, propelled in part by a major book-club selection, and it was later adapted into an acclaimed television series. It confirmed Colson Whitehead as one of the most important American novelists of his generation, a distinction reinforced when he won a second Pulitzer a few years later.\n\nThe novel’s fame rests on its audacious central conceit, reimagining the Underground Railroad as a literal subterranean train, and on the way that device allows it to deliver a sweeping, unflinching reckoning with American slavery and the many evolving forms of racism that outlived it.',
+      '*The Underground Railroad* won both the Pulitzer Prize and the National Book Award and became a number-one bestseller, propelled in part by a major book-club selection, and it was later adapted into an acclaimed television series. It confirmed Colson Whitehead as one of the most important American novelists of his generation, a distinction reinforced when he won a second Pulitzer a few years later.\n\nOne audacious conceit carries the book: the Underground Railroad reimagined as a literal subterranean train. That device frees the novel to deliver a sweeping, unflinching reckoning with American slavery and with the many evolving forms of racism that outlived it.',
     plotSummary: [
       {
         heading: 'Escape from Georgia',
@@ -147,7 +147,7 @@ export const deepDives8: Record<string, BookDeepDive> = {
         name: 'Ridgeway',
         role: 'The relentless slave catcher',
         motivation:
-          'Ridgeway is driven by a self-justifying belief in the "American imperative" of slavery and by his obsession with capturing Cora after failing to catch her mother.',
+          'A self-justifying belief in the "American imperative" of slavery propels Ridgeway, together with his obsession with capturing Cora after failing to catch her mother.',
         arc:
           'He embodies the relentless, adaptive cruelty of the system, pursuing Cora across states until their final confrontation.',
       },
@@ -157,7 +157,7 @@ export const deepDives8: Record<string, BookDeepDive> = {
         motivation:
           'Caesar is motivated by his memory of a freer life and his determination to reclaim freedom.',
         arc:
-          'He initiates the escape and represents the hope of liberation, though his own fate underscores the brutal costs of resistance.',
+          'He initiates the escape and represents the hope of liberation, though his own fate shows what resistance costs.',
       },
       {
         name: 'Mabel',
@@ -189,7 +189,7 @@ export const deepDives8: Record<string, BookDeepDive> = {
       {
         name: 'The railroad',
         meaning:
-          'The literal underground train embodies both the hope of escape and the hidden labor and risk that freedom required, while serving as a device for surveying the nation.',
+          'The literal underground train embodies both the hope of escape and the hidden labor and risk that freedom required; it is also the device by which the novel surveys the nation.',
       },
       {
         name: 'The garden plot',
@@ -223,12 +223,12 @@ export const deepDives8: Record<string, BookDeepDive> = {
       { prompt: 'Examine the role of Ridgeway as both an individual character and a symbol of the system.', type: 'essay' },
     ],
     aboutAuthor:
-      'Colson Whitehead (born 1969) is an American novelist who grew up in New York City and has ranged widely across genres, from literary fiction to horror to heist stories. He has said that he conceived the central idea of *The Underground Railroad*, published in 2016, many years before he felt ready to write it, ultimately deciding to make the metaphorical railroad literal as a way of capturing a child’s first, literal understanding of the term.\n\nThe novel won both the Pulitzer Prize and the National Book Award, and Whitehead went on to win a second Pulitzer for his next novel, *The Nickel Boys*, making him one of only a handful of writers to win the fiction Pulitzer twice. He is widely regarded as one of the leading American novelists of his time.',
+      'Colson Whitehead (born 1969) is an American novelist who grew up in New York City and has ranged widely across genres, from literary fiction to horror to heist stories. He has said that he conceived the central idea of *The Underground Railroad*, published in 2016, many years before he felt ready to write it, ultimately deciding to make the metaphorical railroad literal as a way of capturing a child’s first, literal understanding of the term.\n\nThose two prizes were not the end of it: Whitehead went on to win a second Pulitzer for his next novel, *The Nickel Boys*, making him one of only a handful of writers to win the fiction Pulitzer twice. He is widely regarded as one of the leading American novelists of his time.',
   },
 
   'the-road': {
     whatMakesItFamous:
-      '*The Road* won the Pulitzer Prize for Fiction and became a major bestseller, widely regarded as a masterpiece of post-apocalyptic literature and as one of the most emotionally devastating novels of its era. It was adapted into a feature film and has become a touchstone in discussions of how fiction imagines the end of the world.\n\nThe novel’s fame rests on the stark beauty of Cormac McCarthy’s prose, on the unbearable intensity of its central father-son relationship, and on the way it distills the largest questions of love, morality, and hope down to two figures walking through a dead landscape.',
+      '*The Road* won the Pulitzer Prize for Fiction and became a major bestseller, widely regarded as a masterpiece of post-apocalyptic literature and as one of the most emotionally devastating novels of its era. It was adapted into a feature film and has become a touchstone in discussions of how fiction imagines the end of the world.\n\nCormac McCarthy’s prose here has a stark beauty, the father-son bond at the book’s center is almost unbearably intense, and the largest questions of love, morality, and hope are distilled down to two figures walking through a dead landscape.',
     plotSummary: [
       {
         heading: 'A dead world',
@@ -259,7 +259,7 @@ export const deepDives8: Record<string, BookDeepDive> = {
         name: 'The Son',
         role: 'The boy, born after the catastrophe',
         motivation:
-          'The boy is driven by an instinctive compassion and a longing to help the strangers they meet, even at risk to himself.',
+          'Instinctive compassion moves the boy; he longs to help the strangers they meet, even at risk to himself.',
         arc:
           'He embodies the goodness the father fights to protect, and at the end he carries that goodness forward, taken in by another family of "good guys."',
       },
@@ -268,7 +268,7 @@ export const deepDives8: Record<string, BookDeepDive> = {
       {
         heading: 'Love amid annihilation',
         body:
-          'At its heart the novel is a story of paternal love so fierce that it persists even when the world offers no reason for hope, since the father’s entire existence narrows to the survival and moral preservation of his son.\n\nMcCarthy presents this love as the one meaning that remains when civilization, nature, and even the future have been stripped away.',
+          'The novel is a story of paternal love so fierce that it persists even when the world offers no reason for hope; the father’s entire existence narrows to the survival and moral preservation of his son.\n\nMcCarthy presents this love as the one meaning that remains when civilization, nature, and even the future have been stripped away.',
       },
       {
         heading: 'Carrying the fire',
@@ -324,7 +324,7 @@ export const deepDives8: Record<string, BookDeepDive> = {
 
   'life-of-pi': {
     whatMakesItFamous:
-      '*Life of Pi* won the Man Booker Prize and became a worldwide bestseller, beloved for its blend of high-seas adventure, philosophical depth, and a final twist that has sparked endless discussion. Ang Lee’s visually spectacular film adaptation won multiple Academy Awards and brought the story to an even wider audience.\n\nThe novel’s fame rests on its irresistible central image, a boy adrift in a lifeboat with a Bengal tiger, and on the way that adventure becomes a vehicle for a profound meditation on faith, storytelling, and the question of which truths we choose to believe.',
+      '*Life of Pi* won the Man Booker Prize and became a worldwide bestseller, beloved for its blend of high-seas adventure, philosophical depth, and a final twist that has sparked endless discussion. Ang Lee’s visually spectacular film adaptation won multiple Academy Awards and brought the story to an even wider audience.\n\nA boy adrift in a lifeboat with a Bengal tiger: the image alone would have sold the book. What has kept it alive is the way that adventure becomes a vehicle for a meditation on faith, storytelling, and the question of which truths we choose to believe.',
     plotSummary: [
       {
         heading: 'A boy of three religions',
@@ -355,7 +355,7 @@ export const deepDives8: Record<string, BookDeepDive> = {
         name: 'Richard Parker',
         role: 'The Bengal tiger in the lifeboat',
         motivation:
-          'As an animal, Richard Parker is driven by hunger, fear, and the instinct to survive.',
+          'Hunger, fear, and the instinct to survive: an animal needs no other motives.',
         arc:
           'He can be read as a projection of Pi’s own will to live, so that Pi’s taming of the tiger becomes the mastering of the savage parts of himself, and his sudden, unceremonious departure on reaching land leaves Pi bereft.',
       },
@@ -420,7 +420,7 @@ export const deepDives8: Record<string, BookDeepDive> = {
 
   'never-let-me-go': {
     whatMakesItFamous:
-      '*Never Let Me Go* is widely regarded as a modern classic and one of the finest novels of the twenty-first century, named by TIME as one of the best English-language novels of its period and contributing to its author’s Nobel Prize in Literature. It was adapted into a feature film and a stage play and has become a staple of discussions about bioethics in fiction.\n\nThe novel’s fame rests on Kazuo Ishiguro’s extraordinary restraint, on the slow, dawning horror of its premise, and on the way it uses a science-fiction conceit to ask, with quiet devastation, what makes a life human and worth living.',
+      '*Never Let Me Go* is widely regarded as a modern classic and one of the finest novels of the twenty-first century, named by TIME as one of the best English-language novels of its period and contributing to its author’s Nobel Prize in Literature. It was adapted into a feature film and a stage play and has become a staple of discussions about bioethics in fiction.\n\nKazuo Ishiguro’s restraint is the engine of the book. The horror of its premise dawns slowly, almost politely, and the science-fiction conceit ends up asking, with quiet devastation, what makes a life human and worth living.',
     plotSummary: [
       {
         heading: 'Hailsham',
@@ -524,7 +524,7 @@ export const deepDives8: Record<string, BookDeepDive> = {
 
   'all-the-light-we-cannot-see': {
     whatMakesItFamous:
-      '*All the Light We Cannot See* won the Pulitzer Prize for Fiction and the Carnegie Medal and spent years on the bestseller lists, becoming one of the most widely read literary novels of its decade and later a Netflix limited series. Its intricate structure and luminous prose earned it both popular devotion and critical acclaim.\n\nThe novel’s fame rests on the beauty of Anthony Doerr’s writing, on the elegant interweaving of its two young protagonists’ stories across wartime Europe, and on its tender insistence that unseen connections and small acts of humanity persist even amid the catastrophe of the Second World War.',
+      '*All the Light We Cannot See* won the Pulitzer Prize for Fiction and the Carnegie Medal and spent years on the bestseller lists, becoming one of the most widely read literary novels of its decade and later a Netflix limited series. Its intricate structure and luminous prose earned it both popular devotion and critical acclaim.\n\nAnthony Doerr writes sentence by luminous sentence, and the stories of his two young protagonists interweave across wartime Europe with great elegance. Beneath the craft lies the book’s tender insistence that unseen connections and small acts of humanity persist even amid the catastrophe of the Second World War.',
     plotSummary: [
       {
         heading: 'Two children before the war',
@@ -547,7 +547,7 @@ export const deepDives8: Record<string, BookDeepDive> = {
         name: 'Marie-Laure LeBlanc',
         role: 'A blind French girl',
         motivation:
-          'Marie-Laure is driven by curiosity, courage, and her devotion to her father, and later by her quiet participation in the resistance.',
+          'Curiosity, courage, and devotion to her father carry Marie-Laure, and later her quiet work for the resistance gives her purpose.',
         arc:
           'She grows from a sheltered blind child into a brave young woman who helps the resistance and survives the war, her blindness reframed as a different and powerful way of perceiving the world.',
       },
@@ -606,7 +606,7 @@ export const deepDives8: Record<string, BookDeepDive> = {
       {
         heading: 'Braided, time-shifting structure',
         body:
-          'Doerr tells the story in very short chapters that alternate between Marie-Laure and Werner and move across different points in time, building anticipation as the two narratives converge.\n\nThis intricate structure underscores the novel’s theme that separate, distant lives can be invisibly linked and ultimately brought together.',
+          'Doerr tells the story in very short chapters that alternate between Marie-Laure and Werner and move across different points in time, building anticipation as the two narratives converge.\n\nThe structure makes the argument in form: separate, distant lives can be invisibly linked and, in the end, brought together.',
       },
       {
         heading: 'Luminous, sensory prose',
@@ -628,7 +628,7 @@ export const deepDives8: Record<string, BookDeepDive> = {
 
   'the-brief-wondrous-life-of-oscar-wao': {
     whatMakesItFamous:
-      '*The Brief Wondrous Life of Oscar Wao* won the Pulitzer Prize for Fiction and the National Book Critics Circle Award, and it is widely celebrated for its exuberant, genre-blending voice and its vivid portrait of the Dominican-American experience. It announced Junot Díaz as a major literary voice and has become a staple of contemporary American and Latino literature courses.\n\nThe novel’s fame rests on its inventive fusion of Spanglish, science-fiction and comic-book references, and footnoted Dominican history, and on the way it wraps a tender story of an outsider’s longing for love inside a sweeping, multigenerational reckoning with dictatorship and diaspora.',
+      '*The Brief Wondrous Life of Oscar Wao* won the Pulitzer Prize for Fiction and the National Book Critics Circle Award, and it is widely celebrated for its exuberant, genre-blending voice and its vivid portrait of the Dominican-American experience. It announced Junot Díaz as a major literary voice and has become a staple of contemporary American and Latino literature courses.\n\nNo one had heard a voice quite like it: Spanglish, science-fiction and comic-book references, and footnoted Dominican history fused into a single exuberant register. Inside that sweep sits a tender story of an outsider’s longing for love, set against a multigenerational reckoning with dictatorship and diaspora.',
     plotSummary: [
       {
         heading: 'Oscar in New Jersey',
@@ -735,12 +735,12 @@ export const deepDives8: Record<string, BookDeepDive> = {
       { prompt: 'Examine the use of science-fiction and fantasy references as a framework for the novel’s themes.', type: 'essay' },
     ],
     aboutAuthor:
-      'Junot Díaz (born 1968) is a Dominican-American writer who was born in the Dominican Republic and immigrated to New Jersey as a child, an experience that informs the diasporic world of *The Brief Wondrous Life of Oscar Wao*, published in 2007. It was his first novel, following his acclaimed story collection *Drown*, and it took him more than a decade to write.\n\nThe novel won the Pulitzer Prize for Fiction and the National Book Critics Circle Award, and Díaz later received a MacArthur "genius" grant. His work is celebrated for bringing the rhythms of Dominican-American speech and the textures of immigrant life into American literature, written in a voice that blends high and popular culture without apology.',
+      'Junot Díaz (born 1968) is a Dominican-American writer who was born in the Dominican Republic and immigrated to New Jersey as a child, an experience that informs the diasporic world of *The Brief Wondrous Life of Oscar Wao*, published in 2007. It was his first novel, following his acclaimed story collection *Drown*, and it took him more than a decade to write.\n\nThe Pulitzer and the Critics Circle prize were later joined by a MacArthur "genius" grant. His work is celebrated for bringing the rhythms of Dominican-American speech and the textures of immigrant life into American literature, written in a voice that blends high and popular culture without apology.',
   },
 
   'station-eleven': {
     whatMakesItFamous:
-      '*Station Eleven* was a finalist for the National Book Award, won the Arthur C. Clarke Award, and became a bestseller and a celebrated HBO Max limited series, admired for elevating the post-apocalyptic genre into literary fiction. Read with new intensity after the COVID-19 pandemic, it has become one of the defining novels about collapse and recovery.\n\nThe novel’s fame rests on its luminous, hopeful vision of what survives catastrophe, on its intricate web of interconnected characters and timelines, and on its memorable insistence, embodied by a troupe of traveling Shakespearean actors, that "survival is insufficient."',
+      '*Station Eleven* was a finalist for the National Book Award, won the Arthur C. Clarke Award, and became a bestseller and a celebrated HBO Max limited series, admired for elevating the post-apocalyptic genre into literary fiction. Read with new intensity after the COVID-19 pandemic, it has become one of the defining novels about collapse and recovery.\n\nWhat distinguishes it from most post-apocalyptic fiction is hope: a luminous vision of what survives catastrophe, an intricate web of interconnected characters and timelines, and the motto carried by its troupe of traveling Shakespearean actors, the memorable insistence that "survival is insufficient."',
     plotSummary: [
       {
         heading: 'The night civilization ends',
@@ -763,7 +763,7 @@ export const deepDives8: Record<string, BookDeepDive> = {
         name: 'Kirsten Raymonde',
         role: 'An actress with the Traveling Symphony',
         motivation:
-          'Kirsten is driven by her devotion to art and the Symphony and by her need to hold onto fragments of the world she barely remembers.',
+          'Kirsten’s devotion belongs to art and to the Symphony, and she holds tightly to the fragments she keeps of a world she barely remembers.',
         arc:
           'A child the night civilization fell, she becomes a resilient survivor and keeper of culture who confronts the Prophet and carries art forward into the new world.',
       },
@@ -779,7 +779,7 @@ export const deepDives8: Record<string, BookDeepDive> = {
         name: 'The Prophet',
         role: 'A dangerous cult leader in the post-collapse world',
         motivation:
-          'The Prophet is driven by a messianic certainty and a hunger for control over the survivors he rules.',
+          'Messianic certainty and a hunger for control over the survivors he rules define the Prophet.',
         arc:
           'He embodies the threat of fear-based tyranny that can fill the void after collapse, and his connection to the pre-pandemic world is revealed as the strands converge.',
       },
@@ -787,7 +787,7 @@ export const deepDives8: Record<string, BookDeepDive> = {
         name: 'Miranda',
         role: 'Arthur’s first wife and creator of the "Station Eleven" comic',
         motivation:
-          'Miranda is driven by her private, sustaining devotion to her art, the comic she makes for herself rather than for fame.',
+          'Miranda’s art sustains her privately; she makes the comic for herself rather than for fame.',
         arc:
           'Her self-made comic survives her to become a thread of meaning and connection running through the post-collapse world.',
       },
@@ -847,6 +847,6 @@ export const deepDives8: Record<string, BookDeepDive> = {
       { prompt: 'Examine the role of Shakespeare and the Traveling Symphony in the novel’s vision of what endures.', type: 'essay' },
     ],
     aboutAuthor:
-      'Emily St. John Mandel (born 1979) is a Canadian novelist who grew up in British Columbia and worked as a dancer before turning to writing. She has said that *Station Eleven*, published in 2014, grew out of her interest in our dependence on technology and in what we might miss most if the modern world disappeared, and she deliberately set out to write about the beauty of the contemporary world as much as about its loss.\n\nThe novel was a finalist for the National Book Award, won the Arthur C. Clarke Award, and became a major bestseller and an acclaimed television series, its reputation only growing after the COVID-19 pandemic gave its subject new immediacy. Mandel has continued to write interconnected novels exploring time, memory, and catastrophe.',
+      'Emily St. John Mandel (born 1979) is a Canadian novelist who grew up in British Columbia and worked as a dancer before turning to writing. She has said that *Station Eleven*, published in 2014, grew out of her interest in our dependence on technology and in what we might miss most if the modern world disappeared, and she deliberately set out to write about the beauty of the contemporary world as much as about its loss.\n\nThe novel became a major bestseller and an acclaimed television series, and its reputation only grew after the COVID-19 pandemic gave its subject new immediacy. Mandel has continued to write interconnected novels exploring time, memory, and catastrophe.',
   },
 };

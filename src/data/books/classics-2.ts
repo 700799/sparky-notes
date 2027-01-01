@@ -24,7 +24,7 @@ export const classics2: Book[] = [
       {
         heading: 'Appearance vs. Reality',
         body:
-          'The rotten court of Denmark runs on deception: Claudius smiles while concealing murder, Hamlet performs madness, Polonius spies, and "one may smile, and smile, and be a villain." Hamlet’s obsession with what is "seems" versus what truly "is" drives his demand for proof before action.\n\nThe play-within-a-play makes the theme literal — theater used to expose hidden truth.',
+          'The rotten court of Denmark runs on deception: Claudius smiles while concealing murder, Hamlet performs madness, Polonius spies, and "one may smile, and smile, and be a villain." Hamlet’s obsession with what merely "seems" against what truly "is" drives his demand for proof before action.\n\nThe play-within-a-play makes the theme literal — theater used to expose hidden truth.',
       },
       {
         heading: 'Mortality and the "To be or not to be" Question',
@@ -122,7 +122,7 @@ export const classics2: Book[] = [
       {
         heading: 'Toxic Ambition and "Hustle" Culture',
         body:
-          'Lady Macbeth’s goading — that real strength means doing whatever it takes — speaks to a modern culture that can glorify ruthless ambition and "winning at all costs." The play is a warning about what is lost when achievement is severed from ethics, and about the psychological toll that hidden guilt eventually exacts.',
+          'Lady Macbeth’s goading — that real strength means doing whatever it takes — has a long afterlife in a culture that can glorify ruthless ambition and "winning at all costs." The play is a warning about what is lost when achievement is severed from ethics, and about the psychological toll that hidden guilt eventually exacts.',
       },
     ],
     quotes: [
@@ -205,7 +205,7 @@ export const classics2: Book[] = [
       {
         heading: 'Teen Mental Health and Impulsive Tragedy',
         body:
-          'Two teenagers, swept by overwhelming emotion and a sense that life is unbearable without each other, make irreversible decisions in moments of despair. Read today, the ending speaks to conversations about adolescent impulsivity, untreated emotional crisis, and the danger of romanticizing self-destruction — a reminder of why adults in young people’s lives matter.',
+          'Two teenagers, swept by overwhelming emotion and a sense that life is unbearable without each other, make irreversible decisions in moments of despair. Read today, the ending lands in the middle of conversations about adolescent impulsivity, untreated emotional crisis, and the danger of romanticizing self-destruction — a reminder of why adults in young people’s lives matter.',
       },
     ],
     quotes: [

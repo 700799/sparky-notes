@@ -42,12 +42,12 @@ export const awardFiction: Book[] = [
       {
         heading: 'Intersection of Race and Gender',
         body:
-          'Celie’s suffering at the hands of both a racist society and the men in her own community speaks directly to 2026 conversations about intersectionality and the particular burdens borne by Black women, a framework now central to discussions of justice and representation.',
+          'Celie is pressed from two directions at once — a racist society outside the door, violent men inside it — and Walker refused to pretend one could be discussed without the other. Scholars later built the vocabulary of intersectionality to name exactly that double weight; the novel had already dramatized it, in Celie’s own voice, years before the term existed.',
       },
       {
         heading: 'Surviving and Naming Abuse',
         body:
-          'The novel’s frank treatment of domestic and sexual abuse, and Celie’s journey from silence to speech, resonates with contemporary movements that emphasize believing survivors, naming abuse, and reclaiming one’s story.',
+          'Celie begins the novel unable to tell anyone but God what is being done to her, and ends it telling everyone — which is the arc every survivors’ movement since has asked the world to make room for. Her letters model what believing a survivor actually requires: listening long enough for the silence to become speech.',
       },
     ],
     quotes: [
@@ -55,7 +55,7 @@ export const awardFiction: Book[] = [
         quote: 'I think it pisses God off if you walk by the color purple in a field somewhere and don’t notice it.',
         speaker: 'Shug',
         significance:
-          'Captures the novel’s reimagined spirituality, which finds the divine in beauty and joy rather than in submission.',
+          'Shug hands Celie a new theology in one sentence — a God found in beauty and pleasure rather than fear — and gives the novel its title in the bargain.',
       },
       {
         quote: 'I’m poor, I’m black, I may be ugly and can’t cook… But I’m here.',
@@ -106,7 +106,7 @@ export const awardFiction: Book[] = [
       {
         heading: 'The Many Faces of Racism',
         body:
-          'By giving each stop on the railroad its own logic of oppression, from outright terror to paternalistic "uplift" that conceals forced sterilization, Whitehead argues that white supremacy is not a single historical evil but a shape-shifting system that adapts and persists, which lends the historical novel a pointed contemporary resonance.',
+          'By giving each stop on the railroad its own logic of oppression, from outright terror to paternalistic "uplift" that conceals forced sterilization, Whitehead argues that white supremacy is not a single historical evil but a shape-shifting system that adapts and persists. The history keeps reading like news, and he built the book so it would.',
       },
       {
         heading: 'Cora as Witness and Survivor',
@@ -118,24 +118,24 @@ export const awardFiction: Book[] = [
       {
         heading: 'Reckoning with National History',
         body:
-          'The novel’s insistence on confronting the brutal foundations of American prosperity aligns with 2026 debates about how the history of slavery should be taught and memorialized, and about the ongoing legacy of that history in present-day inequality.',
+          'America is still arguing about how its founding brutality should be taught, which books about it belong in schools, and what is owed for it — and Whitehead’s novel walks straight into that argument. Its answer to the softened textbook version is Cora’s eyes: look at what prosperity was built on, stop by stop, and then decide what to call it.',
       },
       {
         heading: 'The Persistence of Systemic Racism',
         body:
-          'By showing racism reinventing itself from state to state, the novel speaks to contemporary arguments that discrimination adapts into new institutional forms over time rather than simply disappearing, a central idea in current discussions of systemic injustice.',
+          'Each state Cora escapes into has abolished the lash and invented something subtler — medical experiments dressed as uplift, extermination dressed as order. That is the novel’s sharpest contemporary claim: discrimination rarely dies, it redecorates. Readers tracing systemic injustice from plantation to prison to algorithm will recognize the pattern Whitehead laid out stop by stop.',
       },
     ],
     quotes: [
       {
         quote: 'If you want to see what this nation is all about, you have to ride the rails. Look outside as you speed through, and you’ll find the true face of America.',
         significance:
-          'Frames the literal railroad as a device for surveying the whole nation’s relationship to race.',
+          'A station agent tells Cora this as the train carries her into darkness, and the irony lands hard: from the rails there is nothing to see — the true face of America must be inferred from the tunnel.',
       },
       {
         quote: 'Here’s one delusion: that we can escape slavery. We can’t. Its scars will never fade.',
         significance:
-          'Articulates the novel’s argument about the enduring, inescapable legacy of slavery.',
+          'The line strips away the comfort of the escape narrative itself: a person can flee the plantation, but the scars travel with her, and with the country.',
       },
     ],
     highlights: [
@@ -175,7 +175,7 @@ export const awardFiction: Book[] = [
       {
         heading: 'Love Amid Annihilation',
         body:
-          'At its heart the novel is a story of paternal love so fierce that it persists even when the world offers no reason for hope. The father’s entire existence narrows to the survival and moral preservation of his son, and McCarthy presents this love as the one meaning that remains when civilization, nature, and even the future have been stripped away.',
+          'Strip away civilization, nature, and the future itself, and what McCarthy finds left is a father’s love for his son — fierce, wordless, and total. The man’s whole existence narrows to two tasks, keeping the boy alive and keeping him good, and the novel treats that love as the last meaning standing when every other reason for hope has burned.',
       },
       {
         heading: '"Carrying the Fire"',
@@ -192,12 +192,12 @@ export const awardFiction: Book[] = [
       {
         heading: 'Climate Catastrophe and Collapse',
         body:
-          'Though the cause of the novel’s apocalypse is left unnamed, its vision of a dead, ash-choked planet resonates powerfully with 2026 anxieties about climate catastrophe, environmental collapse, and the fragility of the systems that sustain human life.',
+          'McCarthy never names what killed the world, and the omission has kept the book current: each generation of readers supplies its own catastrophe. In 2026 the ash-choked sky reads as climate collapse, and the novel’s real subject — how quickly the systems that feed and warm us could stop — needs no updating at all.',
       },
       {
         heading: 'Morality at the End of the World',
         body:
-          'The father’s insistence on remaining one of the "good guys" even when survival might be easier through cruelty speaks to enduring questions about whether morality is a luxury of stable times or a choice that defines us most when everything else is gone.',
+          'Cruelty would be easier; the road is full of people who chose it. The father’s refusal — hungry, dying, and still declining to steal from the helpless or eat the dead — poses the book’s hardest question plainly: is morality a luxury of stable times, or the one choice that still defines a person when everything else is gone?',
       },
     ],
     quotes: [
@@ -205,12 +205,12 @@ export const awardFiction: Book[] = [
         quote: 'You have to carry the fire. … It’s inside you. It was always there. I can see it.',
         speaker: 'The father',
         significance:
-          'The novel’s central metaphor for preserving goodness and hope against despair.',
+          'The dying father hands his son the novel’s central metaphor like an inheritance: the fire is goodness itself, and the boy must carry it now.',
       },
       {
         quote: 'Each the other’s world entire.',
         significance:
-          'Captures how, in a dead world, the father and son become everything to each other.',
+          'Four words hold the whole book: in a dead world, the father and son are each other’s entire remaining reason.',
       },
     ],
     highlights: [
@@ -267,25 +267,25 @@ export const awardFiction: Book[] = [
       {
         heading: 'Truth, Narrative, and Belief',
         body:
-          'The novel’s question of which story to believe, and its suggestion that we choose our truths, resonates with 2026 concerns about competing narratives, the role of belief in shaping reality, and the difficulty of agreeing on facts in a fractured information landscape.',
+          'Pi offers two accounts of the same catastrophe and asks his listeners to choose — an innocent question in 2001 that has grown teeth since. In a 2026 information landscape where competing versions of every event fight for belief, the novel’s wager cuts both ways: choosing the better story can be an act of faith, and it can also be how people talk themselves out of the facts.',
       },
       {
         heading: 'Religious Pluralism',
         body:
-          'Pi’s joyful refusal to choose among Hinduism, Christianity, and Islam speaks to ongoing conversations about religious tolerance and pluralism, modeling an openness to multiple faiths at a time of frequent religious conflict.',
+          'Pi simply declines to pick one God, to the bafflement of his three separate religious teachers — one of the book’s gentlest and most subversive jokes. At a time of hardened religious conflict, his cheerful pluralism still offers a working alternative: a believer more interested in loving God than in winning the argument about Him.',
       },
     ],
     quotes: [
       {
         quote: 'I have a story that will make you believe in God.',
         significance:
-          'The framing promise that sets up the novel’s exploration of faith and storytelling.',
+          'An old man makes this promise to the novelist in the frame story, and the whole book is the promise being kept — or tested, depending on which ending the reader chooses.',
       },
       {
         quote: 'So which story do you prefer? … And so it goes with God.',
         speaker: 'Pi',
         significance:
-          'The novel’s pivotal challenge, equating the choice of the "better story" with the choice to believe.',
+          'Pi puts the novel’s entire argument into one question for the investigators: choosing the better story, he implies, is what believing in God has always been.',
       },
     ],
     highlights: [
@@ -342,12 +342,12 @@ export const awardFiction: Book[] = [
       {
         heading: 'Bioethics and Cloning',
         body:
-          'The novel’s premise speaks directly to 2026 debates about cloning, genetic engineering, organ donation, and the ethics of creating or using human life as a means to an end, questions made newly urgent by advances in biotechnology.',
+          'Biotechnology has been catching up with Ishiguro’s premise ever since he wrote it: gene editing, lab-grown organs, and embryo screening have moved his questions from thought experiment to policy committee. The novel’s contribution to those 2026 debates is not an argument but a face — it makes the reader love the people a system was designed to use up.',
       },
       {
         heading: 'Whose Lives Are Valued',
         body:
-          'The society’s willingness to raise an entire class of people purely to be harvested resonates with broader concerns about how systems can dehumanize and exploit certain groups while the majority looks away, a dynamic visible in many contemporary injustices.',
+          'Nobody in the novel is cruel to the clones; society simply agrees not to think about them, because thinking would cost too much. That arrangement — comfort purchased with other people’s lives, maintained by collective not-looking — is the book’s real subject, and readers keep finding its shape in sweatshop labor, border policy, and every supply chain they prefer not to examine.',
       },
     ],
     quotes: [
@@ -355,13 +355,13 @@ export const awardFiction: Book[] = [
         quote: 'I keep thinking about a river somewhere, with the water moving really fast. And these two people in the water… they have to let go, drift apart.',
         speaker: 'Tommy',
         significance:
-          'A poignant image for the lovers’ inability to hold onto each other or escape their fate.',
+          'Tommy offers Kathy this image near the end — two people in a current, holding on as long as they can — and it becomes the novel’s gentlest statement of its cruelest fact.',
       },
       {
         quote: 'We took away your art because we thought it would reveal your souls. Or to put it more finely, we did it to prove you had souls at all.',
         speaker: 'Miss Emily',
         significance:
-          'Reveals that the students’ humanity was something that had to be argued for, and largely denied.',
+          'Miss Emily’s confession lands like a trapdoor: the gallery of childhood art existed to prove the students had souls, which means the world had officially doubted it.',
       },
     ],
     highlights: [
@@ -401,7 +401,7 @@ export const awardFiction: Book[] = [
       {
         heading: 'Two Stories Converging',
         body:
-          'Doerr structures the novel as two parallel narratives, Marie-Laure’s and Werner’s, that alternate in short chapters and move across different time frames before finally meeting. This braided structure builds anticipation and underscores the novel’s theme that distant, separate lives can be invisibly linked and ultimately brought together.',
+          'Doerr structures the novel as two parallel narratives, Marie-Laure’s and Werner’s, that alternate in short chapters and move across different time frames before finally meeting. The braided structure does the theme’s work for it: two lives that could not be more separate are shown, chapter by alternating chapter, to have been invisibly converging all along.',
       },
       {
         heading: 'The Invisible Light of the Title',
@@ -411,31 +411,31 @@ export const awardFiction: Book[] = [
       {
         heading: 'Moral Choice Within a Machine',
         body:
-          'Werner’s arc dramatizes the agonizing question of individual conscience within a monstrous system, as his technical gifts make him complicit in Nazi violence even as he recognizes its evil. The novel explores how ordinary people are swept into atrocity and what small acts of resistance or decency remain possible.',
+          'Werner’s arc dramatizes the agonizing question of individual conscience within a monstrous system, as his technical gifts make him complicit in Nazi violence even as he recognizes its evil. Werner is neither hero nor monster but something more uncomfortable — an ordinary, gifted boy swept along by a machine, discovering too late which small acts of decency were still in his power.',
       },
     ],
     currentEvents: [
       {
         heading: 'Complicity and Conscience',
         body:
-          'Werner’s struggle to retain his humanity while serving an evil cause speaks to enduring 2026 questions about individual responsibility within harmful institutions and about the cost of going along with systems one knows to be wrong.',
+          'Werner’s predicament — a talented person whose skills serve a machine he knows is wrong — has not gone anywhere. Engineers, analysts, and employees of every harmful institution since have faced his arithmetic: the cost of refusing, weighed against the slower cost of going along. The novel declines to make that choice look easy, which is exactly why it is useful.',
       },
       {
         heading: 'Connection Across Divides',
         body:
-          'The novel’s image of invisible radio waves linking a French girl and a German boy resonates with contemporary hopes that communication and shared humanity can bridge even the deepest national and ideological divides.',
+          'A French girl and a German boy, raised by nations at war, are joined by a science broadcast neither country would have sanctioned. In an era of hardened divides, the novel’s faith in the signal — the voice that crosses the border whether or not the border agrees — remains its most quietly hopeful idea.',
       },
     ],
     quotes: [
       {
         quote: 'Open your eyes and see what you can with them before they close forever.',
         significance:
-          'A guiding exhortation in the novel to perceive beauty and meaning while one can.',
+          'The French science broadcast gives Werner this instruction as a boy, and it follows him through the novel as both gift and accusation.',
       },
       {
         quote: 'So how, children, does the brain, which lives without a spark of light, build for us a world full of light?',
         significance:
-          'Frames the novel’s preoccupation with unseen light, perception, and the inner life.',
+          'The radio voice poses the question that names the book: the brain lives in darkness and builds a world of light, which is what Marie-Laure does on every page.',
       },
     ],
     highlights: [
@@ -492,24 +492,24 @@ export const awardFiction: Book[] = [
       {
         heading: 'Immigrant and Diaspora Identity',
         body:
-          'Oscar’s struggle to reconcile his Dominican heritage with his American upbringing speaks to 2026 conversations about hyphenated identity, the second-generation immigrant experience, and the search for belonging between cultures.',
+          'Oscar is too American for Santo Domingo and too Dominican for New Jersey, and the hyphen in between is where the whole novel lives. Second-generation readers recognize the condition on sight — fluent in two cultures, fully licensed by neither — and Díaz’s refusal to translate his Spanglish for outsiders makes the point formally: belonging should not require subtitles.',
       },
       {
         heading: 'Confronting Dictatorship and Historical Trauma',
         body:
-          'The novel’s excavation of the Trujillo dictatorship’s violence resonates with ongoing efforts to reckon with the legacies of authoritarian regimes and to recover histories that official narratives tried to erase.',
+          'Most American readers met the Trujillo dictatorship for the first time in Díaz’s furious footnotes, which smuggle a history lesson the official record spent decades suppressing into a comedy about a lovesick nerd. Everywhere authoritarian regimes have fallen, the same work continues — recovering what the regime erased — and the novel shows fiction doing that work with style.',
       },
     ],
     quotes: [
       {
         quote: 'It’s never the changes we want that change everything.',
         significance:
-          'Captures the novel’s sense of lives shaped by forces, and curses, beyond the characters’ control.',
+          'Yunior drops this line like a shrug, and it carries the book’s fatalism: the changes that remake these lives are never the ones anybody asked for.',
       },
       {
         quote: 'Anything you can dream… you can be.',
         significance:
-          'Reflects Oscar’s hopeful, fantasy-fueled longing against a world that keeps rejecting him.',
+          'Oscar holds onto this comic-book faith through every rejection, and the novel honors it even while counting what it costs him.',
       },
     ],
     highlights: [
@@ -549,7 +549,7 @@ export const awardFiction: Book[] = [
       {
         heading: '"Survival Is Insufficient"',
         body:
-          'The Traveling Symphony’s motto, borrowed from "Star Trek," encapsulates the novel’s central argument that human beings need more than mere survival, that art, beauty, and meaning are essential to a life worth living. The persistence of Shakespeare and music after the collapse insists that culture is not a luxury but a necessity of the human spirit.',
+          'The Traveling Symphony paints its motto, borrowed from "Star Trek," on the lead caravan: survival is insufficient. The whole novel is an argument for those three words. Twenty years after the collapse, people walk miles to hear Shakespeare performed by lamplight — proof, in Mandel’s telling, that art was never a luxury of civilization but one of its load-bearing walls.',
       },
       {
         heading: 'Interwoven Time and Connection',
@@ -566,24 +566,24 @@ export const awardFiction: Book[] = [
       {
         heading: 'Pandemic and Its Aftermath',
         body:
-          'Written before but read powerfully after the COVID-19 pandemic, the novel’s depiction of a world-altering virus speaks directly to 2026 reflections on collective trauma, fragility, and how societies remember and recover from global crises.',
+          'Mandel wrote her pandemic years before the real one arrived, and readers who picked the book up after 2020 found it almost unbearably familiar — the rumors, the emptying cities, the last normal evening nobody recognized as last. What they also found was consolation: a novel certain that something human survives the worst, and that remembering the lost world is itself a way of rebuilding it.',
       },
       {
         heading: 'The Value of Art in Hard Times',
         body:
-          'The Traveling Symphony’s insistence on performing Shakespeare amid ruin resonates with renewed contemporary appreciation for the role of art, music, and shared culture in sustaining communities through difficulty.',
+          'Anyone who streamed concerts from a locked-down living room or read novels through a crisis already knows what the Traveling Symphony knows: when everything else contracts, people reach for art, not despite hard times but because of them. The troupe performing "King Lear" for lakeside settlements simply takes that instinct to its furthest point.',
       },
     ],
     quotes: [
       {
         quote: 'Survival is insufficient.',
         significance:
-          'The Traveling Symphony’s motto and the novel’s thesis that humans need art and meaning, not just life.',
+          'Three words painted on a caravan carry the novel’s entire thesis: staying alive is the floor of a human life, not the point of one.',
       },
       {
         quote: 'Hell is the absence of the people you long for.',
         significance:
-          'Reframes the apocalypse not as physical danger but as the ache of lost human connection.',
+          'The line comes from the "Station Eleven" comic within the novel, and it relocates the apocalypse: the true disaster is not the ruins but the absence of the people you long for.',
       },
     ],
     highlights: [
@@ -600,7 +600,7 @@ export const awardFiction: Book[] = [
       {
         title: 'The Station Eleven comic',
         detail:
-          'A mysterious homemade comic book quietly links characters across the lost and surviving worlds.',
+          'A homemade comic book threads quietly between the lost world and the surviving one.',
       },
     ],
   },

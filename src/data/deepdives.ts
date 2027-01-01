@@ -31,7 +31,7 @@ export const deepDives: Record<string, BookDeepDive> = {
         name: 'Winston Smith',
         role: 'The protagonist, who works in the Records Department of the Ministry of Truth',
         motivation:
-          'Winston is driven by a deep hunger for truth, for memory, and for authentic human feeling in a world that is built entirely upon lies.',
+          'A hunger for truth, for memory, and for authentic human feeling drives Winston in a world built entirely upon lies.',
         arc:
           'He moves from secret rebellion and fragile hope, through the false triumph of his love affair and apparent recruitment into the Brotherhood, to a total psychological defeat in which his inner self is utterly destroyed.',
       },
@@ -41,7 +41,7 @@ export const deepDives: Record<string, BookDeepDive> = {
         motivation:
           'Julia is motivated by a desire for personal, bodily freedom and pleasure rather than by any political ideology, so that she rebels, as she puts it, "from the waist down."',
         arc:
-          'She embodies a purely private form of resistance, and like Winston she is eventually broken and made to betray him, which demonstrates that the Party can defeat even the apolitical rebel.',
+          'Hers is a purely private resistance, and like Winston she is eventually broken and made to betray him — proof that the Party can defeat even a rebel who wants nothing more political than pleasure.',
       },
       {
         name: "O'Brien",
@@ -49,7 +49,7 @@ export const deepDives: Record<string, BookDeepDive> = {
         motivation:
           'O’Brien pursues power for its own sake and holds a chilling, entirely sincere belief in the Party’s worldview.',
         arc:
-          'He is the false friend who turns into an inquisitor, and although he does not change across the novel, he serves to reveal its darkest thesis about the nature of power.',
+          'He is the false friend who turns inquisitor, and although he himself never changes across the novel, its darkest thesis about the nature of power comes out of his calm, reasonable mouth.',
       },
       {
         name: 'Big Brother',
@@ -57,7 +57,7 @@ export const deepDives: Record<string, BookDeepDive> = {
         motivation:
           'Big Brother exists in order to be the eternal, infallible face of absolute authority.',
         arc:
-          'He never appears in person and remains pure image throughout, which demonstrates how political power can be sustained through a manufactured icon rather than a real individual.',
+          'He never appears in person and remains pure image throughout; a manufactured face, the novel suggests, can hold up an entire state more reliably than any living ruler could.',
       },
     ],
     themeAnalysis: [
@@ -156,7 +156,7 @@ export const deepDives: Record<string, BookDeepDive> = {
         name: 'Sonya Marmeladov',
         role: 'A young woman forced into prostitution who becomes the novel’s moral center',
         motivation:
-          'She is motivated by self-sacrificing love and by a deep Christian faith, both as she tries to save her family and as she works to save Raskolnikov’s soul.',
+          'Self-sacrificing love and a deep Christian faith move everything she does, first in feeding her family and then in fighting for Raskolnikov’s soul.',
         arc:
           'She remains steadfast throughout the novel, and she ultimately becomes the agent of Raskolnikov’s redemption, choosing to follow him into Siberian exile.',
       },
@@ -166,7 +166,7 @@ export const deepDives: Record<string, BookDeepDive> = {
         motivation:
           'His aim is to bring Raskolnikov to a genuine confession, which he pursues as much for the sake of the young man’s soul as for the sake of justice.',
         arc:
-          'He serves as a psychologically astute foil who never needs hard evidence, since he understands that Raskolnikov’s own conscience will do his work for him.',
+          'He never needs hard evidence, because he has understood from the start that Raskolnikov’s own conscience will do the work for him; his interviews are less interrogations than invitations.',
       },
       {
         name: 'Svidrigailov',
@@ -174,7 +174,7 @@ export const deepDives: Record<string, BookDeepDive> = {
         motivation:
           'He is driven by the pursuit of pleasure and by a desperate desire to escape his own inner emptiness.',
         arc:
-          'He functions as a dark mirror of Raskolnikov, a version of the man entirely without conscience, and his despairing suicide reveals the alternative that awaits a soul that refuses redemption.',
+          'He is Raskolnikov’s dark mirror, the same man with the conscience taken out, and his despairing suicide shows what waits for a soul that refuses redemption.',
       },
     ],
     themeAnalysis: [
@@ -233,7 +233,7 @@ export const deepDives: Record<string, BookDeepDive> = {
       { prompt: 'Why is the actual trial given so little space in the novel, and what does this choice suggest about Dostoevsky’s idea of punishment?', type: 'discussion' },
       { prompt: 'Is Sonya a realistic character or primarily a symbol, and what role does faith play in the novel’s vision of redemption?', type: 'discussion' },
       { prompt: 'Analyze Svidrigailov and Luzhin as "doubles" of Raskolnikov, and explain what alternative fates each of them represents.', type: 'essay' },
-      { prompt: 'Examine the way the setting of St. Petersburg and its cramped rooms functions as an extension of Raskolnikov’s psychology.', type: 'essay' },
+      { prompt: 'Examine how the setting of St. Petersburg, with its heat and its cramped rooms, extends Raskolnikov’s psychology onto the page.', type: 'essay' },
       { prompt: 'Argue whether or not Dostoevsky successfully refutes the idea that the ends can justify the means.', type: 'essay' },
     ],
     aboutAuthor:
@@ -242,7 +242,7 @@ export const deepDives: Record<string, BookDeepDive> = {
 
   'the-great-gatsby': {
     whatMakesItFamous:
-      '*The Great Gatsby* is widely regarded as the great American novel, the definitive portrait of the Jazz Age and the most enduring literary meditation on the American Dream. Its final line, in which "we beat on, boats against the current, borne back ceaselessly into the past," and its central image of Gatsby reaching out toward the green light are among the most frequently quoted passages in all of literature.\n\nRemarkably, the novel was a commercial disappointment during Fitzgerald’s lifetime, and he died in 1940 believing himself a failure. Its reputation exploded after the Second World War, when it was distributed in large numbers to American soldiers, and it has since sold tens of millions of copies, become a fixture of high-school curricula, and inspired countless films and adaptations. Its fame rests on the way Fitzgerald transforms a short, jazzy story of glamour and adultery into a profound elegy for hope, money, and the impossibility of repeating the past.',
+      '*The Great Gatsby* is widely regarded as the great American novel, the definitive portrait of the Jazz Age and the most enduring literary meditation on the American Dream. Its final line, with its boats "borne back ceaselessly into the past," and its central image of Gatsby reaching out toward the green light are among the most frequently quoted passages in all of literature.\n\nRemarkably, the novel was a commercial disappointment during Fitzgerald’s lifetime, and he died in 1940 believing himself a failure. Its reputation exploded after the Second World War, when it was distributed in large numbers to American soldiers, and it has since sold tens of millions of copies, become a fixture of high-school curricula, and inspired countless films and adaptations. Its fame rests on the way Fitzgerald transforms a short, jazzy story of glamour and adultery into a profound elegy for hope, money, and the impossibility of repeating the past.',
     plotSummary: [
       {
         heading: 'Chapters One to Three — Arrival and the parties',
@@ -354,7 +354,7 @@ export const deepDives: Record<string, BookDeepDive> = {
       { prompt: 'Discuss the role of geography, including East Egg, West Egg, and the Valley of Ashes, in conveying the novel’s themes of class.', type: 'essay' },
     ],
     aboutAuthor:
-      'F. Scott Fitzgerald (1896–1940) was both the chronicler and the embodiment of what he himself named the "Jazz Age." Together with his glamorous and troubled wife Zelda, he lived in the very world of wealth, parties, and excess that the novel simultaneously celebrates and condemns, and much of Gatsby’s longing draws on Fitzgerald’s own early rejection by a wealthy young woman who married someone richer, before he later won back his first love, Zelda, after he had achieved success.\n\nFitzgerald considered *The Great Gatsby*, published in 1925, to be his masterpiece, but it sold poorly and the critics were lukewarm, and he spent his later years struggling financially, writing for Hollywood, and battling alcoholism, before dying of a heart attack at the age of forty-four, convinced that he had failed. The novel’s posthumous rise to the very summit of American literature is one of literary history’s great reversals, and a poignant real-life echo of its own themes of dreams, reinvention, and the cruelty of time.',
+      'F. Scott Fitzgerald (1896–1940) was both the chronicler and the embodiment of what he himself named the "Jazz Age." Together with his glamorous and troubled wife Zelda, he lived in the very world of wealth, parties, and excess that the novel simultaneously celebrates and condemns, and much of Gatsby’s longing draws on Fitzgerald’s own early rejection by a wealthy young woman who married someone richer, before he later won back his first love, Zelda, after he had achieved success.\n\nFitzgerald considered *The Great Gatsby*, published in 1925, to be his masterpiece, but it sold poorly and the critics were lukewarm, and he spent his later years struggling financially, writing for Hollywood, and battling alcoholism, before dying of a heart attack at the age of forty-four, convinced that he had failed. The novel’s posthumous rise to the very summit of American literature is one of literary history’s great reversals — a real-life echo, crueler than anything in the book, of its own themes of dreams, reinvention, and time.',
   },
 
   'to-kill-a-mockingbird': {
@@ -390,9 +390,9 @@ export const deepDives: Record<string, BookDeepDive> = {
         name: 'Atticus Finch',
         role: 'Scout’s father, a principled small-town lawyer',
         motivation:
-          'Atticus is motivated by a determination to do what is right and to model moral courage and empathy for his children, whatever the personal cost may be.',
+          'A determination to do what is right, and to model moral courage for his children whatever it costs him, governs everything Atticus does.',
         arc:
-          'He functions as the novel’s moral constant, so that he does not so much change as reveal, through the ordeal of the trial, exactly what genuine integrity looks like.',
+          'He is the novel’s moral constant: rather than change, he is revealed, and the ordeal of the trial shows exactly what his quiet integrity is made of.',
       },
       {
         name: 'Jem Finch',
@@ -406,7 +406,7 @@ export const deepDives: Record<string, BookDeepDive> = {
         name: 'Boo (Arthur) Radley',
         role: 'The reclusive and feared neighbor',
         motivation:
-          'Boo is motivated by a quiet, protective care for the children, which he expresses only from the shadows.',
+          'What moves Boo is a quiet, protective care for the children, expressed only from the shadows — small gifts, a mended pair of pants, a blanket on a cold night.',
         arc:
           'He is transformed over the course of the novel from a figure of childish terror into its hidden "mockingbird" and, ultimately, the children’s savior.',
       },
@@ -447,7 +447,7 @@ export const deepDives: Record<string, BookDeepDive> = {
       {
         name: 'The mad dog',
         meaning:
-          'The scene in which Atticus shoots the rabid dog symbolizes his confronting of the "madness" of racism that has infected the entire town.',
+          'The scene in which Atticus shoots the rabid dog prefigures his stand at the trial: the town’s madness walks down a quiet street, nobody else will face it, and the mildest man in Maycomb turns out to be the one with the steady hand.',
       },
     ],
     style: [

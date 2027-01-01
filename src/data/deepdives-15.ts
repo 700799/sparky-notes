@@ -52,7 +52,7 @@ export const deepDives15: Record<string, BookDeepDive> = {
         role: 'Bishop of Milan, the intellect that unlocked the door',
         motivation:
           'Ambrose, a Roman aristocrat turned churchman, simply does his work — preaching, administering, reading silently in a way that astonished visitors — and his refusal to court the famous young professor is itself part of the lesson.',
-        arc: 'He functions as the proof Augustine needed that faith and first-rate intelligence could coexist, dissolving objections less by argument than by existing.',
+        arc: 'He is the proof Augustine needed that faith and first-rate intelligence could coexist, and he dissolves objections less by argument than by existing.',
       },
       {
         name: 'Alypius',
@@ -657,7 +657,7 @@ export const deepDives15: Record<string, BookDeepDive> = {
       {
         heading: 'Anonymity as rhetoric',
         body:
-          'The text effaces its author completely — no anecdotes, no names, no credentials — and speaks in a communal "we" distilled from a whole movement’s notebooks. The erasure is doctrine enacted as style: a book counseling the hidden life arrived hidden, and the centuries-long dispute over who wrote it stands as an accidental monument to its thesis.',
+          'The text effaces its author completely — no anecdotes, no names, no credentials — and speaks in a communal "we" distilled from a whole movement’s notebooks. The erasure is doctrine enacted as style: a book counseling the hidden life arrived hidden, and the centuries-long dispute over who wrote it became an accidental monument to its thesis.',
       },
     ],
     studyQuestions: [

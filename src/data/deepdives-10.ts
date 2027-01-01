@@ -4,7 +4,7 @@ import type { BookDeepDive } from './types';
 export const deepDives10: Record<string, BookDeepDive> = {
   'zen-mind-beginners-mind': {
     whatMakesItFamous:
-      '*Zen Mind, Beginner’s Mind* is the most beloved and most widely read book on Zen practice in the English language, continuously in print since 1970 and pressed into the hands of virtually every Western student who has ever asked where to begin. Its opening sentence, "In the beginner’s mind there are many possibilities, but in the expert’s there are few," has traveled far beyond Buddhism into design studios, laboratories, and boardrooms, and Steve Jobs’s well-known devotion to the book gave it a second life as Silicon Valley scripture.\n\nIts fame is inseparable from its modesty. Where other spiritual classics promise breakthroughs, this one patiently talks its reader out of wanting any, and that refusal — delivered in Suzuki’s plain, warm, slightly broken English — turned a set of informal talks to California students into a permanent classic that readers reread for decades without exhausting.',
+      '*Zen Mind, Beginner’s Mind* is the most beloved and most widely read book on Zen practice in the English language, continuously in print since 1970 and pressed into the hands of virtually every Western student who has ever asked where to begin. Its opening sentence — the beginner’s mind holds many possibilities, the expert’s few — has traveled far beyond Buddhism into design studios, laboratories, and boardrooms, and Steve Jobs’s well-known devotion to the book gave it a second life as Silicon Valley scripture.\n\nIts fame is inseparable from its modesty. Where other spiritual classics promise breakthroughs, this one patiently talks its reader out of wanting any, and that refusal — delivered in Suzuki’s plain, warm, slightly broken English — turned a set of informal talks to California students into a permanent classic that readers reread for decades without exhausting.',
     plotSummary: [
       {
         heading: 'Right practice: how to sit',
@@ -42,7 +42,7 @@ export const deepDives10: Record<string, BookDeepDive> = {
         role: 'The thirteenth-century founder of Suzuki’s lineage, quoted throughout',
         motivation:
           'Dogen’s teaching that practice and enlightenment are one underwrites the entire book.',
-        arc: 'He functions as the deep root beneath Suzuki’s casual surface, the classical authority whose difficult philosophy the talks translate into kitchen-table English.',
+        arc: 'He is the deep root beneath Suzuki’s casual surface, the classical authority whose difficult philosophy the talks translate into kitchen-table English.',
       },
     ],
     themeAnalysis: [
@@ -110,7 +110,7 @@ export const deepDives10: Record<string, BookDeepDive> = {
 
   'the-way-of-zen': {
     whatMakesItFamous:
-      '*The Way of Zen* was the book that introduced Zen Buddhism to the general Western reader, arriving in 1957 at the exact moment the Beat writers were making Zen a household word and supplying the clear, reliable account the fashion lacked. It became a bestseller, has never left print, and made Alan Watts the most famous explainer of Eastern thought in the West, a role his recorded lectures extended long after his death.\n\nIts fame rests on a rare combination, a book scholarly enough to trace Zen honestly from its Indian and Chinese roots yet so lucidly written that complete newcomers finish it feeling they have understood something that had always seemed deliberately obscure. For nearly seventy years it has been the standard answer to the question of what one should read first about Zen.',
+      '*The Way of Zen* was the book that introduced Zen Buddhism to the general Western reader, arriving in 1957 at the exact moment the Beat writers were making Zen a household word and supplying the clear, reliable account the fashion lacked. It became a bestseller, has never left print, and made Alan Watts the most famous explainer of Eastern thought in the West, a role his recorded lectures extended long after his death.\n\nWhat makes it rare is the combination: a book scholarly enough to trace Zen honestly from its Indian and Chinese roots, yet so lucidly written that complete newcomers finish it feeling they have understood something that had always seemed deliberately obscure. For nearly seventy years it has been the standard answer to the question of what one should read first about Zen.',
     plotSummary: [
       {
         heading: 'Background: from India through China',
@@ -216,7 +216,7 @@ export const deepDives10: Record<string, BookDeepDive> = {
 
   'peace-is-every-step': {
     whatMakesItFamous:
-      '*Peace Is Every Step* is one of the most widely read mindfulness books ever published, the gentle classic that carried Thich Nhat Hanh’s teaching to a global audience and helped plant the practices — conscious breathing, walking meditation, mindful eating — that the wellness culture of later decades mass-produced. Its foreword by the Dalai Lama and its author’s Nobel Peace Prize nomination by Martin Luther King Jr. signal its unusual standing, a how-to book with the moral weight of a life spent in war relief and exile.\n\nIts fame also rests on its form, a mosaic of tiny chapters — a tangerine, a red light, a sink of dishes — that made meditation feel possible inside an ordinary Western day. For countless readers it was the first book to suggest that peace is not a vacation from their life but a way of living it.',
+      '*Peace Is Every Step* is one of the most widely read mindfulness books ever published, the gentle classic that carried Thich Nhat Hanh’s teaching to a global audience and helped plant the practices — conscious breathing, walking meditation, mindful eating — that the wellness culture of later decades mass-produced. Its foreword by the Dalai Lama and its author’s Nobel Peace Prize nomination by Martin Luther King Jr. signal its unusual standing, a how-to book with the moral weight of a life spent in war relief and exile.\n\nThe form did as much as the teaching: a mosaic of tiny chapters — a tangerine, a red light, a sink of dishes — that made meditation feel possible inside an ordinary Western day. For countless readers it was the first book to suggest that peace is not a vacation from their life but a way of living it.',
     plotSummary: [
       {
         heading: 'Breathe: mindfulness in daily life',
@@ -396,7 +396,7 @@ export const deepDives10: Record<string, BookDeepDive> = {
       {
         name: 'Cold Mountain',
         meaning:
-          'The Han Shan poems Japhy translates thread through the novel, the ancient Chinese hermit serving as patron saint of its mountain Buddhism.',
+          'The Han Shan poems Japhy translates thread through the novel, and the ancient Chinese hermit becomes the patron saint of its mountain Buddhism.',
       },
       {
         name: 'Wine',

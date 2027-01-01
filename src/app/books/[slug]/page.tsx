@@ -66,6 +66,7 @@ export default async function BookGuidePage({
   const toc = dd
     ? [
         ['famous', 'Why it’s famous'],
+        ...(dd.centralIdea ? [['idea', 'Big idea']] : []),
         ['plot', 'Plot summary'],
         ...(dd.timeline?.length ? [['timeline', 'Timeline']] : []),
         ['characters', 'Characters'],
@@ -169,12 +170,32 @@ export default async function BookGuidePage({
               <Prose text={dd.whatMakesItFamous} />
             </section>
 
+            {/* 1b. The central idea + key takeaways */}
+            {(dd.centralIdea || (dd.keyInsights && dd.keyInsights.length > 0)) && (
+              <section>
+                <SectionHeading id="idea">🎯 The central idea</SectionHeading>
+                {dd.centralIdea && <Prose text={dd.centralIdea} />}
+                {dd.keyInsights && dd.keyInsights.length > 0 && (
+                  <ul className="mt-5 space-y-3">
+                    {dd.keyInsights.map((insight, i) => (
+                      <li
+                        key={i}
+                        className="flex gap-3 rounded-2xl bg-white p-4 shadow-card ring-1 ring-ink/5"
+                      >
+                        <span aria-hidden className="mt-0.5 font-bold text-spark-deep">
+                          ✦
+                        </span>
+                        <p className="text-[17px] leading-relaxed text-ink/85">{insight}</p>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </section>
+            )}
+
             {/* 2. Plot summary */}
             <section>
               <SectionHeading id="plot">📖 Plot summary</SectionHeading>
-              <p className="mt-1 text-ink/60">
-                What happens, section by section — with the major turning points.
-              </p>
               <div className="mt-4 space-y-6">
                 {dd.plotSummary.map((s) => (
                   <SectionBlock key={s.heading} section={s} />
@@ -186,9 +207,6 @@ export default async function BookGuidePage({
             {dd.timeline && dd.timeline.length > 0 && (
               <section>
                 <SectionHeading id="timeline">🧭 Story timeline</SectionHeading>
-                <p className="mt-1 text-base text-ink/60">
-                  The whole arc, beat by beat — watch for the dilemma and the climax.
-                </p>
                 <ol className="ml-2 mt-6 border-l-2 border-spark/30">
                   {dd.timeline.map((t, i) => {
                     const key = t.stage.toLowerCase();
@@ -243,7 +261,6 @@ export default async function BookGuidePage({
             {/* 4. Themes */}
             <section>
               <SectionHeading id="themes">💡 Themes</SectionHeading>
-              <p className="mt-1 text-ink/60">The big ideas the author explores.</p>
               <div className="mt-4 space-y-6">
                 {dd.themeAnalysis.map((s) => (
                   <SectionBlock key={s.heading} section={s} />
@@ -270,7 +287,6 @@ export default async function BookGuidePage({
             {/* 6. Literary analysis (style) */}
             <section>
               <SectionHeading id="style">✍️ Literary analysis</SectionHeading>
-              <p className="mt-1 text-ink/60">Writing style, tone, setting, and devices.</p>
               <div className="mt-4 space-y-6">
                 {dd.style.map((s) => (
                   <SectionBlock key={s.heading} section={s} />
@@ -326,9 +342,6 @@ export default async function BookGuidePage({
             {dd.controversial && (
               <section>
                 <SectionHeading id="memorable">🔥 Memorable &amp; controversial</SectionHeading>
-                <p className="mt-1 text-base text-ink/60">
-                  The moments nobody forgets — and the debates the book still starts.
-                </p>
                 <Prose text={dd.controversial} />
               </section>
             )}

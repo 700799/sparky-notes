@@ -30,12 +30,12 @@ export const growth: Book[] = [
       {
         heading: 'Present Tense, Novelistic Craft',
         body:
-          'The book is written in a driving present tense, so matches from decades past unfold with the anxiety of live television, and scenes are shaped with the craft of literary memoir rather than the as-told-to flatness of the genre. That craft is no accident, since Agassi recruited J.R. Moehringer, whose own memoir The Tender Bar he admired, and the collaboration set a standard that later athlete memoirs have chased.',
+          'The book is written in a driving present tense, so matches from decades past unfold with the anxiety of live television, and scenes are shaped with the craft of literary memoir rather than the as-told-to flatness of the genre. That craft is no accident: Agassi recruited J.R. Moehringer, whose own memoir The Tender Bar he admired, and the collaboration set a standard that later athlete memoirs have chased.',
       },
       {
         heading: 'The Father and the Dragon',
         body:
-          'Mike Agassi, the Iranian-born ex-boxer who built the ball machine and the champion, is the book’s most complicated figure, rendered with an honesty that refuses both villainy and absolution. The memoir’s deepest literary move is to let the dragon outlive childhood, reappearing as every coach, sponsor, and expectation that fires balls at Andre faster than he can decide whether he wants to hit them.',
+          'Mike Agassi, the Iranian-born ex-boxer who built the ball machine and the champion, is the book’s most complicated figure, rendered with an honesty that refuses both villainy and absolution. The memoir’s shrewdest stroke is to let the dragon outlive childhood, where it reappears as every coach, sponsor, and expectation that fires balls at Andre faster than he can decide whether he wants to hit them.',
       },
     ],
     currentEvents: [
@@ -104,7 +104,7 @@ export const growth: Book[] = [
       {
         heading: 'Comedy as a Delivery System',
         body:
-          'Noah writes scenes of poverty, violence, and absurd bureaucratic racism with stand-up timing, and the laughter is never a retreat from seriousness but the vehicle for it, since each joke smuggles in a precise lesson about how the system worked. The essays typically open with a short, essayistic explanation of an apartheid mechanism and then dramatize it through a childhood escapade, a structure that teaches history while appearing only to tell stories.',
+          'Noah writes scenes of poverty, violence, and absurd bureaucratic racism with stand-up timing, and the laughter is never a retreat from seriousness but the vehicle for it; each joke smuggles in a precise lesson about how the system worked. The essays typically open with a short, essayistic explanation of an apartheid mechanism and then dramatize it through a childhood escapade, a structure that teaches history while appearing only to tell stories.',
       },
       {
         heading: 'Language and the Chameleon Self',
@@ -278,7 +278,7 @@ export const growth: Book[] = [
       {
         heading: 'The Founder Myth Under Audit',
         body:
-          'Every 2026 argument about genius founders, hard-driving workplace cultures, and whether brilliance licenses brutality is conducted in the shadow of this book, which supplied the canonical case study. Readers now come to it as much to interrogate the myth as to admire it, and the text supports both readings, which is why it keeps being assigned.',
+          'Every 2026 argument about genius founders, hard-driving workplace cultures, and whether brilliance licenses brutality is conducted in the shadow of this book, which supplied the canonical case study. Readers now come to it as much to interrogate the myth as to admire it, and the text supports both readings, a flexibility that keeps it on syllabi.',
       },
       {
         heading: 'Design, Control, and the Devices We Live In',
@@ -340,17 +340,17 @@ export const growth: Book[] = [
       {
         heading: 'The Case-Study Engine',
         body:
-          'Gladwell’s signature method is to open with a puzzle, zoom into an irresistible story, and widen out to a general principle, and Outliers runs that engine at its smoothest, stacking hockey rosters, Hamburg stages, and 1890s New York garment lofts into a single argument. The craft lies in sequencing, since each case softens the reader for the next, larger claim about how chance masquerades as merit.',
+          'Gladwell’s signature method is to open with a puzzle, zoom into an irresistible story, and widen out to a general principle, and Outliers runs that engine at its smoothest, stacking hockey rosters, Hamburg stages, and 1890s New York garment lofts into a single argument. The craft lies in the sequencing: each case softens the reader for the next, larger claim about how chance masquerades as merit.',
       },
       {
         heading: 'The 10,000-Hour Idea and Its Limits',
         body:
-          'The book’s most famous export, the ten-thousand-hour rule, compresses research on expert practice into a memorable figure, and its very memorability became the book’s chief liability, since the underlying scientist, Anders Ericsson, objected that deliberate practice’s quality matters more than any hour count. The episode is now a standard lesson in how popularization trades precision for stickiness, a trade Gladwell openly accepts as the cost of being read.',
+          'The book’s most famous export, the ten-thousand-hour rule, compresses research on expert practice into a memorable figure, and its very memorability became the book’s chief liability once the underlying scientist, Anders Ericsson, objected that the quality of deliberate practice matters more than any hour count. The episode is now a standard lesson in how popularization trades precision for stickiness, a trade Gladwell openly accepts as the cost of being read.',
       },
       {
         heading: 'From Psychology to Politics',
         body:
-          'Beneath the anecdotes, Outliers is an argument about distributive justice, since if success requires accumulated opportunity rather than lone genius, then societies are deciding, through cutoff dates and school calendars and who gets the computer terminal, whom to make successful. The final chapter about his mother converts the thesis into autobiography and makes the political point personal.',
+          'Beneath the anecdotes, Outliers is an argument about distributive justice. If success requires accumulated opportunity rather than lone genius, then societies are deciding, through cutoff dates and school calendars and who gets the computer terminal, whom to make successful. The final chapter about his mother converts the thesis into autobiography and makes the political point personal.',
       },
     ],
     currentEvents: [
@@ -498,12 +498,12 @@ export const growth: Book[] = [
       {
         heading: 'A Book That Practices Its Thesis',
         body:
-          'Made to Stick is itself engineered to SUCCESs specifications, opening with a razor-blade-in-the-apple legend, proceeding by concrete cases, and closing each chapter with a clinic that applies the principle to a real message. The recursive craft is the argument, since a book about stickiness that failed to stick would refute itself, and this one has been quoted from memory by two decades of readers.',
+          'Made to Stick is itself engineered to SUCCESs specifications, opening with a razor-blade-in-the-apple legend, proceeding by concrete cases, and closing each chapter with a clinic that applies the principle to a real message. The recursion is the argument: a book about stickiness that failed to stick would refute itself, and this one has been quoted from memory by two decades of readers.',
       },
       {
         heading: 'The Curse of Knowledge as Tragic Flaw',
         body:
-          'The book’s deepest idea is borrowed from a famous Stanford experiment in which people tapping a song’s rhythm drastically overestimated how many listeners would name the tune, because the tappers could hear the music in their heads. The Heaths elevate this into the central tragedy of expertise, that knowing something makes you worse at conveying it, and every technique in the book is a workaround for that flaw.',
+          'The idea beneath everything is borrowed from a famous Stanford experiment in which people tapping a song’s rhythm drastically overestimated how many listeners would name the tune, because the tappers could hear the music in their heads. The Heaths elevate this into the central tragedy of expertise, that knowing something makes you worse at conveying it, and every technique in the book is a workaround for that flaw.',
       },
       {
         heading: 'Ethics of a Neutral Toolkit',
@@ -577,7 +577,7 @@ export const growth: Book[] = [
       {
         heading: 'The Counter-Narrative Structure',
         body:
-          'Range is built as a point-by-point answer to the specialization gospel, and Epstein, a former Sports Illustrated investigator, argues like a careful journalist rather than a showman, pausing to flag what studies cannot support. The restraint is strategic, since a book attacking overclaimed science must visibly underclaim, and reviewers credited it with raising the evidentiary bar for the genre it joined.',
+          'Range is built as a point-by-point answer to the specialization gospel, and Epstein, a former Sports Illustrated investigator, argues like a careful journalist rather than a showman, pausing to flag what studies cannot support. The restraint is strategic — a book attacking overclaimed science must visibly underclaim — and reviewers credited it with raising the evidentiary bar for the genre it joined.',
       },
       {
         heading: 'Kind and Wicked Worlds',
@@ -587,7 +587,7 @@ export const growth: Book[] = [
       {
         heading: 'Quitting Rehabilitated',
         body:
-          'Against grit culture, the book defends strategic quitting through the idea of match quality, the fit between a person and a pursuit, arguing that winding paths are search algorithms rather than character flaws. Van Gogh, who failed at dealing, teaching, and preaching before painting, serves as the patron saint of productive switching, and the chapter quietly duels with Duckworth’s Grit, a conversation both authors have acknowledged.',
+          'Against grit culture, the book defends strategic quitting through the idea of match quality, the fit between a person and a pursuit, arguing that winding paths are search algorithms rather than character flaws. Van Gogh, who failed at dealing, teaching, and preaching before he painted, is the argument’s patron saint, and the chapter quietly duels with Duckworth’s Grit, a conversation both authors have acknowledged.',
       },
     ],
     currentEvents: [
@@ -651,12 +651,12 @@ export const growth: Book[] = [
     hook: 'Ninety-nine thinking errors, one per bite-size chapter — a field guide to your own malfunctioning mind.',
     awards: ['International Bestseller'],
     summary:
-      'Swiss writer and entrepreneur Rolf Dobelli distills the cognitive-bias revolution of Kahneman, Tversky, and Taleb into ninety-nine chapters of two or three pages each, one systematic thinking error per chapter: survivorship bias, which hides the cemetery of failures behind every visible success; sunk-cost reasoning, which keeps us in bad investments and worse relationships; social proof, confirmation bias, the halo effect, and the rest of the mind’s standard malfunctions. Each chapter names the error, illustrates it with an anecdote or study, and ends with a blunt prescription for dodging it.\n\nBegun as a newspaper column and assembled into one of Europe’s biggest nonfiction bestsellers, the book functions as a user’s manual for a brain that evolved for the savannah and now trades stocks, scrolls feeds, and votes. Dobelli is frank that clear thinking is not the mind’s default but an effortful, unnatural discipline, and his closing advice is double-edged: use the checklist when stakes are high, and forgive the machinery the rest of the time.',
+      'Swiss writer and entrepreneur Rolf Dobelli distills the cognitive-bias revolution of Kahneman, Tversky, and Taleb into ninety-nine chapters of two or three pages each, one systematic thinking error per chapter: survivorship bias, which hides the cemetery of failures behind every visible success; sunk-cost reasoning, which keeps us in bad investments and worse relationships; social proof, confirmation bias, the halo effect, and the rest of the mind’s standard malfunctions. Each chapter names the error, illustrates it with an anecdote or study, and ends with a blunt prescription for dodging it.\n\nBegun as a newspaper column and assembled into one of Europe’s biggest nonfiction bestsellers, the book amounts to a user’s manual for a brain that evolved for the savannah and now trades stocks, scrolls feeds, and votes. Dobelli is frank that clear thinking is not the mind’s default but an effortful, unnatural discipline, and his closing advice is double-edged: use the checklist when stakes are high, and forgive the machinery the rest of the time.',
     literaryAnalysis: [
       {
         heading: 'The Aphorist’s Method',
         body:
-          'Dobelli writes in the Alpine-dry tradition of the European essayist, compressing each bias into an anecdote, a mechanism, and a moral, and the book’s form mirrors its content, since short chapters respect the very attention limits they describe. The structure invites sampling rather than study, which made the book a bathroom-shelf phenomenon and a gateway into the denser literature it popularizes.',
+          'Dobelli writes in the Alpine-dry tradition of the European essayist, compressing each bias into an anecdote, a mechanism, and a moral, and the book’s form mirrors its content; the short chapters respect the very attention limits they describe. The structure invites sampling rather than study, which made the book a bathroom-shelf phenomenon and a gateway into the denser literature it popularizes.',
       },
       {
         heading: 'Popularization and Its Debts',
@@ -823,7 +823,7 @@ export const growth: Book[] = [
       {
         heading: 'The Grandfather of Coaching',
         body:
-          'The book’s deepest legacy is methodological, replacing instruction with awareness, since Gallwey discovered that students corrected their own strokes when helped to observe them accurately. That insight, that the coach’s job is to remove interference rather than add commands, founded the modern coaching profession, and its lineage runs directly to the performance and executive coaching industries of today.',
+          'The book’s most durable legacy is methodological. Gallwey discovered that students corrected their own strokes when helped to observe them accurately, and so he replaced instruction with awareness. That insight, that the coach’s job is to remove interference rather than add commands, founded the modern coaching profession, and its lineage runs directly to the performance and executive coaching industries of today.',
       },
     ],
     currentEvents: [
@@ -901,7 +901,7 @@ export const growth: Book[] = [
       {
         heading: 'Authenticity as Technique, and Its Paradox',
         body:
-          'The book’s final secret, staying true to yourself, sits in open tension with the previous eight, since a rehearsed spontaneity is still rehearsed, and Gallo resolves the paradox by reframing practice as the path to naturalness, citing speakers who rehearsed two hundred times to sound unscripted. That paradox became the cultural critique of TED itself, which the book anticipates without quite disarming.',
+          'The book’s final secret, staying true to yourself, sits in open tension with the previous eight — rehearsed spontaneity is still rehearsed — and Gallo resolves the paradox by reframing practice as the path to naturalness, citing speakers who rehearsed two hundred times to sound unscripted. That paradox became the cultural critique of TED itself, which the book anticipates without quite disarming.',
       },
     ],
     currentEvents: [
@@ -969,12 +969,12 @@ export const growth: Book[] = [
       {
         heading: 'Aphorism as Strategic Form',
         body:
-          'The text is built from compressed, parallel maxims designed for memorization in an age of bamboo strips, and the compression is why it travels, since a sentence like “all warfare is based on deception” can be unpacked fresh in any century and any arena. The form invites application, which is both the book’s genius and the source of its sometimes comical afterlife in boardroom posters.',
+          'The text is built from compressed, parallel maxims designed for memorization in an age of bamboo strips, and the compression is why it travels: a sentence like “all warfare is based on deception” can be unpacked fresh in any century and any arena. The form invites application, which is both the book’s genius and the source of its sometimes comical afterlife in boardroom posters.',
       },
       {
         heading: 'War as Waste: the Ethical Core',
         body:
-          'Beneath the tactics runs a startlingly humane economics, since Sun Tzu counts the cost of campaigns in grain, treasure, and exhausted people, and condemns the general who wins ruinously. The preference for intact victories — taking a state whole rather than destroying it — makes the book less a celebration of war than a manual for minimizing it, which is why it has been claimed by diplomats as readily as by generals.',
+          'Beneath the tactics runs a startlingly humane economics. Sun Tzu counts the cost of campaigns in grain, treasure, and exhausted people, and condemns the general who wins ruinously. The preference for intact victories — taking a state whole rather than destroying it — makes the book less a celebration of war than a manual for minimizing it, and diplomats have claimed it as readily as generals.',
       },
       {
         heading: 'Knowledge Before Force',

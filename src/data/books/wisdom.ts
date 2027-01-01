@@ -84,7 +84,7 @@ export const wisdom: Book[] = [
       {
         title: 'Morals that built the language',
         detail:
-          'Crying wolf, a wolf in sheep’s clothing, the lion’s share — Aesop is quoted daily without credit.',
+          'The boy who cried wolf, sour grapes, the lion’s share — Aesop is quoted daily without credit.',
       },
     ],
   },
@@ -112,7 +112,7 @@ export const wisdom: Book[] = [
       {
         heading: 'The Three-Part Journey of the Self',
         body:
-          'The novel moves through three deliberate stages that mirror classic spiritual paths: the life of the mind and of self-denial among the Brahmins and Samanas, the life of the senses among Kamala and the merchants, and finally the life of synthesis at the river, where spirit and world are no longer enemies.\n\nEach stage must fail before the next can begin, and Hesse insists that even the "wasted" years of greed and pleasure were necessary, since Siddhartha had to live through error rather than be warned away from it.',
+          'Hesse builds the story in three deliberate stages that mirror classic spiritual paths: the life of the mind and of self-denial among the Brahmins and Samanas, the life of the senses among Kamala and the merchants, and finally the life of synthesis at the river, where spirit and world are no longer enemies.\n\nEach stage must fail before the next can begin, and Hesse insists that even the "wasted" years of greed and pleasure were necessary, since Siddhartha had to live through error rather than be warned away from it.',
       },
       {
         heading: 'The River and the Illusion of Time',

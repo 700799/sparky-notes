@@ -14,7 +14,7 @@ export const deepDives14: Record<string, BookDeepDive> = {
       {
         heading: 'How breadth actually wins',
         body:
-          'The long middle of the book gathers the evidence for range across wildly different fields, showing that conceptual, analogical thinking — the generalist’s signature skill — is what transfers when the world changes. Vincent van Gogh fails at schoolteaching, art dealing, and preaching before finding painting in his thirties; Frances Hesselbein wanders through decades of small-town volunteer work before becoming, without ever applying for a job, the celebrated CEO of the Girl Scouts; Nintendo’s Gunpei Yokoi, a self-described tinkerer too mediocre for the big electronics firms, invents the Game Boy through “lateral thinking with withered technology.”\n\nAlong the way Epstein reframes quitting as a skill, arguing through the economics of “match quality” that switchers are not flaky but efficient, since short-term sampling is how people find the work that fits them.',
+          'The long middle of the book gathers the evidence for range across wildly different fields, showing that conceptual, analogical thinking — the generalist’s signature skill — is what transfers when the world changes. Vincent van Gogh fails at schoolteaching, art dealing, and preaching before finding painting in his thirties; Frances Hesselbein wanders through decades of small-town volunteer work before becoming, without ever applying for a job, the celebrated CEO of the Girl Scouts; Nintendo’s Gunpei Yokoi, a self-described tinkerer too mediocre for the big electronics firms, invents the Game Boy through “lateral thinking with withered technology.”\n\nAlong the way Epstein reframes quitting as a skill, arguing through the economics of “match quality” that switchers are not flaky but efficient: short-term sampling is how people find the work that fits them.',
       },
       {
         heading: 'When expertise fails',
@@ -56,12 +56,12 @@ export const deepDives14: Record<string, BookDeepDive> = {
       {
         heading: 'Kind worlds, wicked worlds',
         body:
-          'The book’s controlling idea is that the value of practice and early specialization depends entirely on the environment: in kind domains the rules hold still, feedback is fast and accurate, and repetition makes you better, while in wicked domains patterns mislead, feedback is delayed or distorted, and experience can entrench exactly the wrong instincts. Most modern work, Epstein argues, is wicked, which means the advice manufactured in kind domains — start early, drill narrowly, never quit — is being exported to places where it quietly fails.\n\nThe theme gives readers a genuinely useful diagnostic, since the first question about any skill becomes not “how many hours?” but “what kind of world is this?”',
+          'The book’s controlling idea is that the value of practice and early specialization depends entirely on the environment: in kind domains the rules hold still, feedback is fast and accurate, and repetition makes you better, while in wicked domains patterns mislead, feedback is delayed or distorted, and experience can entrench exactly the wrong instincts. Most modern work, Epstein argues, is wicked, which means the advice manufactured in kind domains — start early, drill narrowly, never quit — is being exported to places where it quietly fails.\n\nThe theme gives readers a genuinely useful diagnostic. The first question about any skill becomes not “how many hours?” but “what kind of world is this?”',
       },
       {
         heading: 'Match quality and the virtue of quitting',
         body:
-          'Against the moralization of persistence, Epstein elevates the economist’s concept of match quality — the fit between who you are and what you do — and shows that people who switch paths after sampling tend to end up both happier and more productive. Winston Churchill’s line that success is stumbling from failure to failure without loss of enthusiasm becomes almost literal here, since the stumbling is the search algorithm.\n\nThis is where the book engages Angela Duckworth’s grit research most directly, and it does so fairly, noting that Duckworth’s own West Point data is subtler than the bumper-sticker version and that knowing when to quit a bad match is itself a form of self-knowledge the grit narrative can obscure.',
+          'Against the moralization of persistence, Epstein elevates the economist’s concept of match quality — the fit between who you are and what you do — and shows that people who switch paths after sampling tend to end up both happier and more productive. Winston Churchill’s line that success is stumbling from failure to failure without loss of enthusiasm becomes almost literal here; the stumbling is the search algorithm.\n\nThis is where the book engages Angela Duckworth’s grit research most directly, and it does so fairly, noting that Duckworth’s own West Point data is subtler than the bumper-sticker version and that knowing when to quit a bad match is itself a form of self-knowledge the grit narrative can obscure.',
       },
       {
         heading: 'Analogical thinking as the transferable superpower',
@@ -95,7 +95,7 @@ export const deepDives14: Record<string, BookDeepDive> = {
       {
         heading: 'Narrative science in the Gladwell tradition, aimed at Gladwell',
         body:
-          'Epstein writes in the story-then-study rhythm that Malcolm Gladwell popularized, opening each chapter with a vivid biography before widening into the research, which gives the book the pleasure of narrative while the citations do the arguing. The irony is deliberate and generous, since the book’s most famous target is the 10,000-hours rule Gladwell spread, and the two writers conducted their dispute as a public, friendly debate that Epstein recounts without triumphalism.',
+          'Epstein writes in the story-then-study rhythm that Malcolm Gladwell popularized, opening each chapter with a vivid biography before widening into the research, which gives the book the pleasure of narrative while the citations do the arguing. The irony is deliberate and generous: the book’s most famous target is the 10,000-hours rule Gladwell spread, and the two writers conducted their dispute as a public, friendly debate that Epstein recounts without triumphalism.',
       },
       {
         heading: 'The investigative counterpuncher',
@@ -151,7 +151,7 @@ export const deepDives14: Record<string, BookDeepDive> = {
       {
         heading: 'The greatest hits of bad thinking',
         body:
-          'The opening chapter, on survivorship bias, sets the standard, explaining why graveyards of failed companies, authors, and rock bands are invisible while the rare successes write the how-to books, so that every visible winner silently overstates your own odds. From there the parade continues through the swimmer’s body illusion, which confuses selection with results; social proof, where the herd’s behavior substitutes for evidence; the sunk cost fallacy, where money already lost keeps buying bad decisions; confirmation bias, which Dobelli calls the mother of all misconceptions; and authority bias, reciprocity, the halo effect, the contrast effect, and availability bias.\n\nEach chapter is small enough to hold in the mind whole, which is precisely the design, since a bias you can name at the moment of decision is a bias you have a chance of resisting.',
+          'The opening chapter, on survivorship bias, sets the standard, explaining why graveyards of failed companies, authors, and rock bands are invisible while the rare successes write the how-to books, so that every visible winner silently overstates your own odds. From there the parade continues through the swimmer’s body illusion, which confuses selection with results; social proof, where the herd’s behavior substitutes for evidence; the sunk cost fallacy, where money already lost keeps buying bad decisions; confirmation bias, which Dobelli calls the mother of all misconceptions; and authority bias, reciprocity, the halo effect, the contrast effect, and availability bias.\n\nEach chapter is small enough to hold in the mind whole, which is precisely the design: a bias you can name at the moment of decision is a bias you have a chance of resisting.',
       },
       {
         heading: 'The epilogue’s honest turn',
@@ -193,7 +193,7 @@ export const deepDives14: Record<string, BookDeepDive> = {
       {
         heading: 'Error is systematic, not random',
         body:
-          'The book’s foundational claim, inherited from Kahneman and Tversky, is that human irrationality is not noise but pattern: we do not err unpredictably, we err in the same directions, on schedule, under the same triggers. That regularity is what makes a catalogue possible and useful, since a predictable error can be anticipated the way a pilot anticipates known failure modes.\n\nThe theme carries a quiet optimism — biases cannot be deleted, but they can be named, and naming them at the right moment is half the defense.',
+          'The book’s foundational claim, inherited from Kahneman and Tversky, is that human irrationality is not noise but pattern: we do not err unpredictably, we err in the same directions, on schedule, under the same triggers. That regularity is what makes a catalogue possible and useful: a predictable error can be anticipated the way a pilot anticipates known failure modes.\n\nThe theme carries a quiet optimism — biases cannot be deleted, but they can be named, and naming them at the right moment is half the defense.',
       },
       {
         heading: 'The invisible denominator',
@@ -232,12 +232,12 @@ export const deepDives14: Record<string, BookDeepDive> = {
       {
         heading: 'The miniature as a form',
         body:
-          'Each chapter is an essay in miniature, opening with a hook — a quiz, an anecdote, a provocation — and closing with advice compressed to aphorism, a rhythm Dobelli honed writing weekly newspaper columns in Switzerland and Germany, which is where the book began. The brevity is not laziness but pedagogy, since a bias explained in two pages can be recalled in two seconds at the moment it matters.',
+          'Each chapter is an essay in miniature, opening with a hook — a quiz, an anecdote, a provocation — and closing with advice compressed to aphorism, a rhythm Dobelli honed writing weekly newspaper columns in Switzerland and Germany, which is where the book began. The brevity is not laziness but pedagogy. A bias explained in two pages can be recalled in two seconds at the moment it matters.',
       },
       {
         heading: 'The popularizer’s bargain',
         body:
-          'Dobelli writes as a synthesizer of other people’s research, and the book’s breezy confidence is both its charm and the ground of its criticisms, since compressing contested science into punchlines sometimes flattens nuance, and the debt to thinkers like Taleb and Kahneman is larger than casual readers realize. The style trades authority for accessibility, a bargain millions of readers have accepted knowingly, using the book as a map and following its endnotes when they want the territory.',
+          'Dobelli writes as a synthesizer of other people’s research, and the book’s breezy confidence is both its charm and the ground of its criticisms: compressing contested science into punchlines sometimes flattens nuance, and the debt to thinkers like Taleb and Kahneman is larger than casual readers realize. The style trades authority for accessibility, a bargain millions of readers have accepted knowingly, using the book as a map and following its endnotes when they want the territory.',
       },
     ],
     studyQuestions: [
@@ -278,7 +278,7 @@ export const deepDives14: Record<string, BookDeepDive> = {
 
   grit: {
     whatMakesItFamous:
-      '*Grit* is the book that made a psychological trait a household word, arguing from a decade of research that the secret of high achievement is not talent but a compound of passion and perseverance sustained over years — and that this quality, which Angela Duckworth named grit, predicts success where IQ and test scores fall silent. The idea made its public debut in her 2013 TED talk, one of the most viewed ever given, and the 2016 book became an instant #1 New York Times bestseller, embraced by coaches, drill sergeants, CEOs, and above all by educators, who built character curricula around it.\n\nIts fame is inseparable from its origin story: Duckworth, a Harvard-trained neurobiology student turned McKinsey consultant turned seventh-grade math teacher, noticed that her best students were not her most talented ones, quit consulting to study the difference, and won a MacArthur “genius” grant for the answer — an irony she savors, since her father’s refrain throughout her childhood was “you’re no genius.” The book is equally famous as a lightning rod, sitting at the center of ongoing scientific debate about how much grit really predicts and whether schools should try to measure it.',
+      '*Grit* is the book that made a psychological trait a household word, arguing from a decade of research that the secret of high achievement is not talent but a compound of passion and perseverance sustained over years — and that this quality, which Angela Duckworth named grit, predicts success where IQ and test scores fall silent. The idea made its public debut in her 2013 TED talk, one of the most viewed ever given, and the 2016 book became an instant #1 New York Times bestseller, embraced by coaches, drill sergeants, CEOs, and above all by educators, who built character curricula around it.\n\nIts fame is inseparable from its origin story: Duckworth, a Harvard-trained neurobiology student turned McKinsey consultant turned seventh-grade math teacher, noticed that her best students were not her most talented ones, quit consulting to study the difference, and won a MacArthur “genius” grant for the answer — an irony she savors: her father’s refrain throughout her childhood was “you’re no genius.” The book is equally famous as a lightning rod, sitting at the center of ongoing scientific debate about how much grit really predicts and whether schools should try to measure it.',
     plotSummary: [
       {
         heading: 'What grit is and why talent is overrated',
@@ -293,7 +293,7 @@ export const deepDives14: Record<string, BookDeepDive> = {
       {
         heading: 'Growing grit from the outside in',
         body:
-          'The final section turns to culture, parenting, and the honest limits of the idea. Duckworth advocates demanding-and-supportive parenting, describes her family’s Hard Thing Rule — everyone, parents included, must pursue one difficult activity and may not quit mid-season — and shows how cultures from the Seattle Seahawks to KIPP schools make perseverance a group identity, since the easiest way to become grittier is to join a gritty culture.\n\nShe closes by engaging her critics directly, acknowledging that grit correlates with the established trait of conscientiousness, that its measured effect sizes are modest outside extreme settings like West Point, and that grit scales should never be used for high-stakes school accountability — a scientist’s ending, more careful than the movement the book launched.',
+          'The final section turns to culture, parenting, and the honest limits of the idea. Duckworth advocates demanding-and-supportive parenting, describes her family’s Hard Thing Rule — everyone, parents included, must pursue one difficult activity and may not quit mid-season — and shows how cultures from the Seattle Seahawks to KIPP schools make perseverance a group identity, because the easiest way to become grittier is to join a gritty culture.\n\nShe closes by engaging her critics directly, acknowledging that grit correlates with the established trait of conscientiousness, that its measured effect sizes are modest outside extreme settings like West Point, and that grit scales should never be used for high-stakes school accountability — a scientist’s ending, more careful than the movement the book launched.',
       },
     ],
     characters: [
@@ -323,14 +323,14 @@ export const deepDives14: Record<string, BookDeepDive> = {
         role: 'The composite of coaches and teachers who transmit the trait',
         motivation:
           'Figures like Seahawks coach Pete Carroll, whom Duckworth studies as much as advises, build cultures where perseverance is identity — “I’m a Seahawk” — rather than willpower.',
-        arc: 'Their presence shifts the book’s answer from the individual to the group, since the reliable way to grow grit turns out to be joining a culture that already has it.',
+        arc: 'Their presence shifts the book’s answer from the individual to the group: the reliable way to grow grit turns out to be joining a culture that already has it.',
       },
     ],
     themeAnalysis: [
       {
         heading: 'Effort counts twice',
         body:
-          'The book’s central mechanism is its pair of equations, in which effort builds skill and then multiplies through it to produce achievement, so that a person of modest talent who persists will, mathematically and in Duckworth’s data, overtake a talented quitter. The claim is not that talent is fictional but that it is merely potential, the rate at which skill improves, and potential unexercised compounds into nothing.\n\nThe theme is the book’s great consolation and its great demand, since it transfers achievement from the lottery of endowment to the ledger of daily choices.',
+          'The book’s central mechanism is its pair of equations, in which effort builds skill and then multiplies through it to produce achievement, so that a person of modest talent who persists will, mathematically and in Duckworth’s data, overtake a talented quitter. The claim is not that talent is fictional but that it is merely potential, the rate at which skill improves, and potential unexercised compounds into nothing.\n\nThe theme is the book’s great consolation and its great demand. It transfers achievement from the lottery of endowment to the ledger of daily choices.',
       },
       {
         heading: 'Passion is a direction, not fireworks',
@@ -374,7 +374,7 @@ export const deepDives14: Record<string, BookDeepDive> = {
       {
         heading: 'Interview-driven evidence',
         body:
-          'Alongside the studies, the book leans on Duckworth’s interviews with “paragons of grit” — coaches, CEOs, artists, a general — whose testimony supplies texture the data cannot, though she flags the method’s weakness herself, since interviewing only the successful is survivorship bias by design. Her habit of showing the seams, including her critics’ strongest points, lends the book a credibility that purely triumphant self-help writing never earns.',
+          'Alongside the studies, the book leans on Duckworth’s interviews with “paragons of grit” — coaches, CEOs, artists, a general — whose testimony supplies texture the data cannot, though she flags the method’s weakness herself: interviewing only the successful is survivorship bias by design. Her habit of showing the seams, including her critics’ strongest points, lends the book a credibility that purely triumphant self-help writing never earns.',
       },
     ],
     studyQuestions: [
@@ -410,7 +410,7 @@ export const deepDives14: Record<string, BookDeepDive> = {
       },
     ],
     aboutAuthor:
-      'Angela Duckworth’s path to grit ran through several abandoned prestige tracks: a neurobiology degree at Harvard, a Marshall Scholarship at Oxford, and a consulting job at McKinsey, which she quit at twenty-seven to teach seventh-grade math in New York City public schools. It was there she noticed that her most successful students were rarely her most talented ones, a puzzle that sent her, at thirty-two, into a psychology PhD under Martin Seligman at the University of Pennsylvania, where she now holds an endowed professorship; in 2013 the MacArthur Foundation gave her its “genius” fellowship for the work, a word she cannot hear neutrally, since her chemist father spent her childhood musing aloud, “You know, you’re no genius.”\n\nThe book ends by answering him: if genius is working toward greatness ceaselessly, she writes, then her father — and anyone — can be one. Duckworth went on to co-found Character Lab, a nonprofit translating behavioral science for teachers, and she has spent as much energy warning against misuses of her idea as promoting it, opposing grit scores in school accountability systems and conceding openly in the scientific debates that grit is no silver bullet — a persistence about accuracy that is, fittingly, the trait itself.',
+      'Angela Duckworth’s path to grit ran through several abandoned prestige tracks: a neurobiology degree at Harvard, a Marshall Scholarship at Oxford, and a consulting job at McKinsey, which she quit at twenty-seven to teach seventh-grade math in New York City public schools. It was there she noticed that her most successful students were rarely her most talented ones, a puzzle that sent her, at thirty-two, into a psychology PhD under Martin Seligman at the University of Pennsylvania, where she now holds an endowed professorship; in 2013 the MacArthur Foundation gave her its “genius” fellowship for the work, a word she cannot hear neutrally; her chemist father spent her childhood musing aloud, “You know, you’re no genius.”\n\nThe book ends by answering him: if genius is working toward greatness ceaselessly, she writes, then her father — and anyone — can be one. Duckworth went on to co-found Character Lab, a nonprofit translating behavioral science for teachers, and she has spent as much energy warning against misuses of her idea as promoting it, opposing grit scores in school accountability systems and conceding openly in the scientific debates that grit is no silver bullet — a persistence about accuracy that is, fittingly, the trait itself.',
   },
 
   'the-inner-game-of-tennis': {
@@ -557,17 +557,17 @@ export const deepDives14: Record<string, BookDeepDive> = {
       {
         heading: 'Emotional: the fire in the speaker',
         body:
-          'The book’s first movement argues that delivery begins long before the stage, with the speaker’s own relationship to the topic. Secret one, unleash the master within, presents passion as the non-negotiable ingredient, since audiences catch what speakers actually feel; Gallo’s cases range from Aimee Mullins redefining disability to Richard Branson’s unpolished exuberance. Secret two, master the art of storytelling, anchors the section in Bryan Stevenson, the civil-rights lawyer whose Ted talk earned the longest standing ovation in the conference’s history while devoting roughly sixty-five percent of its time to stories, because stories are how brains are persuaded.\n\nSecret three, have a conversation, covers the unglamorous truth beneath natural-seeming delivery: rehearsal so extensive — Gallo cites speakers practicing a talk two hundred times — that the performance relaxes back into talk.',
+          'The book’s first movement argues that delivery begins long before the stage, with the speaker’s own relationship to the topic. Secret one, unleash the master within, presents passion as the non-negotiable ingredient, because audiences catch what speakers actually feel; Gallo’s cases range from Aimee Mullins redefining disability to Richard Branson’s unpolished exuberance. Secret two, master the art of storytelling, anchors the section in Bryan Stevenson, the civil-rights lawyer whose Ted talk earned the longest standing ovation in the conference’s history while devoting roughly sixty-five percent of its time to stories, because stories are how brains are persuaded.\n\nSecret three, have a conversation, covers the unglamorous truth beneath natural-seeming delivery: rehearsal so extensive — Gallo cites speakers practicing a talk two hundred times — that the performance relaxes back into talk.',
       },
       {
         heading: 'Novel: the surprise in the material',
         body:
-          'The second movement is about the brain’s hunger for the new. Secret four, teach me something new, frames every great talk as a revelation of unfamiliar information or a fresh angle on familiar ground, since novelty is the attention system’s trigger; Gallo’s exemplar is Hans Rosling making statistics thrilling with animated data. Secret five, deliver jaw-dropping moments, supplies the book’s most famous scenes — neuroanatomist Jill Bolte Taylor holding up an actual human brain, spinal cord dangling, and Bill Gates releasing mosquitoes into the auditorium while discussing malaria — engineered instants of awe that audiences never forget.\n\nSecret six, lighten up, completes the trio with humor used as connection rather than comedy, the laugh that lowers defenses so the idea can land.',
+          'The second movement is about the brain’s hunger for the new. Secret four, teach me something new, frames every great talk as a revelation of unfamiliar information or a fresh angle on familiar ground — novelty is the attention system’s trigger; Gallo’s exemplar is Hans Rosling making statistics thrilling with animated data. Secret five, deliver jaw-dropping moments, supplies the book’s most famous scenes — neuroanatomist Jill Bolte Taylor holding up an actual human brain, spinal cord dangling, and Bill Gates releasing mosquitoes into the auditorium while discussing malaria — engineered instants of awe that audiences never forget.\n\nSecret six, lighten up, completes the trio with humor used as connection rather than comedy, the laugh that lowers defenses so the idea can land.',
       },
       {
         heading: 'Memorable: the design of retention',
         body:
-          'The final movement engineers the talk for memory. Secret seven is the 18-minute rule, TED’s own time limit, which Gallo defends with research on cognitive load: attention is a scarce resource, and constraint forces clarity, as in John F. Kennedy’s brief moonshot address. Secret eight, paint a mental picture with multisensory experiences, urges speakers to engage more than one sense — images over bullet points, demonstrations over descriptions, props over abstractions — and secret nine, stay in your lane, closes the book with authenticity, since audiences detect impersonation instantly and forgive almost anything except fakery.\n\nThe conclusion returns to the book’s creed, that ideas are the currency of the twenty-first century, and that the ability to deliver one well is not cosmetic but career-defining.',
+          'The final movement engineers the talk for memory. Secret seven is the 18-minute rule, TED’s own time limit, which Gallo defends with research on cognitive load: attention is a scarce resource, and constraint forces clarity, as in John F. Kennedy’s brief moonshot address. Secret eight, paint a mental picture with multisensory experiences, urges speakers to engage more than one sense — images over bullet points, demonstrations over descriptions, props over abstractions — and secret nine, stay in your lane, closes the book with authenticity, because audiences detect impersonation instantly and forgive almost anything except fakery.\n\nThe conclusion returns to the book’s creed, that ideas are the currency of the twenty-first century, and that the ability to deliver one well is not cosmetic but career-defining.',
       },
     ],
     characters: [
@@ -604,7 +604,7 @@ export const deepDives14: Record<string, BookDeepDive> = {
       {
         heading: 'Ideas are the currency of the twenty-first century',
         body:
-          'The book’s stated creed is that in an information economy, the ability to communicate an idea persuasively is not a soft skill but the skill, the multiplier on every other talent a person has. Gallo’s implicit argument throughout is economic: the engineer, scientist, or student who can also speak compellingly captures the value their silent peers forfeit.\n\nThe theme explains the book’s audience far beyond aspiring TED speakers, since its real subject is every meeting, pitch, and classroom where an idea must survive its delivery.',
+          'The book’s stated creed is that in an information economy, the ability to communicate an idea persuasively is not a soft skill but the skill, the multiplier on every other talent a person has. Gallo’s implicit argument throughout is economic: the engineer, scientist, or student who can also speak compellingly captures the value their silent peers forfeit.\n\nThe theme explains the book’s audience far beyond aspiring TED speakers. Its real subject is every meeting, pitch, and classroom where an idea must survive its delivery.',
       },
       {
         heading: 'Emotion persuades; information merely informs',
@@ -699,7 +699,7 @@ export const deepDives14: Record<string, BookDeepDive> = {
       {
         heading: 'Shape, momentum, and emptiness (chapters 4–6)',
         body:
-          'The middle chapters develop the physics of advantage. Chapter four teaches disposition, making oneself unconquerable first and waiting for the enemy to become conquerable, since the skillful warrior wins battles that are already won; chapter five explains energy or momentum, the combination of direct and indirect forces whose permutations are as inexhaustible as the variations of five notes or five colors, and compares timed force to a torrent rolling stones. Chapter six, on weakness and strength, is the connoisseur’s favorite, teaching the commander to be formless as water — appearing where the enemy must hurry to defend, striking the empty with the solid, arriving first and at ease while the enemy arrives second and exhausted.\n\nThe movement’s lesson is that victory is engineered in the relationship between shapes, not earned in the clash itself.',
+          'The middle chapters develop the physics of advantage. Chapter four teaches disposition, making oneself unconquerable first and waiting for the enemy to become conquerable, for the skillful warrior wins battles that are already won; chapter five explains energy or momentum, the combination of direct and indirect forces whose permutations are as inexhaustible as the variations of five notes or five colors, and compares timed force to a torrent rolling stones. Chapter six, on weakness and strength, is the connoisseur’s favorite, teaching the commander to be formless as water — appearing where the enemy must hurry to defend, striking the empty with the solid, arriving first and at ease while the enemy arrives second and exhausted.\n\nThe movement’s lesson is that victory is engineered in the relationship between shapes, not earned in the clash itself.',
       },
       {
         heading: 'The field, the fire, and the spies (chapters 7–13)',
@@ -746,7 +746,7 @@ export const deepDives14: Record<string, BookDeepDive> = {
       {
         heading: 'Knowledge as the decisive weapon',
         body:
-          'From the five-factor calculations of the opening to the spymaster’s catechism of the close, the book locates victory in superior knowing: of self, of enemy, of ground, of timing. Its famous accounting is exact — know both yourself and the enemy and you are never imperiled; know only yourself and you win half the time; know neither and every battle is a defeat.\n\nThe theme is why the text transferred so easily to business, sports, and politics, since every competitive field rewards the side that has done the truer assessment.',
+          'From the five-factor calculations of the opening to the spymaster’s catechism of the close, the book locates victory in superior knowing: of self, of enemy, of ground, of timing. Its famous accounting is exact — know both yourself and the enemy and you are never imperiled; know only yourself and you win half the time; know neither and every battle is a defeat.\n\nThe theme is why the text transferred so easily to business, sports, and politics: every competitive field rewards the side that has done the truer assessment.',
       },
       {
         heading: 'Formlessness and the water way',

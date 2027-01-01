@@ -2,12 +2,14 @@
   "name": "sparky-notes",
   "version": "1.0.0",
   "private": true,
-  "description": "Deep, browse-first reading guides for the top 25 high-school books — literary analysis plus modern-day (2026) connections.",
+  "description": "Deep, browse-first reading guides for 94 essential books — literary analysis plus modern-day (2026) connections.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
+    "prose-lint": "node scripts/prose-lint.mjs",
+    "repeat-check": "node scripts/repeat-check.mjs",
     "serve": "npx serve out"
   },
   "dependencies": {

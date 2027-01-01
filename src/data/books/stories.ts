@@ -25,7 +25,7 @@ export const stories: Book[] = [
       {
         heading: 'The Spectacle of Cruelty',
         body:
-          'Collins builds the novel around a collision she has described literally experiencing while channel surfing: reality television on one station and war coverage on the next. The Games fuse the two, and the book’s sharpest observations concern the audience rather than the arena, since every sponsor gift and camera angle implicates the viewer in the violence being consumed as entertainment.',
+          'Collins builds the novel around a collision she has described literally experiencing while channel surfing: reality television on one station and war coverage on the next. The Games fuse the two, and the book’s sharpest observations concern the audience rather than the arena: every sponsor gift and camera angle implicates the viewer in the violence being consumed as entertainment.',
       },
       {
         heading: 'Performance as Survival',
@@ -47,7 +47,7 @@ export const stories: Book[] = [
       {
         heading: 'Manufactured Narratives',
         body:
-          'The Capitol’s edit of the Games, deciding which deaths are shown and which stories the nation is told, anticipates today’s battles over who controls a narrative, from state propaganda to platform moderation to AI-generated media. The book’s lesson, that controlling the story is the deeper form of power, has only grown more relevant as the tools for manufacturing reality have become cheap and universal.',
+          'The Capitol’s edit of the Games, deciding which deaths are shown and which stories the nation is told, anticipates today’s battles over who controls a narrative, from state propaganda to platform moderation to AI-generated media. The book’s lesson, that controlling the story is the deeper form of power, reads differently now that the tools for manufacturing reality are cheap and in everyone’s hands.',
       },
     ],
     quotes: [
@@ -107,12 +107,12 @@ export const stories: Book[] = [
       {
         heading: 'An Answer to an Impossible Question',
         body:
-          'The book is constructed as a response to the question every Holocaust unit produces — how could ordinary people go along with it — and its unsettling answer is that going along is the easy, pleasant, natural thing. Strasser shows conformity arriving not as menace but as relief, especially for outsiders like Robert Billings, for whom The Wave is the first thing that has ever made school bearable.',
+          'The book is constructed as a response to the question every Holocaust unit produces — how could ordinary people go along with it — and its unsettling answer is that going along is the easy, pleasant, natural thing. Strasser shows conformity arriving as relief rather than menace, especially for outsiders like Robert Billings, for whom The Wave is the first thing that has ever made school bearable.',
       },
       {
         heading: 'The Teacher Who Catches His Own Disease',
         body:
-          'Ben Ross is the novel’s subtlest study, a well-meaning teacher who begins performing authority as a lesson and then starts enjoying it. His arc demonstrates the book’s harshest point, that the appetite for followers is as ordinary as the appetite to follow, and that good intentions are no vaccine against either.',
+          'Ben Ross is the novel’s subtlest study, a well-meaning teacher who begins performing authority as a lesson and then starts enjoying it. His arc makes the book’s harshest point: the appetite for followers is as ordinary as the appetite to follow, and good intentions vaccinate against neither.',
       },
       {
         heading: 'Journalism as Antibody',
@@ -356,7 +356,7 @@ export const stories: Book[] = [
       {
         heading: 'One Small Magic',
         body:
-          'Kiki’s single spell is the novel’s central metaphor, since a girl with only one talent must decide whether that makes her poor or focused. The book argues for focus, showing how one modest, well-used gift — plus honesty and showing up — is enough to build a life on, a quietly radical message in a culture of prodigies.',
+          'Kiki’s single spell is the novel’s central metaphor: a girl with only one talent must decide whether that makes her poor or focused. The book argues for focus, showing how one modest, well-used gift — plus honesty and showing up — is enough to build a life on, a radical message for a culture of prodigies.',
       },
       {
         heading: 'The Witch Next Door',
@@ -368,7 +368,7 @@ export const stories: Book[] = [
       {
         heading: 'Leaving Home in an Anxious Age',
         body:
-          'Kiki’s mandated departure at thirteen reads powerfully in 2026, when young adults launch later, with more anxiety, into costlier cities, and when “adulting” is discussed as a skill set rather than a birthright. The novel is an antidote to catastrophizing, modeling independence as a sequence of small, survivable problems rather than a cliff.',
+          'Kiki’s mandated departure at thirteen has a new edge in 2026, when young adults launch later, with more anxiety, into costlier cities, and when “adulting” is discussed as a skill set rather than a birthright. The novel is an antidote to catastrophizing, modeling independence as a sequence of small, survivable problems rather than a cliff.',
       },
       {
         heading: 'The Gig Economy’s Patron Witch',
@@ -392,7 +392,7 @@ export const stories: Book[] = [
         quote: 'The town didn’t change. I did.',
         speaker: 'Kiki',
         significance:
-          'Looking back on her first year, Kiki names the book’s quiet thesis — belonging is not found but built, mostly by becoming someone worth knowing.',
+          'Looking back on her first year, Kiki names the book’s thesis — belonging is not found but built, mostly by becoming someone worth knowing.',
       },
     ],
     highlights: [
@@ -432,7 +432,7 @@ export const stories: Book[] = [
       {
         heading: 'Obedience as a Curse',
         body:
-          'Levine’s masterstroke is taking the quality fairy tales traditionally reward in girls — sweet, unquestioning compliance — and rewriting it as a horror. Every order Ella receives dramatizes the difference between being good and being controlled, and the novel builds its entire moral argument on a simple inversion: a virtue you cannot refuse is not a virtue at all.',
+          'Levine takes the quality fairy tales traditionally reward in girls — sweet, unquestioning compliance — and rewrites it as a horror. Every order Ella receives dramatizes the difference between being good and being controlled, and the novel builds its entire moral argument on a simple inversion: a virtue you cannot refuse is not a virtue at all.',
       },
       {
         heading: 'Cinderella, Explained',
@@ -519,12 +519,12 @@ export const stories: Book[] = [
       {
         heading: 'Humor as Life Support',
         body:
-          'Watney’s log entries run on jokes, profane cheerfulness, and mock outrage at his crewmates’ abandoned disco music, and the comedy is structural rather than decorative. It is how a man alone on a planet keeps despair outside the airlock, and it lets Weir write total isolation without writing misery, which is why readers finish a book about starving on Mars feeling buoyant.',
+          'Watney’s log entries run on jokes, profane cheerfulness, and mock outrage at his crewmates’ abandoned disco music, and the comedy is no decoration. It is how a man alone on a planet keeps despair outside the airlock, and it lets Weir write total isolation without writing misery, which is why readers finish a book about starving on Mars feeling buoyant.',
       },
       {
         heading: 'Two Narratives, One Species',
         body:
-          'The novel alternates Watney’s first-person logs with third-person chapters at NASA and aboard the Hermes, widening a one-man survival tale into a portrait of institutions improvising under impossible constraints. The structure carries the book’s argument about cooperation, since every fix on Mars is matched by bureaucrats, engineers, and rival nations on Earth deciding a single life is worth their budgets and their rockets.',
+          'The novel alternates Watney’s first-person logs with third-person chapters at NASA and aboard the Hermes, widening a one-man survival tale into a portrait of institutions improvising under impossible constraints. The structure itself argues for cooperation: every fix on Mars is matched by bureaucrats, engineers, and rival nations on Earth deciding a single life is worth their budgets and their rockets.',
       },
     ],
     currentEvents: [
@@ -590,7 +590,7 @@ export const stories: Book[] = [
     emoji: '🧵',
     hook: 'Four sisters grow up poor, ambitious, and devoted to each other — and Jo March became the patron saint of every girl who wanted more.',
     summary:
-      'In Civil War–era New England, the four March sisters — responsible Meg, tomboyish writer Jo, gentle Beth, and artistic, status-hungry Amy — grow up genteel and poor with their beloved Marmee while their father serves as a Union chaplain. The first half of the novel follows a year of their small wars and economies: private theatricals, burned manuscripts, quarrels and reconciliations, the friendship of wealthy, lonely Laurie next door, and Beth’s scarlet fever, contracted while nursing a destitute family, which leaves her health permanently broken.\n\nThe second half sends the sisters into adulthood, where the book famously refuses its expected shape: Meg chooses a poor man’s household over society, Amy grows from brat into a self-possessed woman who marries Laurie, Beth dies with a quietness that has devastated readers for a century and a half, and Jo — having turned down Laurie’s proposal in one of literature’s most argued-over refusals — sells her stories, keeps her independence, and builds an unconventional life with the middle-aged Professor Bhaer. Drawn closely from Alcott’s own sisters, the novel invented the American girlhood story, and Jo March, ink-stained and furious with ambition, remains its immortal center.',
+      'In Civil War–era New England, the four March sisters — responsible Meg, tomboyish writer Jo, gentle Beth, and artistic, status-hungry Amy — grow up genteel and poor with their beloved Marmee while their father is away at the war as a Union chaplain. The first half of the novel follows a year of their small wars and economies: private theatricals, burned manuscripts, quarrels and reconciliations, the friendship of wealthy, lonely Laurie next door, and Beth’s scarlet fever, contracted while nursing a destitute family, which leaves her health permanently broken.\n\nThe second half sends the sisters into adulthood, where the book famously refuses its expected shape: Meg chooses a poor man’s household over society, Amy grows from brat into a self-possessed woman who marries Laurie, Beth dies with a quietness that has devastated readers for a century and a half, and Jo — having turned down Laurie’s proposal in one of literature’s most argued-over refusals — sells her stories, keeps her independence, and builds an unconventional life with the middle-aged Professor Bhaer. Drawn closely from Alcott’s own sisters, the novel invented the American girlhood story, and Jo March, ink-stained and furious with ambition, remains its immortal center.',
     literaryAnalysis: [
       {
         heading: 'Ambition in a Woman’s Hand',

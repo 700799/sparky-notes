@@ -56,7 +56,7 @@ export const deepDives16: Record<string, BookDeepDive> = {
       {
         heading: 'Asking for help is the heroic act',
         body:
-          'The novel relocates courage from endurance to disclosure, making Craig’s hotline call and self-admission the bravest moments in the book. Everything good that follows, the friendships, the art, the Shift, flows from one decision to say the truth out loud to another person, and the story is engineered so a reader in Craig’s position finishes it knowing exactly what the first step looks like.\n\nThe ward itself is part of the argument, portrayed as neither snake pit nor spa but a humane holding place where people are taken seriously, which quietly dismantles the fear that keeps teenagers from seeking care.',
+          'The novel relocates courage from endurance to disclosure, making Craig’s hotline call and self-admission the bravest moments in the book. Everything good that follows — the friendships, the art, the Shift — flows from one decision to say the truth out loud to another person, and the story is engineered so a reader in Craig’s position finishes it knowing exactly what the first step looks like.\n\nThe ward itself is part of the argument, portrayed as neither snake pit nor spa but a humane holding place where people are taken seriously, which quietly dismantles the fear that keeps teenagers from seeking care.',
       },
       {
         heading: 'Achievement culture as a health hazard',
@@ -66,7 +66,7 @@ export const deepDives16: Record<string, BookDeepDive> = {
       {
         heading: 'Wanting as wellness',
         body:
-          'The book measures Craig’s health not by the absence of sadness but by the presence of desire, from the first flicker of wanting to draw to the closing avalanche of wants. Depression in the novel is fundamentally the inability to want, which makes the Brain Maps, a pointless, joyful, unrankable activity, the true turning point of the plot.\n\nThe final pages enact the theme typographically, piling verb on verb until wanting itself becomes the happy ending.',
+          'The book measures Craig’s health not by the absence of sadness but by the presence of desire, from the first flicker of wanting to draw to the closing avalanche of wants. Depression in the novel is fundamentally the inability to want, which makes the Brain Maps — a pointless, joyful, unrankable activity — the true turning point of the plot.\n\nThe final pages enact the theme typographically, piling verb on verb until wanting itself becomes the happy ending.',
       },
     ],
     motifs: [
@@ -100,7 +100,7 @@ export const deepDives16: Record<string, BookDeepDive> = {
       {
         heading: 'The ward as a compressed world',
         body:
-          'Structurally the novel is five days in one hallway, a unity of time and place that gives the story the rhythm of a retreat rather than a plot, with meals, groups, and visiting hours as its clock. Against that stillness, small events, a borrowed shirt, a shared record player, a note passed at dinner, carry enormous weight, teaching the reader the book’s scale of what matters.',
+          'Structurally the novel is five days in one hallway, a unity of time and place that gives the story the rhythm of a retreat rather than a plot, with meals, groups, and visiting hours as its clock. Against that stillness, small events — a borrowed shirt, a shared record player, a note passed at dinner — carry enormous weight, teaching the reader the book’s scale of what matters.',
       },
     ],
     studyQuestions: [
@@ -140,7 +140,7 @@ export const deepDives16: Record<string, BookDeepDive> = {
       {
         heading: 'The thesis: pain, not pathology',
         body:
-          'The book opens by clearing away the frameworks Shneidman finds unhelpful, statistics that describe populations but never a person, and diagnostic categories that tell you what a patient has but not where they hurt. In their place he sets his central claim, that suicide is a response to psychache, the ache of thwarted psychological needs, of shame, defeat, hopelessness, and loss, which becomes lethal when a person judges the pain unendurable and sees no other exit.\n\nFrom this definition flows the book’s whole logic of rescue, since pain can be reduced, needs can be partially met, and a judgment of unendurability can change.',
+          'The book opens by clearing away the frameworks Shneidman finds unhelpful: statistics, which describe populations but never a person, and diagnostic categories, which tell you what a patient has but not where they hurt. In their place he sets his central claim, that suicide is a response to psychache — the ache of thwarted psychological needs, of shame, defeat, hopelessness, and loss — which becomes lethal when a person judges the pain unendurable and sees no other exit.\n\nFrom this definition flows the book’s whole logic of rescue, since pain can be reduced, needs can be partially met, and a judgment of unendurability can change.',
       },
       {
         heading: 'The cases: three lives examined',
@@ -150,7 +150,7 @@ export const deepDives16: Record<string, BookDeepDive> = {
       {
         heading: 'The commonalities and the way back',
         body:
-          'The book’s climax is conceptual, Shneidman’s famous list of the common features shared by suicidal states, including the search for a solution, unbearable pain as the stimulus, hopelessness and helplessness as the emotion, constriction as the mental state, and escape as the goal. The list transforms a seemingly incomprehensible act into a pattern that can be recognized, interrupted, and treated.\n\nThe closing chapters turn the analysis into practice, arguing that intervention need not cure a life to save it, since lowering the temperature of the pain and widening the perceived options, from one to two to three, is usually enough, and the person chooses to live.',
+          'The book’s climax is conceptual, Shneidman’s famous list of the common features shared by suicidal states, including the search for a solution, unbearable pain as the stimulus, hopelessness and helplessness as the emotion, constriction as the mental state, and escape as the goal. The list transforms a seemingly incomprehensible act into a pattern that can be recognized, interrupted, and treated.\n\nThe closing chapters turn the analysis into practice, arguing that intervention need not cure a life to save it: lower the temperature of the pain, widen the perceived options from one to two to three, and the person chooses to live.',
       },
     ],
     characters: [
@@ -197,7 +197,7 @@ export const deepDives16: Record<string, BookDeepDive> = {
       {
         heading: 'Prevention as the reduction of pain',
         body:
-          'Against the fatalism that treats suicide as either unfathomable or inevitable, the book insists that the arithmetic of crisis is movable, since the act requires pain to exceed the capacity to endure it, and both sides of that inequality can be changed. Lowering pain a little, adding support, addressing the thwarted need, is usually sufficient, because almost no one wants death itself, only an end to suffering.\n\nThis is the book’s hopeful core and its legacy, visible in every crisis line that begins by simply hearing the pain.',
+          'Against the fatalism that treats suicide as either unfathomable or inevitable, the book insists that the arithmetic of crisis is movable, since the act requires pain to exceed the capacity to endure it, and both sides of that inequality can be changed. A small reduction in pain, a little added support, one thwarted need addressed — any of these is usually enough, because almost no one wants death itself, only an end to suffering.\n\nThis is the book’s hopeful core and its legacy, visible in every crisis line that begins by simply hearing the pain.',
       },
     ],
     motifs: [
@@ -231,7 +231,7 @@ export const deepDives16: Record<string, BookDeepDive> = {
       {
         heading: 'Definition as a moral act',
         body:
-          'The book proceeds by careful definition, psychache, constriction, lethality, perturbation, because Shneidman believed imprecise language had kept the subject trapped in superstition and shame. Each coined term is an instrument of de-stigmatization, replacing words that judge with words that describe, and the method made the book a foundation text that professionals and grieving families can read with equal profit.',
+          'The book proceeds by careful definition — psychache, constriction, lethality, perturbation — because Shneidman believed imprecise language had kept the subject trapped in superstition and shame. Each coined term is an instrument of de-stigmatization, replacing words that judge with words that describe, and the method made the book a foundation text that professionals and grieving families can read with equal profit.',
       },
     ],
     studyQuestions: [
@@ -266,22 +266,22 @@ export const deepDives16: Record<string, BookDeepDive> = {
 
   'reasons-to-stay-alive': {
     whatMakesItFamous:
-      '*Reasons to Stay Alive* is the book that made talking about depression ordinary in Britain, a number-one Sunday Times bestseller that stayed on the lists for nearly a year and has since been translated around the world. Published in 2015, when frank male memoirs of mental illness were still rare, Matt Haig’s account of his breakdown at twenty-four and his slow recovery arrived with the force of permission, and it has been credited by countless readers, and quite publicly by some, with being the book that got them through.\n\nIts fame also comes from its form, a mosaic of tiny chapters, lists, and dialogues designed to be readable by the very mind it describes, including the beloved list of forty instructions called How to Live and the staged conversations between the suffering young Haig and his recovered older self. Lines from it, above all the promise that you will one day experience joy that matches this pain, circulate endlessly online, doing in quotation exactly the work the book was written to do.',
+      '*Reasons to Stay Alive* is the book that made talking about depression ordinary in Britain, a number-one Sunday Times bestseller that stayed on the lists for nearly a year and has since been translated around the world. Published in 2015, when frank male memoirs of mental illness were still rare, Matt Haig’s account of his breakdown at twenty-four and his slow recovery arrived with the force of permission, and it has been credited by countless readers, and quite publicly by some, with being the book that got them through.\n\nIts fame also comes from its form, a mosaic of tiny chapters, lists, and dialogues designed to be readable by the very mind it describes, including the beloved list of forty instructions called How to Live and the staged conversations between the suffering young Haig and his recovered older self. Lines from it, above all its promise of joy to come, strong enough to match the pain, circulate endlessly online, doing in quotation exactly the work the book was written to do.',
     plotSummary: [
       {
         heading: 'The breakdown in Ibiza',
         body:
-          'At twenty-four, working a carefree summer job in Ibiza, Matt Haig is ambushed by a depression and anxiety so sudden and total that within days he can barely cross a room, and the book opens at its darkest coordinates, the moment he stands at a cliff edge and considers ending his life. He walks back, a decision he attributes to love, fear, and some stubborn instinct, and that walk back is the fact the entire book exists to explain and honor.\n\nFlown home to England, he moves into his parents’ house with his girlfriend Andrea, unable to work, sleep, or be alone, convinced with total certainty that he will never be well again.',
+          'At twenty-four, working a carefree summer job in Ibiza, Matt Haig is ambushed by a depression and anxiety so sudden and total that within days he can barely cross a room, and the book opens at its darkest coordinates: the moment he stands at a cliff edge and considers ending his life. He walks back, a decision he attributes to love, fear, and some stubborn instinct, and that walk back is the fact the entire book exists to explain and honor.\n\nFlown home to England, he moves into his parents’ house with his girlfriend Andrea, unable to work, sleep, or be alone, convinced with total certainty that he will never be well again.',
       },
       {
         heading: 'The long flat middle of recovery',
         body:
-          'The book’s middle chapters map the unglamorous territory of getting better, the panic attacks in village shops, the fear of medication and the complicated choices around it, the first walk to the corner store that feels like a marathon, and the discovery that reading and writing could hold his attention where nothing else could. Haig is honest about the dilemma at recovery’s center, that the illness lies, telling the sufferer that improvement is impossible and relapse is proof of doom, so that believing in recovery is itself part of the treatment.\n\nInterleaved essay chapters step outside the story to examine depression directly, what it feels like, what helps, what the world gets wrong, building the book’s case that the illness is common, survivable, and nothing to be ashamed of.',
+          'The book’s middle chapters map the unglamorous territory of getting better: the panic attacks in village shops, the fear of medication and the complicated choices around it, the first walk to the corner store that feels like a marathon, and the discovery that reading and writing could hold his attention where nothing else could. Haig is honest about the dilemma at recovery’s center, that the illness lies, telling the sufferer that improvement is impossible and relapse is proof of doom, so that believing in recovery is itself part of the treatment.\n\nInterleaved essay chapters step outside the story to examine depression directly, what it feels like, what helps, what the world gets wrong, building the book’s case that the illness is common, survivable, and nothing to be ashamed of.',
       },
       {
         heading: 'Joy that matches the pain',
         body:
-          'The turning point is not a single cure but an accumulation, days that are slightly better, then weeks, until the older Haig can look back across a decade and tally what the younger one could not imagine, marriage to Andrea, children, books written, and ordinary happiness. The climax of the book is really a sentence, the promise that you will one day experience joy that matches this pain, delivered with the authority of someone standing in that joy.\n\nIt closes with its famous lists, reasons to stay alive, things depression says against things that are true, and the forty-item How to Live, sending the reader out with the book’s contents folded into portable, rereadable form.',
+          'The turning point is not a single cure but an accumulation, days that are slightly better, then weeks, until the older Haig can look back across a decade and tally what the younger one could not imagine, marriage to Andrea, children, books written, and ordinary happiness. The climax of the book is really a sentence — the promise of a future joy that will one day answer this pain — delivered with the authority of someone standing in that joy.\n\nIt closes with its famous lists, reasons to stay alive, things depression says against things that are true, and the forty-item How to Live, sending the reader out with the book’s contents folded into portable, rereadable form.',
       },
     ],
     characters: [
@@ -318,7 +318,7 @@ export const deepDives16: Record<string, BookDeepDive> = {
       {
         heading: 'Depression lies, and naming the lies disarms them',
         body:
-          'The book’s working theory is that depression is a liar with a small script, telling every sufferer that the pain is permanent, unique, and shameful, and Haig’s method is to publish the script so readers can recognize it. The famous paired lists, things depression says set against things that are true, turn the insight into a tool, and the whole memoir functions as a long counter-testimony from the future the illness swore did not exist.\n\nThe theme explains the book’s unusual usefulness, since a reader can borrow Haig’s certainty while their own is broken.',
+          'The book’s working theory is that depression is a liar with a small script, telling every sufferer that the pain is permanent, unique, and shameful, and Haig’s method is to publish the script so readers can recognize it. The famous paired lists, things depression says set against things that are true, turn the insight into a tool, and the whole memoir is one long counter-testimony from the future the illness swore did not exist.\n\nThe theme explains the book’s unusual usefulness, since a reader can borrow Haig’s certainty while their own is broken.',
       },
       {
         heading: 'Time as medicine',
@@ -328,7 +328,7 @@ export const deepDives16: Record<string, BookDeepDive> = {
       {
         heading: 'A world designed to depress us',
         body:
-          'Beyond the personal story, the book indicts the modern environment, the comparison engines, advertising, news cycles, and acceleration that monetize inadequacy, arguing that staying well is partly an act of cultural resistance. Haig’s prescriptions, presence over feeds, enough sleep, fewer inputs, read as an early draft of the digital-wellness movement, written before phone-free schools and screen-time debates made them policy questions.\n\nThe theme widens the memoir into social criticism, and it is the thread Haig has pulled hardest in his later books.',
+          'Beyond the personal story, the book indicts the modern environment — the comparison engines, advertising, news cycles, and acceleration that monetize inadequacy — arguing that staying well is partly an act of cultural resistance. Haig’s prescriptions (presence over feeds, enough sleep, fewer inputs) read as an early draft of the digital-wellness movement, written before phone-free schools and screen-time debates made them policy questions.\n\nThe theme widens the memoir into social criticism, and it is the thread Haig has pulled hardest in his later books.',
       },
     ],
     motifs: [
@@ -402,7 +402,7 @@ export const deepDives16: Record<string, BookDeepDive> = {
       {
         heading: 'The questions everyone asks',
         body:
-          'The book is organized as fifty-eight short questions of the kind Naoki has been asked, or has watched adults wonder, all his life, beginning with the behaviors that look most mysterious from outside: Why do you talk so loudly? Why do you repeat the same questions? Why do you line up your toy cars? His answers describe the mechanics from inside, a memory that works in pictures rather than sequences, senses that arrive all at once without filters, and a body that acts on its own schedule.\n\nThe title question receives the book’s most famous answer, that when he jumps his feelings are going upward to the sky, the body shaking loose what it has no other way to express.',
+          'The book is organized as fifty-eight short questions of the kind Naoki has been asked, or has watched adults wonder, all his life, beginning with the behaviors that look most mysterious from outside: Why do you talk so loudly? Why do you repeat the same questions? Why do you line up your toy cars? His answers describe the mechanics from inside: a memory that works in pictures rather than sequences, senses that arrive all at once without filters, and a body that acts on its own schedule.\n\nThe title question receives the book’s most famous answer, that when he jumps his feelings are going upward to the sky, the body shaking loose what it has no other way to express.',
       },
       {
         heading: 'The heart of the matter',
@@ -449,12 +449,12 @@ export const deepDives16: Record<string, BookDeepDive> = {
       {
         heading: 'Presuming competence',
         body:
-          'The book’s great argument is made simply by existing, since a text of this perception and craft from a nonspeaking thirteen-year-old proves that absence of speech is not absence of mind. Every answer widens the same lesson, that behavior is a poor window onto understanding, and the practical ethic that follows, speak to the person normally, assume they comprehend, wait, has become a cornerstone of modern inclusive education.\n\nThe theme asks something uncomfortable and important of readers, an inventory of everyone they may have underestimated.',
+          'The book’s great argument is made simply by existing, since a text of this perception and craft from a nonspeaking thirteen-year-old proves that absence of speech is not absence of mind. Every answer widens the same lesson, that behavior is a poor window onto understanding, and the practical ethic that follows — speak to the person normally, assume they comprehend, wait — has become a cornerstone of modern inclusive education.\n\nThe theme asks something uncomfortable and important of readers, an inventory of everyone they may have underestimated.',
       },
       {
         heading: 'The body as an unreliable messenger',
         body:
-          'Naoki returns constantly to the gap between intention and action, a body that jumps, flaps, bolts, and repeats while the mind inside watches with embarrassment and frustration. The descriptions dissolve the assumption that unusual behavior expresses an unusual mind in any simple way, recasting so-called symptoms as static on the line rather than the message itself.\n\nFor caregivers the theme is transformative, turning behaviors that looked like defiance or emptiness into communication attempts that deserve decoding.',
+          'Naoki returns constantly to the gap between intention and action, a body that jumps, flaps, bolts, and repeats while the mind inside watches with embarrassment and frustration. The descriptions dissolve the assumption that unusual behavior expresses an unusual mind in any simple way, recasting so-called symptoms as static on the line rather than the message itself.\n\nFor caregivers the theme changes everything, turning behaviors that looked like defiance or emptiness into communication attempts that deserve decoding.',
       },
       {
         heading: 'Loneliness and the longing for company',
@@ -488,7 +488,7 @@ export const deepDives16: Record<string, BookDeepDive> = {
       {
         heading: 'Plain questions, luminous answers',
         body:
-          'The Q&A format keeps every chapter short and concrete, while Naoki’s answers swerve from mechanics into sudden poetry, feelings going to the sky, a wish to live quietly inside water, that no ghostwriter would dare invent. The translators preserve a voice that is formal, earnest, and young, and the contrast between the artless questions and the depth of the replies is the book’s signature effect.',
+          'The Q&A format keeps every chapter short and concrete, while Naoki’s answers swerve from mechanics into sudden poetry — feelings going to the sky, a wish to live quietly inside water — of a kind no ghostwriter would dare invent. The translators preserve a voice that is formal, earnest, and young, and the contrast between the artless questions and the depth of the replies is the book’s signature effect.',
       },
       {
         heading: 'A frame of witness',

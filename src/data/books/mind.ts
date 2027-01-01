@@ -28,7 +28,7 @@ export const mind: Book[] = [
       {
         heading: 'Pressure as the Villain',
         body:
-          'The book has no antagonist except the machinery of achievement itself, the test scores, applications, and rankings that Craig mistook for a life. Its sharpest observation is that Craig’s ambition and his illness feed each other, and the novel’s arc is not the defeat of depression but the demotion of the treadmill that aggravated it, a reframing that has only grown more relevant.',
+          'The book has no antagonist except the machinery of achievement itself, the test scores, applications, and rankings that Craig mistook for a life. Its sharpest observation is that Craig’s ambition and his illness feed each other, and the novel’s arc is not the defeat of depression but the demotion of the treadmill that aggravated it, a reframing the years since have confirmed.',
       },
       {
         heading: 'Comedy as Honesty',
@@ -99,7 +99,7 @@ export const mind: Book[] = [
     emoji: '🫂',
     hook: 'The founder of suicidology explains the pain behind the act — and how understanding it saves lives.',
     summary:
-      'Written by Edwin Shneidman, the clinical psychologist who founded the modern study of suicide, this compact classic distills fifty years of research and practice into one compassionate argument: suicide is best understood not as madness, weakness, or sin, but as an attempt to escape unbearable psychological pain, which he named psychache. When that pain exceeds what a person believes they can endure, and when distress narrows thinking until escape seems like the only option left, tragedy becomes possible — and every part of that sentence, Shneidman shows, is a place where help can intervene.\n\nThe book builds its case through deeply human case studies, anonymized patients whose own words Shneidman presents and gently interprets, alongside his famous list of the common features that suicidal states share, from the search for a solution to the constriction of perceived options. Its practical core is hopeful and has guided clinicians, families, and crisis counselors for decades: reduce the pain even a little, widen the options even slightly, and people choose to live. Few books have done more to replace judgment with understanding on this subject.',
+      'Written by Edwin Shneidman, the clinical psychologist who founded the modern study of suicide, this compact classic distills fifty years of research and practice into one compassionate argument: suicide is best understood not as madness, weakness, or sin, but as an attempt to escape unbearable psychological pain, which he named psychache. When that pain exceeds what a person believes they can endure, and when distress narrows thinking until escape seems like the only option left, tragedy becomes possible — and every part of that sentence, Shneidman shows, is a place where help can intervene.\n\nShneidman makes his case through his patients — anonymized men and women whose own words he presents and gently interprets — alongside his famous list of the common features that suicidal states share, from the search for a solution to the constriction of perceived options. Its practical core is hopeful and has guided clinicians, families, and crisis counselors for decades: reduce the pain even a little, widen the options even slightly, and people choose to live. No modern book has done more to replace judgment with understanding on this subject.',
     literaryAnalysis: [
       {
         heading: 'Psychache: Naming the Cause',
@@ -284,7 +284,7 @@ export const mind: Book[] = [
       {
         heading: 'The Authorship Debate',
         body:
-          'Because assisted methods of communication have a contested history, some researchers have questioned how independently the text was produced, while the family and translators point out that Naoki has been filmed composing on his grid and keyboard without physical support and has continued publishing into adulthood. The debate, which the 2020 documentary renewed, has itself become part of a larger 2026 conversation about who gets believed when they communicate differently.',
+          'Because assisted methods of communication have a contested history, some researchers have questioned how independently the text was produced, while the family and translators point out that footage shows Naoki spelling out his sentences with no hand on him, and that he has continued publishing into adulthood. The debate, which the 2020 documentary renewed, has itself become part of a larger 2026 conversation about who gets believed when they communicate differently.',
       },
     ],
     quotes: [
